@@ -1,0 +1,1277 @@
+--- PAGE 1 ---
+AffectAgent: Collaborative Multi-Agent Reasoning for
+Retrieval-Augmented Multimodal Emotion Recognition
+Zeheng Wang
+Guangdong Laboratory of Artificial
+Intelligence and Digital Economy (SZ)
+Shenzhen, Guangdong, China
+Great Bay University
+Dongguan, Guangdong, China
+Zitong Yu∗
+Great Bay University
+Dongguan, Guangdong, China
+Guangdong Provincial Key
+Laboratory of Intelligent Information
+Processing & Shenzhen Key
+Laboratory of Media Security
+Shenzhen University
+Shenzhen, Guangdong, China
+Yijie Zhu
+Great Bay University
+Dongguan, Guangdong, China
+Bo Zhao
+Great Bay University
+Dongguan, Guangdong, China
+Haochen Liang
+Great Bay University
+Dongguan, Guangdong, China
+Taorui Wang
+Great Bay University
+Dongguan, Guangdong, China
+Wei Xia
+Great Bay University
+Dongguan, Guangdong, China
+Jiayu Zhang
+Great Bay University
+Dongguan, Guangdong, China
+Zhishu Liu
+Great Bay University
+Dongguan, Guangdong, China
+Hui Ma
+Great Bay University
+Dongguan, Guangdong, China
+Fei Ma
+Guangdong Laboratory of Artificial
+Intelligence and Digital Economy (SZ)
+Shenzhen, Guangdong, China
+Qi Tian
+Guangdong Laboratory of Artificial
+Intelligence and Digital Economy (SZ)
+Shenzhen, Guangdong, China
+Abstract
+LLM-based multimodal emotion recognition relies on static para-
+metric memory and often hallucinates when interpreting nuanced
+affective states. In this paper, given that single-round retrieval-
+augmented generation is highly susceptible to modal ambiguity
+and therefore struggles to capture complex affective dependencies
+across modalities, we introduceAffectAgent, an affect-oriented
+multi-agent retrieval-augmented generation framework that lever-
+ages collaborative decision-making among agents for fine-grained
+affective understanding. Specifically, AffectAgent comprises three
+jointly optimized specialized agents, namely a query planner, an
+evidence filter, and an emotion generator, which collaboratively
+perform analytical reasoning to retrieve cross-modal samples, as-
+sess evidence, and generate predictions. These agents are opti-
+mized end-to-end using Multi-Agent Proximal Policy Optimization
+(MAPPO) with a shared affective reward to ensure consistent emo-
+tion understanding. Furthermore, we introduce Modality-Balancing
+Mixture of Experts (MB-MoE) and Retrieval-Augmented Adaptive
+Fusion (RAAF), where MB-MoE dynamically regulates the contri-
+butions of different modalities to mitigate representation mismatch
+∗Corresponding author.
+This work is licensed under a Creative Commons Attribution 4.0 International License.
+MM ’26, Rio de Janeiro, Brazil
+©2026 Copyright held by the owner/author(s).
+ACM ISBN 979-8-4007-2213-4/2026/11
+https://doi.org/10.1145/3767308.3835848
+caused by cross-modal heterogeneity, while RAAF enhances seman-
+tic completion under missing-modality conditions by incorporat-
+ing retrieved audiovisual embeddings. Extensive experiments on
+MER-UniBench demonstrate that AffectAgent achieves superior
+performance across complex scenarios. Our code will be released
+at: https://github.com/Wz1h1NG/AffectAgent.
+CCS Concepts
+•Affective computing→Multimodal Emotion Recognition.
+Keywords
+AffectAgent, Modality-Balancing Mixture of Experts, Retrieval-
+Augmented Adaptive Fusion
+ACM Reference Format:
+Zeheng Wang, Zitong Yu, Yijie Zhu, Bo Zhao, Haochen Liang, Taorui Wang,
+Wei Xia, Jiayu Zhang, Zhishu Liu, Hui Ma, Fei Ma, and Qi Tian. 2026. Af-
+fectAgent: Collaborative Multi-Agent Reasoning for Retrieval-Augmented
+Multimodal Emotion Recognition. InProceedings of the 34th ACM Interna-
+tional Conference on Multimedia (MM ’26), November 10–14, 2026, Rio de
+Janeiro, Brazil.ACM, New York, NY, USA, 10 pages. https://doi.org/10.1145/
+3767308.3835848
+1 Introduction
+“Love is the one thing we’re capable of perceiving that transcends
+dimensions of time and space. ”Beyond its context in the filmInter-
+stellar, this quote reflects a fundamental divide between algorithmic
+computation and human cognition: the perception of genuine emo-
+tion. Human affect is inherently complex, and accurately perceiving
+arXiv:2604.12735v2  [cs.CV]  5 Aug 2026
+--- PAGE 2 ---
+MM ’26, November 10–14, 2026, Rio de Janeiro, Brazil Wang et al.
+and reasoning about human emotions is crucial for applications
+such as personalized education and psychological counseling [22,
+48, 61, 72, 75–77]. Early unimodal methods [13, 14, 23, 28, 30, 45, 51]
+and multimodal fusion frameworks [12, 16, 34, 44, 50, 71, 74, 80–83]
+struggle with this complexity, constrained by mechanical feature-
+level mappings lacking semantic understanding.
+Recently, multimodal large language models have improved
+multimodal affective understanding by aligning different modal-
+ities in a shared linguistic space. They perform well on many
+vision-language tasks [ 8, 56, 57, 66], but their static parametric
+memory still limits their understanding of subtle emotions, as
+shown in Fig. 1(a). When confronted with severe cross-modal con-
+flicts or dynamic conversational contexts, static pre-trained knowl-
+edge often defaults to ingrained language priors, leading to emo-
+tion hallucinations and compromising recognition accuracy [ 3].
+Multimodal retrieval-augmented generation addresses this prob-
+lem by retrieving relevant cross-modal examples from external
+knowledge bases and grounding the model in dynamic evidence
+[1, 27, 35, 36, 38, 39, 41, 43, 53, 58, 62, 63], as shown in Fig. 1 (b).
+However, conventional multimodal RAG relies on a single retrieval
+round. It is vulnerable to cross-modal ambiguity and struggles to
+model complex affective relations.
+Collaborative multi-agent architectures [33, 60], such as MMOA
+[7], employ multi-agent reinforcement learning to jointly optimize
+retrieval, filtering and generation, thereby addressing the limita-
+tions of isolated supervised fine-tuning [ 2, 15]. However, these
+joint optimization systems are primarily designed for objective,
+text-centric tasks.
+Human emotions are typically manifested through cross-modal
+cues. Existing multi-agent strategies primarily optimize for surface-
+level semantic relevance or explicit factual matching. If retrievers
+are trained to retrieve the semantically closest samples, they over-
+look the complex intrinsic cues that define real human affect. With-
+out aligning specialized agents with the final emotion recognition
+goal, the retrieved samples fail to capture complex emotional cues.
+In this paper, we propose AffectAgent, an affect-oriented multi-
+agent retrieval-augmented generation framework for fine-grained
+multimodal emotion recognition. It uses three agents that work
+together. The query planner generates supportive, confusing, and
+countering queries to retrieve different types of evidence. The evi-
+dence filter removes unreliable results, and the emotion generator
+combines the remaining evidence with the original input to predict
+the emotion.
+We also introduce the Modality-Balancing Mixture of Experts,
+or MB-MoE, to handle modality imbalance. Retrieval-Augmented
+Adaptive Fusion, or RAAF, uses retrieved audiovisual embeddings
+to recover missing information. We train the agents and fusion
+modules together using Multi-Agent Proximal Policy Optimization,
+or MAPPO [ 47, 70]. A shared affective reward ensures that the
+retrieved evidence supports the final prediction. Our main contri-
+butions are as follows:
+• We proposeAffectAgent, the first affect-oriented multi-agent
+retrieval-augmented generation framework for multimodal
+emotion recognition, which collaboratively reasons across
+modalities to capture nuanced affective states.
+Large Language Model
+(a) Vanilla LLM for MER
+Planner
+ Retriever Filter Generator
+(c) AffectAgent for MER
+Large Language Model
+(b) RAG-Enhanced MER
+Retriever
+LIMITATION: Hallucinations
+Input:
+Upset face,
+tearful
+Output:
+System Hallucinations,
+Very happy
+Incorrect & Uncertain
+Output: Confusion
+Moderate Accuracy
+LIMITATION: Simple Similarity
+Retrieval based only on simple 
+similarity matching; cannot
+handle complex scenarios
+ADVANTAGE: Deep Reasoning
+Agents collaborate:
+Multimodal analysis
+Disambiguation
+Precise Output
+Complex Reasoning
+Figure 1: (a) Vanilla LLMs [ 10, 32] rely on static memory,
+struggling with nuanced emotion understanding. (b) Tradi-
+tional RAG-enhanced models [43, 58] follow a linear retrieve-
+then-generate pipeline, which is inadequate for complex
+emotional reasoning. (c) Our AffectAgent adopts a collabora-
+tive multi-agent architecture that orchestrates query plan-
+ning, retrieval, filtering, and generation for emotion recog-
+nition.
+• We introduceMB-MoEandRAAF: MB-MoE mitigates cross-
+modal mismatch by balancing modalities, while RAAF en-
+hances semantic completion with retrieved audiovisual em-
+beddings under missing modalities.
+• Experiments on MER-UniBench [32] show AffectAgent gener-
+alizes across complex emotional scenarios.
+2 Related Works
+Multimodal Emotion Recognition.MER [ 37] has evolved from
+feature alignment [50, 71] to MLLMs [5, 73, 79] and affective instruc-
+tion tuning [9, 32, 64, 67, 77]. Yet static parametric knowledge and
+language priors remain unreliable for subtle or conflicting signals,
+causing emotion hallucinations [3]. AffectAgent instead grounds
+recognition in retrieved cross-modal evidence.
+Multimodal Retrieval-Augmented Generation.M-RAG grounds
+generation with retrieved cross-modal evidence [6, 19, 69], includ-
+ing affective references [ 1, 43]. Beyond linear retrieve-and-read
+pipelines [24, 41], agentic methods add iterative planning and col-
+laboration [33, 60, 68], while Self-RAG, Modular RAG, and MMOA
+introduce reflection, routing, or reinforcement learning [2, 7, 15].
+These methods prioritize relevance and factuality rather than subtle
+affective cues; AffectAgent instead couples affect-oriented query
+planning, evidence adjudication, and generation with a shared af-
+fective reward.
+3 Proposed Method
+3.1 Overview of the framework
+In this work, we propose AffectAgent, a multimodal retrieval-
+augmented generation framework for emotion understanding built
+on a collaborative multi-agent paradigm, where multiple compo-
+nents work in tandem. At each interactive step, the trainable com-
+ponents make joint decisions based on the current multimodal
+state to produce the final emotion recognition result. To coordinate
+these components for emotion understanding, we optimize the en-
+tire framework using Multi-Agent Proximal Policy Optimization
+--- PAGE 3 ---
+AffectAgent: Multi-Agent Reasoning for Multimodal Emotion Recognition MM ’26, November 10–14, 2026, Rio de Janeiro, Brazil
+They've been able
+to find solutions
+or at least bring
+some answers …
+Planner
+“support": {"query_text":“…The 
+speaker expresses approval and
+satisfaction about progress
+made, with an optimistic and…“}
+"confusion": {"query_text": “…The 
+speaker calmly reports factual 
+outcomes in a matter-of-fact tone 
+without emotional…”}
+"counter": {"query_text": "The
+speaker expresses frustration or 
+disappointment about…”}
+Support Query
+Confusion Query
+Counter Query
+Modality-Balancing 
+Mixture of Experts
+(MB-MoE)
+Retrieval-Augmented 
+Adaptive Fusion
+(RAAF)
+Generator
+Retriever
+Datastore
+[Support Evidence]
+"I'm really glad we managed to work…
+<Video><VideoHere></Video>
+<Audio><AudioHere></Audio>
+Support Evidence
+[Confusion Evidence]
+"So basically what happened is they went…
+<Video><VideoHere></Video>
+<Audio><AudioHere></Audio>
+Confusion Evidence
+[Counter Evidence]
+"We've been trying for weeks and…."
+<Video><VideoHere></Video>
+<Audio><AudioHere></Audio>
+Counter Evidence
+Filter
+Datastore
+Retriever
+Language
+Visual
+By continually 
+seeking new 
+clients you 
+build a …
+Acoustic
+Language
+It‘s important 
+for teachers to
+understand their 
+legal, ethical…
+AcousticVisual
+Language
+I‘ve been able 
+to walk, for the 
+first time…
+Visual Acoustic
+ Language
+System: You are a multimodal emotion analyzer. You will see a sample to 
+be analyzed and several reference evidence items. Each evidence…
+###Human: 
+[Evidence] …
+[Current Sample] "They've been able to find solutions or at least…"
+<Video><VideoHere></Video>
+<Audio><AudioHere></Audio>
+Candidate Label Pool: positive, negative, neutral…
+Please comprehensively judge the emotion…
+- Support evidence describes a similar emotional pattern…
+- Confusion evidence is used to distinguish easily confused emotions.
+- Counter evidence is used to test whether the main hypothesis holds .
+Output prediction
+###Assistant:
+Cognitive Semantic Retrieval
+Queries Generation Evidence Adjudication
+𝑅𝑃 𝑅𝐹
+𝑅𝑠ℎ𝑎𝑟𝑒𝑑
+Figure 2: Overview of AffectAgent. AffectAgent performs multimodal emotion recognition through collaborative multi-agent
+reasoning, including affect-oriented query planning, evidence adjudication, and emotion generation. Meanwhile, RAAF and
+MB-MoE improve cross-modal fusion by recovering missing information and balancing modality contributions.
+(MAPPO). Rather than relying on disjoint local supervisory signals,
+MAPPO maximizes a shared affective objective across the whole
+system. This shared global reward enforces strict collaboration
+among components, ensuring that intermediate retrieval, filtering,
+and fusion operations genuinely support deep emotion understand-
+ing and preventing the model from degenerating into superficial
+lexical matching. As illustrated in Fig. 2, AffectAgent consists of
+five core modules: a Query Planner, an Evidence Filter, an Emotion
+Generator, Modality-Balancing Mixture of Experts (MB-MoE), and
+Retrieval-Augmented Adaptive Fusion (RAAF):
+• Query Planneranalyzes the initial multimodal input 𝑋𝑚, where
+𝑚∈{𝑡,𝑣,𝑎} denotes the text, visual, and audio modalities. Direct
+retrieval from 𝑋𝑚 only returns superficially similar evidence,
+which is insufficient for the Generator in complex emotional
+scenarios. The Planner therefore formulates a set of targeted
+cognitive hypotheses𝑄={𝑞 𝑠𝑢𝑝,𝑞𝑐𝑜𝑛𝑓,𝑞𝑐𝑜𝑢𝑛𝑡}.
+• Retrieverfetches relevant multimodal evidence from external
+corpora and produces two outputs: cognitive evidence 𝐸𝑐𝑜𝑔 =
+𝐸𝑡
+𝑐𝑜𝑔,𝐸𝑣
+𝑐𝑜𝑔,𝐸𝑎
+𝑐𝑜𝑔 and perceptual evidence𝐸𝑝𝑒𝑟𝑐 =𝐸 𝑡
+𝑝𝑒𝑟𝑐,𝐸𝑣
+𝑝𝑒𝑟𝑐,𝐸𝑎
+𝑝𝑒𝑟𝑐 ,
+which are retrieved from the three formulated queries and from
+samples similar to the original input, respectively.
+• Evidence Filtercross-verifies the cognitive evidence𝐸𝑐𝑜𝑔 against
+the original multimodal input to obtain a refined subset𝐸𝑐𝑜𝑔 =
+𝐸𝑡
+𝑐𝑜𝑔,𝐸𝑣
+𝑐𝑜𝑔,𝐸𝑎
+𝑐𝑜𝑔 that is highly aligned with the input and thereby
+provides reliable support for final emotion recognition.
+• Modality-Balancing Mixture of Experts (MB-MoE)balances
+cross-modal contributions to mitigate representation mismatch
+caused by cross-modal heterogeneity.
+• Retrieval-Augmented Adaptive Fusion (RAAF)effectively
+combines retrieved perceptual embeddings with raw signals to
+enhance semantic completion, especially under missing-modality
+conditions.
+• Emotion Generatorleverages 𝐸𝑐𝑜𝑔 together with the fused
+representation from RAAF and MB-MoE to produce the predicted
+emotion label𝑦 and the explanatory rationale 𝑟 for the initial
+multimodal input.
+We treat the Query Planner, Evidence Filter, and Emotion Gen-
+erator as reinforcement learning agents. In this work, all three
+are implemented as multimodal large language models whose pa-
+rameters are updated through reward signals. For computational
+efficiency, they share a single MLLM. In contrast, the Retriever in-
+volves a non-differentiable external search process and is therefore
+kept fixed as part of the environment. Unlike the Retriever, the
+MB-MoE and RAAF modules remain in the computation graph and
+are continuously updated through gradient backpropagation.
+To align all agents and modules with the overall goal of genuine
+emotion understanding, we optimize them collaboratively. We de-
+fine a shared reward function𝑅𝑠ℎ𝑎𝑟𝑒𝑑 based on evaluation metrics
+of the Emotion Generator’s output, such as F1 score, and apply it to
+all agents, following common practice in multi-agent reinforcement
+learning. To maintain the stability of each agent’s specialized capa-
+bility, we further design specific reward functions for the Planner
+and Filter. Detailed descriptions of these components are provided
+in the following subsections.
+3.2 Multi-Agent RL Formulation
+We formulate AffectAgent as a partially observable multi-agent
+decision process. Since the agents sequentially operate on different
+modalities and intermediate artifacts, each agent observes only
+--- PAGE 4 ---
+MM ’26, November 10–14, 2026, Rio de Janeiro, Brazil Wang et al.
+its local state rather than the full global state. Accordingly, the
+system is optimized end-to-end with multi-agent proximal policy
+optimization.
+We define the shared reward by the F1 score between the Gen-
+erator’s predicted emotion label and the ground-truth label. Let
+ˆ𝑦𝑓𝑢𝑙𝑙 denote the prediction of the full system, ˆ𝑦𝑙𝑎𝑏𝑒𝑙 the prediction
+when the Query Planner output is replaced with a simple emotion
+label while the rest of the pipeline remains unchanged, and ˆ𝑦𝑟𝑎𝑛𝑘
+the prediction when the Evidence Filter is bypassed and the TopK
+retrieved items from each candidate group are directly passed to
+the Generator. The unified task scores are:
+Score★ =F1( ˆ𝑦★,𝑦∗),★∈{𝑓𝑢𝑙𝑙,𝑙𝑎𝑏𝑒𝑙,𝑟𝑎𝑛𝑘}.(1)
+All agents then jointly optimize the shared reward:
+𝑅𝑠ℎ𝑎𝑟𝑒𝑑 =Score 𝑓𝑢𝑙𝑙.(2)
+This means that all modules share the same optimization target: the
+final emotion prediction quality of the complete system. To provide
+clearer and timelier signals for agents other than the Generator,
+we introduce local incremental rewards in addition to the shared
+reward. Each local reward is defined by the gain in final F1 score
+over a simplified baseline, so that it reflects the contribution of the
+agent’s specific function and is granted only when the agent truly
+improves the final performance.
+Environment.The environment includes the multimodal sample,
+the external evidence repository, the dual-pathway retriever, the
+modality-balancing mixture of experts (MB-MoE), the retrieval-
+augmented adaptive fusion module (RAAF), and the intermediate
+artifacts produced by the agents.
+State Transition.The global state evolves over three decision
+stages. It is initialized with the raw multimodal inputs and the
+candidate label set, then updated with the queries generated by the
+query planner and the candidate evidence returned by the retriever,
+and finally augmented with the refined evidence selected by the
+evidence filter and the fused multimodal representation produced
+by MB-MoE and RAAF.
+Observation Space.The agents observe different information
+across the three stages. In the first stage, the query planner ob-
+serves the raw multimodal features 𝑥𝑡 ,𝑥𝑎, and𝑥𝑣, together with
+the candidate emotion label set C. In the second stage, the evi-
+dence filter observes these raw features and the retrieved cognitive
+evidence𝐸𝑐𝑜𝑔. In the third stage, the emotion generator observes
+𝑥𝑡 , the refined cognitive evidence set 𝐸∗
+𝑐𝑜𝑔, the fused multimodal
+representation from MB-MoE and RAAF, and the candidate label
+setC.
+Action Space.All three agents act in the shared multimodal large
+language model vocabularyV, but with different output formats.
+The query planner generates a token sequence𝑎𝑃 =[𝑎 1
+𝑃,...,𝑎 𝑇𝑃
+𝑃]
+(𝑎𝑗
+𝑃∈V ) representing𝑞𝑠𝑢𝑝 ,𝑞𝑐𝑜𝑛𝑓 , and𝑞𝑐𝑜𝑢𝑛𝑡 . For the𝐾 items in
+𝐸𝑐𝑜𝑔, the evidence filter outputs a decision sequence𝑎𝐹 =[𝑎 1
+𝐹,...,𝑎 𝐾
+𝐹]
+(𝑎𝑖
+𝐹∈{Yes,No} ) to obtain𝐸∗
+𝑐𝑜𝑔. The emotion generator produces a
+final token sequence𝑎𝐺 =[𝑎 1
+𝐺,...,𝑎 𝑇𝐺
+𝐺] (𝑎𝑗
+𝐺∈V ) as the rationale
+𝑟and the predicted label ˆ𝑦𝑓𝑢𝑙𝑙 .
+Reward Functions.The emotion generator is optimized only by
+the shared reward, i.e.,𝑅𝐺 =𝑅𝑠ℎ𝑎𝑟𝑒𝑑 . To provide clearer signals for
+upstream agents, we further define local incremental rewards. For
+the query planner, we compare Score𝑓𝑢𝑙𝑙 with Score𝑙𝑎𝑏𝑒𝑙 , yielding:
+𝑅𝑃 =𝑅𝑠ℎ𝑎𝑟𝑒𝑑+𝜆𝑃·(Score 𝑓𝑢𝑙𝑙 −Score𝑙𝑎𝑏𝑒𝑙)(3)
+For the evidence filter, we compare Score𝑓𝑢𝑙𝑙 with Score𝑟𝑎𝑛𝑘 , yield-
+ing
+𝑅𝐹 =𝑅𝑠ℎ𝑎𝑟𝑒𝑑+𝜆𝐹·(Score 𝑓𝑢𝑙𝑙 −Score𝑟𝑎𝑛𝑘)(4)
+3.3 Retrieval-Augmented Adaptive Fusion
+To address the issues of modality imbalance and modality missing,
+AffectAgent further exploits the perceptual evidence𝐸𝑝𝑒𝑟𝑐 from the
+retrieval branch. To avoid interfering with the cognitive evidence
+selection, we only enhance the audiovisual features. Specifically,
+given the sample features 𝑥𝑣 and 𝑥𝑎, we denote the visual and
+audio features of the retrieved support sample as𝐸𝑣
+𝑝𝑒𝑟𝑐 and𝐸𝑎
+𝑝𝑒𝑟𝑐 ,
+respectively. Retrieval-Augmented Adaptive Fusion (RAAF) then
+enhances them through gated cross-attention. For modality 𝑚∈
+{𝑣,𝑎}, the fusion process is defined as
+ℎ𝑚 =Attn(𝑥 𝑚,𝐸𝑚
+𝑝𝑒𝑟𝑐,𝐸𝑚
+𝑝𝑒𝑟𝑐), (5)
+ˆ𝑥𝑚 =𝑥𝑚+𝜎(𝑊𝑚[𝑥𝑚;ℎ𝑚])⊙ℎ𝑚. (6)
+where[·;·] denotes concatenation and ⊙ denotes element-wise
+multiplication. In this way, RAAF injects only useful complemen-
+tary cues from the retrieved support sample while preserving the
+dominant content of the current input.
+3.4 Modality-Balancing MoE
+Although RAAF enhances the perceptual representation, the rel-
+ative reliability of video and audio may still vary across samples
+due to modality imbalance. To address this issue, we introduce a
+Modality-Balancing Mixture of Experts (MB-MoE), which adap-
+tively refines the two modalities based on the overall audiovisual
+information.
+Specifically, MB-MoE first pools the RAAF-enhanced features ˆ𝑥𝑣
+and ˆ𝑥𝑎 into a global state𝑔. A router then takes𝑔 to compute expert
+scores, selects the top-𝐾 expertsK, and applies softmax function
+to obtain the normalized weights 𝛼. Finally, the selected experts
+are applied to both modalities:
+˜𝑥𝑚 =
+∑︁
+𝑗∈K
+𝛼𝑗𝑓𝑗( ˆ𝑥𝑚), 𝑚∈{𝑣,𝑎},(7)
+where𝑓𝑗(·) denotes the 𝑗-th expert transformation. By sharing
+the same routing weights 𝛼 derived from the global state 𝑔, ex-
+pert selection is coordinated across modalities. Rather than simply
+assigning scalar weights to video and audio, this shared mech-
+anism applies the most suitable feature transformations to pull
+both modalities into a coordinated and balanced representation
+space. The final fused multimodal representation is denoted by
+𝑧𝑓𝑢𝑠𝑒 ={ ˜𝑥𝑣, ˜𝑥𝑎}. The Emotion Generator then conditions on the
+raw text input𝑥𝑡 , the refined cognitive evidence𝐸′
+𝑐𝑜𝑔, and𝑧𝑓𝑢𝑠𝑒 to
+produce the final emotion label and rationale.
+3.5 Multi-Agent Optimization
+Before joint optimization, we use role-specific supervised fine-
+tuning [17, 18, 20, 21, 55, 59, 65] to initialize the Query Planner, Ev-
+idence Filter, and Emotion Generator. The three agents learn query
+generation, evidence selection, and emotion prediction, respectively.
+Further details of this warm-start procedure are provided in the
+appendix. We then model AffectAgent as a fully cooperative system
+and apply a joint training strategy based on Multi-Agent PPO, or
+MAPPO [70], to improve agent collaboration. Following Sections 3.1
+--- PAGE 5 ---
+AffectAgent: Multi-Agent Reasoning for Multimodal Emotion Recognition MM ’26, November 10–14, 2026, Rio de Janeiro, Brazil
+and 3.2, the agents share a single MLLM to reduce computation.
+The Retriever remains fixed because it is non-differentiable, while
+MB-MoE and RAAF are jointly updated with the shared MLLM.
+In the multi-agent optimization process, three models are con-
+sidered: the Actor, the Critic, and the frozen SFT model, whose
+parameters are denoted by 𝜃,𝜙, and𝜃SFT, respectively. For each
+agent𝑖∈{𝑄,𝐹,𝐺} , the Actor is responsible for providing the collab-
+orative decision policy (generating the complete output sequence
+𝐴𝑖) based on the observation 𝑜𝑖. The Critic model estimates the
+state-value function to stabilize the optimization process, a classic
+setup in the Actor-Critic architecture within RL algorithms. The
+SFT model serves as a reference baseline for the Actor model for
+KL regularization [4, 42, 54]. The overall objective to update the
+parameters of both the Actor and Critic models,L(𝜃,𝜙) , consists of
+two terms, where𝛼 is the coefficient balancing policy optimization
+and value fitting:
+L(𝜃,𝜙)=L Actor(𝜃)+𝛼L Critic(𝜙)(8)
+The Actor loss is similar to that used in the standard single-agent
+PPO algorithm [47], with the main difference that, in our setting,
+multiple agents are optimized jointly. Specifically, 𝑖∈ {𝑄,𝐹,𝐺}
+denotes the three agents considered in our framework. For each
+agent,𝑟𝑖
+𝑡 denotes the importance sampling ratio, which measures
+the discrepancy between the updated policy and the old rollout
+policy parameterized by𝜃old. As in PPO, this ratio is introduced to
+constrain policy updates and improve training stability.
+The term ˆ𝐴𝑖
+𝑡 denotes the advantage estimate for agent𝑖, which
+is computed using Generalized Advantage Estimation (GAE) [46].
+This estimation provides a practical balance between bias and vari-
+ance in policy gradient optimization. In addition,𝛿𝑖
+𝑡 represents the
+temporal-difference (TD) error at time step𝑡, which is used to re-
+cursively compute the advantage. Here,𝛾 and𝜆 denote the discount
+factor and the GAE coefficient, respectively:
+ 
+
+LActor(𝜃)=−
+∑︁
+𝑖
+∑︁
+𝑡
+min
+
+𝑟𝑖
+𝑡 ˆ𝐴𝑖
+𝑡,clip(𝑟 𝑖
+𝑡,1−𝜖,1+𝜖) ˆ𝐴𝑖
+𝑡
+
+𝑟𝑖
+𝑡 = 𝜋𝜃(𝑎𝑖
+𝑡|𝑠 𝑖
+𝑡)
+𝜋𝜃old(𝑎𝑖
+𝑡|𝑠 𝑖
+𝑡)
+ˆ𝐴𝑖
+𝑡 =𝛿 𝑖
+𝑡+𝛾𝜆 ˆ𝐴𝑖
+𝑡+1
+𝛿𝑖
+𝑡 =𝑅(𝑠 𝑖
+𝑡,𝑎𝑖
+𝑡)+𝛾𝑉 𝜙(𝑠𝑖
+𝑡+1)−𝑉 𝜙(𝑠𝑖
+𝑡)
+(9)
+Similar to InstructGPT [42], the final reward function𝑅(𝑠𝑖
+𝑡,𝑎𝑖
+𝑡)
+incorporates a sequence-level KL regularization penalty. The dis-
+tinction is that our approach does not require an additionally trained
+reward model; instead, we directly use the predefined task rewards
+𝑅𝑖 introduced in Section 3.2. Since reliable supervision becomes
+available only after the complete collaborative process is finished,
+this terminal reward is assigned only at the end of the trajectory
+(i.e.,𝑡=𝑇 𝑖). Here,𝛽 controls the strength of the KL regularization
+to keep the updated policy close to the SFT initialization:
+𝑅(𝑠𝑖
+𝑡,𝑎𝑖
+𝑡)=
+ 
+
+0,if𝑡<𝑇 𝑖,
+𝑅𝑖−𝛽log 𝜋𝜃old(𝐴𝑖|𝑜 𝑖)
+𝜋𝜃SFT(𝐴𝑖|𝑜 𝑖),if𝑡=𝑇 𝑖. (10)
+The Critic loss also adopts a clipping strategy similar to that used
+in the Actor objective, with the goal of stabilizing value function
+optimization and preventing excessively large updates between suc-
+cessive training iterations. Specifically, we define the value target
+as𝑉𝑖,𝑡
+target = ˆ𝐴𝑖
+𝑡+𝑉𝜙(𝑠𝑖
+𝑡), where ˆ𝐴𝑖
+𝑡 is the estimated advantage and
+𝑉𝜙(𝑠𝑖
+𝑡) is the current value prediction. To further improve training
+stability, we introduce a clipped value estimate
+˜𝑉𝜙(𝑠𝑖
+𝑡)=clip  𝑉𝜙(𝑠𝑖
+𝑡), 𝑉𝜙old(𝑠𝑖
+𝑡)−𝜖, 𝑉𝜙old(𝑠𝑖
+𝑡)+𝜖 ,(11)
+where the clipping range is centered at the prediction of the old
+value network parameterized by𝜙old. This design constrains the
+change in value prediction within a local trust region and makes
+the regression objective more robust during training:
+LCritic(𝜙)=
+∑︁
+𝑖
+∑︁
+𝑡
+max
+( 
+𝑉𝜙(𝑠𝑖
+𝑡)−𝑉 𝑖,𝑡
+target
+ 2
+,
+
+˜𝑉𝜙(𝑠𝑖
+𝑡)−𝑉 𝑖,𝑡
+target
+ 2
+)
+.(12)
+Each training iteration begins with a complete rollout. The data
+passes through the Query Planner, Retriever, Evidence Filter, MB-
+MoE, RAAF, and Emotion Generator, and the resulting trajectories
+are stored in the replay buffer. We then compute rewards, advan-
+tages, and value targets for the three agents. Several PPO epochs
+update the Actor and Critic parameters in parallel. After training,
+we discard the Critic and the SFT reference model. Inference and
+evaluation use only the optimized shared Actor and the updated
+MB-MoE and RAAF modules.
+4 Experiments
+Our experiments evaluate AffectAgent across different MLLMs
+and missing-modality settings and compare it with existing RAG
+methods. We also validate its core designs and present parameter
+analyses and case studies.
+4.1 Experimental Setup
+Datasets and Evaluation.We evaluate our method on theMER-
+UniBenchbenchmark [ 32], which covers three representative mul-
+timodal emotion understanding settings: Basic Emotion Recog-
+nition, Sentiment Analysis, and Fine-grained Emotion Recogni-
+tion. Following the benchmark protocol, we report the primary
+metric for each dataset:HITfor MER2023, MER2024, MELD, and
+IEMOCAP;W AFfor MOSI, MOSEI, SIMS, and SIMS v2; and 𝐹𝑠
+for OV-MERD+. In addition, we build a multimodal retrieval li-
+brary from the MER2025 [32] training set and jointly train on this
+dataset, which serves as the external evidence source for retrieval-
+augmented emotion reasoning. All methods are evaluated under
+the same protocol for fair comparison.
+Implementation Details.We use E5 [ 52] for text retrieval and
+a FAISS-based nearest-neighbor retriever [25] for multimodal re-
+trieval. The selector receives 𝐾 evidence samples as input. We
+evaluate seven MLLMs, including emotion-oriented models, i.e., Af-
+fectGPT [32] and Emotion-LLaMA [10], and general-purpose mod-
+els, i.e., Video-LLaMA [73], Video-LLaMA2 [11], VideoChat [29],
+ChatBridge[78], and PandaGPT[49]. We further compare with three
+RAG baselines: Rewrite-Retrieve-Read [40], BGM [26], and RAG-
+DDR [31].
+4.2 Main Results across Different MLLMs
+Table 1 reports the full-modality results across different MLLM
+backbones. AffectAgent consistently improves all compared models
+on MER-UniBench, covering Basic Emotion Recognition, Sentiment
+--- PAGE 6 ---
+MM ’26, November 10–14, 2026, Rio de Janeiro, Brazil Wang et al.
+Table 1: Results on MER-UniBench. For each dataset, we report its primary evaluation metric. The gray-shaded columns
+denote the primary ranking metrics, the best results are highlighted in bold, and the second-best results are underlined. Our
+AffectAgentconsistently outperforms different baseline models.
+Model Modality Basic Sentiment Fine-grained MeanA V T MER2023 MER2024 MELD IEMOCAP MOSI MOSEI SIMS SIMS v2 OV-MERD+
+Video-LLaMA [73]✓ ✓ ✓ 14.52 13.56 17.65 15.68 54.55 46.52 58.56 56.32 13.98 32.37
++ AffectAgent 22.75↑8.23 22.71↑9.15 24.07↑6.42 23.49↑7.81 58.90↑4.35 52.14↑5.62 61.70↑3.14 60.40↑4.08 22.65↑8.67 38.75↑6.38
+VideoChat [29]✓ ✓ ✓ 16.89 15.65 19.55 16.98 56.02 48.65 59.68 57.65 15.02 34.01
++ AffectAgent 24.30↑7.41 23.87↑8.22 25.38↑5.83 23.93↑6.95 61.14↑5.12 54.96↑6.31 63.93↑4.25 61.53↑3.88 22.36↑7.34 40.15↑6.14
+ChatBridge [78]✓ ✓ ✓ 18.06 16.89 20.35 25.02 56.66 49.68 58.62 56.55 15.35 35.24
++ AffectAgent 27.18↑9.12 24.54↑7.65 28.39↑8.04 30.23↑5.21 61.53↑4.87 55.60↑5.92 64.73↑6.11 62.29↑5.74 23.80↑8.45 42.03↑6.79
+Video-LLaMA 2 [11]✓ ✓ ✓ 20.24 18.32 22.08 23.32 54.38 50.12 60.23 58.69 16.58 35.99
++ AffectAgent 28.80↑8.56 27.53↑9.21 29.41↑7.33 29.80↑6.48 60.13↑5.75 56.26↑6.14 64.75↑4.52 63.60↑4.91 24.44↑7.86 42.74↑6.75
+PandaGPT [49]✓ ✓ ✓ 40.21 51.89 37.88 44.04 61.92 67.61 68.38 67.23 37.12 52.92
++ AffectAgent 46.33↑6.12 56.24↑4.35 45.29↑7.41 49.92↑5.88 65.16↑3.24 70.56↑2.95 70.52↑2.14 70.31↑3.08 43.67↑6.55 58.66↑5.74
+Emotion-LLaMA [10]✓ ✓ ✓ 59.38 73.62 46.76 55.47 66.13 67.66 78.32 77.23 52.97 64.17
++ AffectAgent 63.59↑4.21 76.46↑2.84 52.38↑5.62 59.80↑4.33 69.54↑3.41 71.54↑3.88 80.27↑1.95 79.35↑2.12 57.72↑4.75 67.85↑3.68
+AffectGPT [32]✓ ✓ ✓ 78.54 78.80 55.65 60.54 81.30 80.90 88.49 86.18 62.52 74.77
++ AffectAgent 80.69↑2.15 80.66↑1.86 59.07↑3.42 63.39↑2.85 82.73↑1.43 82.67↑1.77 89.43↑0.94 87.33↑1.15 65.13↑2.61 76.78↑2.01
+Table 2: Robustness evaluation under missing-modality settings. A, V, and T denote audio, video, and text, respectively. Results
+show thatAffectAgentconsistently improves performance across different backbone models under various missing-modality
+conditions.
+Model Modality Basic Sentiment Fine-grained MeanA V T MER2023 MER2024 MELD IEMOCAP MOSI MOSEI SIMS SIMS v2 OV-MERD+
+PandaGPT [49]✓ ✓× 28.15 32.40 26.50 31.20 55.30 52.10 54.20 50.50 25.40 39.53
++ AffectAgent 32.27↑4.12 35.95↑3.55 31.71↑5.21 36.03↑4.83 57.45↑2.15 54.94↑2.84 56.12↑1.92 52.91↑2.41 29.76↑4.36 43.01↑3.48
+Emotion-LLaMA [10]✓ ✓× 45.20 56.80 35.40 42.10 56.50 58.20 65.30 64.10 40.50 51.57
++ AffectAgent 49.01↑3.81 58.94↑2.14 39.52↑4.12 45.66↑3.56 58.73↑2.23 60.65↑2.45 67.16↑1.86 66.02↑1.92 44.35↑3.85 54.44↑2.87
+AffectGPT [32]✓ ✓× 65.20 66.80 48.50 52.40 72.10 70.30 78.40 76.50 52.60 64.76
++ AffectAgent 68.05↑2.85 68.92↑2.12 51.64↑3.14 55.15↑2.75 74.02↑1.92 72.15↑1.85 79.81↑1.41 78.02↑1.52 55.53↑2.93 67.03↑2.27
+PandaGPT [49]✓×✓ 33.57 39.04 31.91 36.55 66.06 61.33 62.93 58.88 31.33 46.84
++ AffectAgent 37.72↑4.15 42.46↑3.42 35.76↑3.85 40.67↑4.12 66.71↑0.65 63.17↑1.84 65.08↑2.15 60.93↑2.05 35.01↑3.68 49.72↑2.88
+Emotion-LLaMA [10]✓×✓ 52.15 64.30 41.25 49.60 62.40 63.80 72.15 70.40 48.20 58.25
++ AffectAgent 55.56↑3.41 67.15↑2.85 44.89↑3.64 52.82↑3.22 64.55↑2.15 65.88↑2.08 74.07↑1.92 72.54↑2.14 51.55↑3.35 61.00↑2.75
+AffectGPT [32]✓×✓ 72.94 73.41 56.63 55.68 83.46 80.74 82.99 83.75 59.98 72.18
++ AffectAgent 74.79↑1.85 74.93↑1.52 57.87↑1.24 57.83↑2.15 83.81↑0.35 81.86↑1.12 84.44↑1.45 84.93↑1.18 62.02↑2.04 73.61↑1.43
+PandaGPT [49]×✓ ✓ 39.13 47.16 38.33 47.21 58.50 64.25 62.07 65.25 35.07 50.77
++ AffectAgent 42.98↑3.85 50.28↑3.12 41.98↑3.65 49.75↑2.54 61.35↑2.85 66.86↑2.61 64.41↑2.34 67.47↑2.22 39.22↑4.15 53.81↑3.04
+Emotion-LLaMA [10]×✓ ✓ 55.40 68.10 44.50 52.30 64.50 65.20 75.60 74.10 50.80 61.17
++ AffectAgent 58.35↑2.95 70.44↑2.34 47.65↑3.15 55.12↑2.82 66.85↑2.35 67.71↑2.51 77.44↑1.84 76.05↑1.95 53.92↑3.12 63.73↑2.56
+AffectGPT [32]×✓ ✓ 74.58 75.29 57.63 62.19 82.39 81.57 87.20 86.29 61.65 74.31
++ AffectAgent 76.23↑1.65 76.71↑1.42 58.78↑1.15 63.27↑1.08 82.87↑0.48 82.42↑0.85 88.42↑1.22 87.23↑0.94 63.50↑1.85 75.49↑1.18
+Table 3: Performance comparison of different RAG methods on emotion recognition datasets. To ensure a fair comparison, all
+RAG methods are applied to the same MLLM using full-modality inputs (audio, video, and text). Our proposedAffectAgent
+consistently outperforms existing RAG baselines across all datasets.
+Method Basic Sentiment Fine-grained MeanMER2023 MER2024 MELD IEMOCAP MOSI MOSEI SIMS SIMS v2 OV-MERD+
+No RAG 78.54 78.80 55.65 60.54 81.30 80.90 88.49 86.18 62.52 74.77
+Rewrite-Retrieve-Read [40]78.39 78.76 55.58 60.42 81.36 80.83 88.52 86.13 62.47 74.72
+BGM [26] 78.68 79.03 55.88 60.77 81.62 81.18 88.73 86.41 62.81 75.01
+RAG-DDR [31] 79.12 79.38 56.33 61.27 81.98 81.54 89.13 86.82 63.21 75.42
+AffectAgent (Ours) 80.69↑2.15 80.66↑1.86 59.07↑3.42 63.39↑2.85 82.73↑1.43 82.67↑1.77 89.43↑0.94 87.33↑1.15 65.13↑2.61 76.78↑2.01
+Analysis, and Fine-grained Emotion Recognition. The gains are
+observed in both overall mean scores and most individual datasets,
+demonstrating its broad compatibility with diverse multimodal
+LLMs and effectiveness for multimodal emotion reasoning.
+The improvements are pronounced on general-purpose MLLMs,
+including Video-LLaMA, VideoChat, ChatBridge, Video-LLaMA2
+and PandaGPT. Compared with stronger backbones, these models
+benefit more from AffectAgent, with mean scores increasing from
+32.37 to 38.75, 34.01 to 40.15, 35.24 to 42.03, 35.99 to 42.74, and 52.92
+--- PAGE 7 ---
+AffectAgent: Multi-Agent Reasoning for Multimodal Emotion Recognition MM ’26, November 10–14, 2026, Rio de Janeiro, Brazil
+to 58.66, respectively. Similar gains are observed across Basic Emo-
+tion Recognition, Sentiment Analysis, and Fine-grained Emotion
+Recognition, indicating that AffectAgent is especially effective for
+general-purpose MLLMs with lower performance.
+Stable gains are also observed on stronger affect-oriented back-
+bones, including Emotion-LLaMA and AffectGPT. Although the
+absolute improvements are smaller on these models, the gains re-
+main consistent across datasets and task settings. This indicates
+that AffectAgent is not only useful for weaker backbones, but can
+also provide additional benefits for models that already have strong
+affective knowledge. Moreover, the improvements are observed
+across all three task groups in MER-UniBench, rather than being
+limited to a single benchmark. This suggests that the proposed
+framework generalizes well across affective tasks with different
+label granularity and reasoning difficulty, and works as a generally
+effective retrieval-augmented reasoning framework rather than a
+backbone-specific add-on.
+4.3 Robustness to Missing Modalities
+Table 2 presents the experimental results under missing-modality
+settings. When a modality is missing, we directly supplement it
+with retrieved multimodal perceptual evidence. Overall, AffectA-
+gent consistently improves the performance of all compared mod-
+els across different modality combinations, includingA+V,A+T,
+andV+T. This demonstrates that the proposed framework remains
+effective when a single modality is unavailable, showing strong
+robustness to incomplete multimodal inputs.
+We observe that the improvement margins vary across modality
+combinations. In general, larger gains occur when the missing
+modality leads to a more severe loss of emotional evidence, while
+stable improvements are still maintained under relatively stronger
+modality combinations. These results indicate that AffectAgent
+not only enhances performance in the full-modality setting, but
+also improves the robustness of MLLMs under missing-modality
+conditions.
+Table 4: Stepwise effectiveness of our components. We utilize
+the generic MLLM Video-LLaMA2 as the base model. ΔHIT
+indicates the absolute improvement over the zero-shot base-
+line.
+SFT Retrieval MER2023 MER2024
+HIT↑ΔHIT HIT↑ΔHIT
+× × 20.24 — 18.32 —
+✓× 24.12+3.88 22.45+4.13
+✓Naive RAG 26.58+6.34 24.71+6.39
+✓ AffectAgent 28.80 +8.56 27.53 +9.21
+4.4 Comparison with RAG Methods
+Table 3 compares AffectAgent with existing RAG methods under
+the same full-modality setting. Overall, AffectAgent achieves the
+best results on all datasets and obtains the highest mean score
+of 76.78, consistently outperforming Rewrite-Retrieve-Read, BGM,
+and RAG-DDR. This indicates that directly applying general RAG
+strategies to multimodal emotion recognition is insufficient, since
+Table 5: Ablation on Multi-Agent coordination and Evidence
+Structures based on Video-LLaMA2. All variants retain pri-
+mary evidence. ΔHIT indicates the performance drop com-
+pared to the full framework.
+Planner Filter Confuse Evid. Counter Evid.MER2023 MER2024
+HIT↑ΔHIT HIT↑ΔHIT
+×✓ ✓ ✓ 27.15−1.65 25.86−1.67
+✓×✓ ✓ 27.94−0.86 26.65−0.88
+× ×✓ ✓ 26.58−2.22 24.71−2.82
+✓ ✓× × 27.42−1.38 26.11−1.42
+✓ ✓ ✓× 28.11−0.69 26.75−0.78
+✓ ✓ ✓ ✓ 28.80 — 27.53 —
+the task requires not only semantically relevant retrieval but also
+affect-aware evidence selection and reasoning. The consistent gains
+across Basic Emotion Recognition, Sentiment Analysis, and Fine-
+grained Emotion Recognition further verify that AffectAgent can
+more effectively exploit external evidence for multimodal emotion
+understanding.
+4.5 Ablation Study
+Table 4 shows the stepwise gains of our framework on MER2023 and
+MER2024, which with Video-LLaMA2 as the backbone. SFT already
+improves the zero-shot baseline by +3.88 and +4.13 HIT, and naive
+retrieval further boosts performance to +6.34 and +6.39, confirming
+the value of external evidence. Our full AffectAgent achieves the
+best results on both datasets, reaching 28.80 and 27.53 HIT, which
+means +8.56 and +9.21 over zero-shot. These results indicate that
+the gain comes not only from retrieval itself, but also from the
+proposed affect-oriented retrieval and reasoning framework.
+Table 5 further examines the roles of multi-agent coordination
+and evidence structures, where all variants retain primary evidence.
+Removing either the Planner or the Filter degrades performance,
+with a larger drop from removing the Planner (-1.65/-1.67) than
+the Filter (-0.86/-0.88), while removing both causes the largest loss
+and reduces the model exactly to the naive retrieval setting in
+Table 4. Likewise, removing confusion or counter evidence also
+hurts performance, with confusion evidence contributing more
+than counter evidence. This shows that primary evidence alone
+is insufficient for robust emotion reasoning, and the full model
+performs best only when both agents and all evidence structures
+are jointly enabled. More ablation experiments can be found in the
+supplementary material.
+4.6 Visualization Experiments
+To examine RAAF and MB-MoE, we visualize their behavior on a
+randomly sampled subset of the MER2023 evaluation set using Af-
+fectGPT as the MLLM. The left plot in Fig. 4 compares performance
+gains in percentage points from direct use of retrieved perceptual
+evidence and from RAAF under helpful, ordinary, and conflicting
+retrieval. The right plot shows the average routing weights of four
+experts under balanced, video-led, audio-led, and conflicting inputs.
+RAAF produces larger gains than direct evidence use in all three
+conditions. The improvement is largest under helpful retrieval and
+remains clear under ordinary and conflicting retrieval. This indi-
+cates that RAAF uses complementary evidence without uniformly
+amplifying all retrieved information. The routing weights also vary
+--- PAGE 8 ---
+MM ’26, November 10–14, 2026, Rio de Janeiro, Brazil Wang et al.
+Multimodal Input
+What’s the trouble with this? You
+are helping the little puppy. I’m also
+very happy that you trust us so much.
+The speaker expresses warm
+happiness, appreciation, and support…
+The speaker sounds polite, calm, and 
+encouraging, but the emotion…
+Although the utterance contains 
+positive interpersonal language…
+Thank you, Manager Siqin, for your 
+care for me…
+Hao Liangping, Xiao Ai Liangping,
+you can rest assured.
+Don't worry, Caiying is fine. I will 
+make decisions for you.
+happy
+Multimodal Input
+If you're really feeling unwell, you 
+should go to the hospital immediately.
+The speaker is worried about the
+other person's condition…
+The speaker may also be interpreted 
+as caring for and advising…
+The speaker may also simply be giving
+practical and rational advice…
+I'm worried that if you know about 
+this. Just Jier will be implicated.
+If the emperor is happy, just say a 
+few more words to him.
+So I advise you to speak as little as 
+possible, if you can bear it…
+Sad
+Multimodal Input
+No, absolutely not! I am your father,
+I have to be responsible for your 
+future..
+The speaker shows strong rejection,
+parental authority…
+The speaker may be issuing a stern 
+warning or forceful dissuasion…
+The speaker may also be interpreted
+as expressing parental protection…
+I'm arresting you right now, you're 
+so tough. You are not me who…
+This way, I'm telling you that you will 
+get into trouble sooner or later.
+Since you want to protect others, I 
+will do my best to protect you.
+Sad
+Figure 3: Illustration of three representative case studies, showing smooth success, query deviation with a correct final prediction,
+and query deviation with an incorrect final prediction.
+Help Ord. Conf.
+0
+1
+2Gain (pp)
+(a) RAAF
+Retrieved
+RAAF
+E1 E2 E3 E4
+Bal.
+V
+A
+Conf.
+0.15 0.14 0.47 0.24
+0.30 0.06 0.42 0.23
+0.06 0.28 0.44 0.22
+0.11 0.09 0.36 0.43
+(b) MB-MoE
+Figure 4: Visualization of RAAF and MB-MoE in AffectAgent
+on sampled MER2023 data with AffectGPT as the backbone.
+(a) Performance gain (pp) under different retrieval conditions.
+(b) Average expert routing weights under different input
+states.
+with the input state. E3 remains dominant, while E1, E2, and E4 re-
+spond more strongly to video-led, audio-led, and conflicting inputs,
+respectively. These patterns show that the two modules adapt to
+the quality and modality balance of the input.
+4.7 Case Study
+Figure 3 shows both the robustness and limitations of AffectAgent.
+In the left case, the generated queries align with the underlying
+emotional cues, allowing the retriever to return relevant evidence
+and produce a correct prediction. In the middle case, some query
+drift occurs during reasoning, but the retrieved evidence retains
+the dominant emotional signal and the model recovers the correct
+result. In the right case, the drift introduces misleading evidence
+that gradually affects later evidence selection and reasoning and
+leads to an incorrect prediction. These cases show that AffectAgent
+tolerates moderate errors in intermediate decisions but remains
+sensitive when the evidence is severely distorted or misaligned
+with the true emotional state.
+5 Conclusion
+We propose AffectAgent, an affect-oriented multi-agent retrieval-
+augmented framework for multimodal emotion recognition. It coor-
+dinates query planning, evidence filtering, and emotion generation
+for reliable fine-grained reasoning. MB-MoE balances modality
+contributions, while RAAF supplements missing information with
+retrieved evidence. Together, they improve cross-modal fusion and
+robustness under incomplete modalities, providing an effective
+solution for accurate multimodal emotion recognition.
+Acknowledgments
+This work was supported by the National Natural Science Founda-
+tion of China (Grant No. 62576076), the CCF-Tencent Rhino-Bird
+Open Research Fund, the Guangdong Research Team for Com-
+munication and Sensing Integrated with Intelligent Computing
+(Project No. 2024KCXTD047), the Open Research Fund from Guang-
+dong Laboratory of Artificial Intelligence and Digital Economy
+(SZ) (Grant No. GML-KF-26-17), the Guangdong Basic and Ap-
+plied Basic Research Foundation (Grant Nos. 2026A1515010184,
+2023A1515140037, and 2025B1515120017), and the Guangdong Provin-
+cial Key Laboratory (Grant No. 2023B1212060076). The computa-
+tional resources were supported by the SongShan Lake HPC Center
+(SSL-HPC) at Great Bay University.
+--- PAGE 9 ---
+AffectAgent: Multi-Agent Reasoning for Multimodal Emotion Recognition MM ’26, November 10–14, 2026, Rio de Janeiro, Brazil
+References
+[1] Mohammad Mahdi Abootorabi, Amirhosein Zobeiri, Mahdi Dehghani, Moham-
+madali Mohammadkhani, Bardia Mohammadi, Omid Ghahroodi, Mahdieh Soley-
+mani Baghshah, and Ehsaneddin Asgari. 2025. Ask in Any Modality: A Compre-
+hensive Survey on Multimodal Retrieval-Augmented Generation. InFindings of
+the Association for Computational Linguistics: ACL 2025.
+[2] Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Sil, and Hannaneh Hajishirzi. 2024.
+Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection.
+InProceedings of the 12th International Conference on Learning Representations
+(ICLR).
+[3] Julia Belikova et al. 2024. DeepPavlov at SemEval-2024 Task 3: Multimodal Large
+Language Models in Emotion Reasoning. InProceedings of the 18th International
+Workshop on Semantic Evaluation (SemEval-2024).
+[4] Kaifeng Chen, Lechao Cheng, Jiyang Li, Shengeng Tang, Fan Zhang, Yantao
+Pan, Yaxiong Wang, Tuanrui Hui, and Zhun Zhong. 2026. Robust Trajectory
+Distillation: Hybrid Reweighting Meets Teacher-Inspired Targets. InEuropean
+Conference on Computer Vision.
+[5] Shuimu Chen, Yuteng Chen, Yuanshen Guan, Zebang Cheng, Zeyu Zhang,
+Shengqian Qin, Bin Xia, Jiaran Li, Wenming Yang, and Fei Ma. 2026. Reflect-R1:
+Evidence-Driven Reflection for Self-Correction in Long Video Understanding.
+arXiv:2606.27922 [cs.CV]
+[6] Wenhu Chen, Hexiang Hu, Xi Chen, Pat Verga, and William Cohen. 2022. MuRAG:
+Multimodal Retrieval-Augmented Generator for Open Question Answering over
+Images and Text. InProceedings of the 2022 Conference on Empirical Methods in
+Natural Language Processing (EMNLP). 5558–5570.
+[7] Yiqun Chen, Lingyong Yan, Weiwei Sun, Xinyu Ma, Yi Zhang, Shuaiqiang Wang,
+Dawei Yin, Yiming Yang, and Jiaxin Mao. 2025. Improving Retrieval-Augmented
+Generation through Multi-Agent Reinforcement Learning. InAdvances in Neural
+Information Processing Systems (NeurIPS).
+[8] Lechao Cheng, Jiahui Li, Jingxuan He, Shengeng Tang, Gang Huang, Tianrui
+Hui, Yaxiong Wang, and Zhun Zhong. 2026. SplitGaussian: Reconstructing
+Dynamic Scenes via Visual Geometry Decomposition. InProceedings of the ACM
+International Conference on Multimedia.
+[9] Zebang Cheng, Shuimu Chen, Boxue Yang, Yuanshen Guan, Jingyi Chen,
+Zheng Lian, Xiaojiang Peng, Fei Ma, Laizhong Cui, and Qi Tian. 2026. Om-
+niOPSD: Rationale-Privileged On-Policy Self-Distillation for Affective Comput-
+ing. arXiv:2606.15920 [cs.CV]
+[10] Zebang Cheng, Zhi-Qi Cheng, Jun-Yan He, Jingdong Sun, Kai Wang, Yuxiang
+Lin, Zheng Lian, Xiaojiang Peng, and Alexander G. Hauptmann. 2024. Emotion-
+LLaMA: Multimodal Emotion Recognition and Reasoning with Instruction Tun-
+ing. InAdvances in Neural Information Processing Systems.
+[11] Zesen Cheng, Sicong Leng, Hang Zhang, Yifei Xin, Xin Li, Guanzheng Chen,
+Yongxin Zhu, Wenqi Zhang, Ziyang Luo, Deli Zhao, and Lidong Bing. 2024.
+VideoLLaMA 2: Advancing Spatial-Temporal Modeling and Audio Understanding
+in Video-LLMs.arXiv preprint arXiv:2406.07476(2024).
+[12] Zebang Cheng, Yuxiang Lin, Zhaoru Chen, Xiang Li, Shuyi Mao, Fan Zhang,
+Daijun Ding, Bowen Zhang, and Xiaojiang Peng. 2023. Semi-supervised multi-
+modal emotion recognition with expression MAE. InProceedings of the 31st ACM
+International Conference on Multimedia. 9436–9440.
+[13] Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. 2019. BERT:
+Pre-training of deep bidirectional transformers for language understanding. In
+Proceedings of the 2019 Conference of the North American Chapter of the Association
+for Computational Linguistics: Human Language Technologies. 4171–4186.
+[14] Moataz El Ayadi, Mohamed S Kamel, and Fakhri Karray. 2011. Survey on speech
+emotion recognition: Features, classification schemes, and databases.Pattern
+Recognition44, 3 (2011), 572–587.
+[15] Yun Gao, Yun Xiong, Meng Wang, and Haofen Wang. 2024. Modular RAG:
+Transforming RAG Systems into LEGO-like Reconfigurable Frameworks.arXiv
+preprint arXiv:2407.21059(2024).
+[16] Wei Han, Hui Chen, and Soujanya Poria. 2021. Improving multimodal fusion
+with hierarchical mutual information maximization for multimodal sentiment
+analysis. InProceedings of the 2021 Conference on Empirical Methods in Natural
+Language Processing. 9180–9192.
+[17] Jingxuan He, Lechao Cheng, Chaowei Fang, Zunlei Feng, Tingting Mu, and
+Mingli Song. 2024. Progressive Feature Self-Reinforcement for Weakly Super-
+vised Semantic Segmentation. InProceedings of the AAAI Conference on Artificial
+Intelligence, Vol. 38. 2085–2093. doi:10.1609/aaai.v38i3.27980
+[18] Jingxuan He, Lechao Cheng, Chaowei Fang, Dingwen Zhang, Zhangye Wang,
+and Wei Chen. 2023. Mitigating Undisciplined Over-Smoothing in Transformer
+for Weakly Supervised Semantic Segmentation. arXiv:2305.03112 [cs.CV]
+[19] Ziniu Hu, Ahmet Iscen, Chen Sun, Zirui Wang, Kai-Wei Chang, Yizhou Sun,
+Cordelia Schmid, David A. Ross, and Alireza Fathi. 2023. REVEAL: Retrieval-
+Augmented Visual-Language Pre-Training with Multi-Source Multimodal Knowl-
+edge Memory. InProceedings of the IEEE/CVF Conference on Computer Vision and
+Pattern Recognition (CVPR). 23369–23379.
+[20] Libo Huang, Xiangqi Li, Jiarui Zhao, Zhulin An, Chuanguang Yang, Boyu Diao,
+Fei Wang, Yan Zeng, Zhifeng Hao, and Yongjun Xu. 2026. PrePrompt: Predictive
+Prompting for Class Incremental Learning. InProceedings of the ACM SIGKDD
+Conference on Knowledge Discovery and Data Mining.
+[21] Libo Huang, Yan Zeng, Chuanguang Yang, Zhulin An, Boyu Diao, and Yongjun
+Xu. 2024. eTag: Class-Incremental Learning via Embedding Distillation and
+Task-Oriented Generation. InProceedings of the AAAI Conference on Artificial
+Intelligence, Vol. 38. 12591–12599. doi:10.1609/aaai.v38i11.29153
+[22] Zhexian Huang, Bo Zhao, Hui Ma, Zhishu Liu, Jie Zhang, Ruixin Zhang, Shouhong
+Ding, and Zitong Yu. 2026. Complementarity-Supervised Spectral-Band Routing
+for Multimodal Emotion Recognition.arXiv preprint arXiv:2603.13340(2026).
+[23] Ao Jia, Yu He, Yazhou Zhang, Sagar Uprety, Dawei Song, and Christina Lioma.
+2022. Beyond emotion: A multi-modal dataset for human desire understanding. In
+Proceedings of the 2022 Conference of the North American Chapter of the Association
+for Computational Linguistics: Human Language Technologies. 1512–1522.
+[24] Zhengbao Jiang, Frank F. Xu, Luyu Gao, Zhiqing Sun, Qian Liu, Jane Dwivedi-Yu,
+Yiming Yang, Jamie Callan, and Graham Neubig. 2023. Active Retrieval Aug-
+mented Generation. InProceedings of the 2023 Conference on Empirical Methods
+in Natural Language Processing (EMNLP). 7969–7992.
+[25] Jeff Johnson, Matthijs Douze, and Hervé Jégou. 2019. Billion-scale similarity
+search with GPUs.IEEE Transactions on Big Data7, 3 (2019), 535–547.
+[26] Zixuan Ke, Weize Kong, Cheng Li, Mingyang Zhang, Qiaozhu Mei, and Michael
+Bendersky. 2024. Bridging the Preference Gap between Retrievers and LLMs.
+arXiv preprint arXiv:2401.06954(2024).
+[27] Zhenglun Kong, Yize Li, Fanhu Zeng, Lei Xin, Shvat Messica, Xue Lin, Pu Zhao,
+Manolis Kellis, Hao Tang, and Marinka Zitnik. 2025. Token Reduction Should
+Go Beyond Efficiency in Generative Models – From Vision, Language to Multi-
+modality. arXiv:2505.18227 [cs.LG] https://arxiv.org/abs/2505.18227
+[28] Shanglin Lei, Guanting Dong, Xiaoping Wang, Keheng Wang, Runqi Qiao, and
+Sirui Wang. 2023. InstructERC: Reforming Emotion Recognition in Conversation
+with Multi-task Retrieval-Augmented Large Language Models.arXiv preprint
+arXiv:2309.11911(2023).
+[29] Kunchang Li, Yinan He, Yi Wang, Yizhuo Li, Wenhai Wang, Ping Luo, Yali Wang,
+Limin Wang, and Yu Qiao. 2025. VideoChat: Chat-centric video understanding.
+Science China Information Sciences68, 10 (2025), 200102.
+[30] Shan Li and Weihong Deng. 2022. Deep facial expression recognition: A survey.
+IEEE Transactions on Affective Computing13, 3 (2022), 1195–1215.
+[31] Xinze Li, Sen Mei, Zhenghao Liu, Yukun Yan, Shuo Wang, Shi Yu, Zheni Zeng, Hao
+Chen, Ge Yu, Zhiyuan Liu, Maosong Sun, and Chenyan Xiong. 2025. RAG-DDR:
+Optimizing Retrieval-Augmented Generation Using Differentiable Data Rewards.
+InProceedings of the 13th International Conference on Learning Representations
+(ICLR).
+[32] Zheng Lian, Haoyu Chen, Lan Chen, Haiyang Sun, Licai Sun, Yong Ren, Zebang
+Cheng, Bin Liu, Rui Liu, Xiaojiang Peng, Jiangyan Yi, and Jianhua Tao. 2025.
+AffectGPT: A New Dataset, Model, and Benchmark for Emotion Understanding
+with Multimodal Large Language Models. InProceedings of the 42nd International
+Conference on Machine Learning.
+[33] Tian Liang, Zhiwei He, Wenxiang Jiao, Xing Wang, Yan Wang, Rui Wang, Yujiu
+Yang, Shuming Shi, and Zhaopeng Tu. 2024. Encouraging Divergent Thinking in
+Large Language Models through Multi-Agent Debate. InProceedings of the 2024
+Conference on Empirical Methods in Natural Language Processing (EMNLP).
+[34] Zhun Liu, Ying Shen, Varun Bharadhwaj Lakshminarasimhan, Paul Pu Liang,
+Amir Zadeh, and Louis-Philippe Morency. 2018. Efficient low-rank multimodal
+fusion with modality-specific factors. InProceedings of the 56th Annual Meeting
+of the Association for Computational Linguistics. 2247–2256.
+[35] Zhishu Liu, Kaishen Yuan, Bo Zhao, Hui Ma, and Zitong Yu. 2026. AULLM++:
+Structured-Token-Conditioned Large Language Models for Micro-Expression
+Action Unit Detection. arXiv:2603.08387 [cs.CV] https://arxiv.org/abs/2603.08387
+[36] Zhishu Liu, Kaishen Yuan, Bo Zhao, Yong Xu, and Zitong Yu. 2025. AU-LLM:
+Micro-Expression Action Unit Detection via Enhanced LLM-Based Feature Fusion.
+InChinese Conference on Biometric Recognition. Springer, 355–365.
+[37] Fei Ma, Yucheng Yuan, Yifan Xie, Hongwei Ren, Ivan Liu, Ying He, Fuji Ren,
+Fei Richard Yu, and Shiguang Ni. 2025. Generative Technology for Human
+Emotion Recognition: A Scoping Review.Information Fusion115 (2025), 102753.
+doi:10.1016/j.inffus.2024.102753
+[38] Hui Ma, Ajian Liu, Xun Lin, Hugo Jair Escalante, Isabelle Guyon, Jun Wan, Zhen
+Lei, and Yanyan Liang. 2026. CM-CLIP: Few-shot Cross-modal Generalization
+for Face Anti-spoofing via Prompt Learning.Machine Intelligence Research23, 2
+(2026), 366–382. doi:10.1007/s11633-025-1575-z
+[39] H. Ma, A. Liu, S. Xue, Z. Hu, and Z. Lei. 2026. CLIP-SA: CLIP-Guided Semantic
+Alignment for Generalizable Face Anti-spoofing.IEEE Transactions on Multimedia
+(April 2026), 1–16. Early Access.
+[40] Xinbei Ma, Yeyun Gong, Pengcheng He, Hai Zhao, and Nan Duan. 2023.
+Query rewriting for retrieval-augmented large language models.arXiv preprint
+arXiv:2305.14283(2023).
+[41] Lang Mei, Siyu Mo, Zhihan Yang, and Chong Chen. 2025. A Survey of Multimodal
+Retrieval-Augmented Generation.arXiv preprint arXiv:2504.08748(2025).
+[42] Long Ouyang, Jeffrey Wu, Xu Jiang, Diogo Almeida, Carroll L. Wainwright,
+Pamela Mishkin, Chong Zhang, Sandhini Agarwal, Katarina Slama, Alex Ray,
+John Schulman, Jacob Hilton, Fraser Kelton, Luke Miller, Maddie Simens, Amanda
+--- PAGE 10 ---
+MM ’26, November 10–14, 2026, Rio de Janeiro, Brazil Wang et al.
+Askell, Peter Welinder, Paul F. Christiano, Jan Leike, and Ryan Lowe. 2022. Train-
+ing Language Models to Follow Instructions with Human Feedback. InAdvances
+in Neural Information Processing Systems, Vol. 35. 27730–27744.
+[43] Vittorio Pipoli, Alessia Saporita, Federico Bolelli, Marcella Cornia, Lorenzo
+Baraldi, Costantino Grana, Rita Cucchiara, and Elisa Ficarra. 2025. MISSRAG:
+Addressing the Missing Modality Challenge in Multimodal Large Language Mod-
+els. InProceedings of the IEEE/CVF International Conference on Computer Vision
+(ICCV).
+[44] Wasifur Rahman, Md Kamrul Hasan, Sangwu Lee, AmirAli Bagher Zadeh,
+Chengfeng Mao, Louis-Philippe Morency, and Ehsan Hoque. 2020. Integrating
+multimodal information in large pretrained transformers. InProceedings of the
+58th Annual Meeting of the Association for Computational Linguistics. 2359–2369.
+[45] Björn W Schuller. 2018. Speech emotion recognition: Two decades in a nutshell,
+benchmarks, and ongoing trends.Commun. ACM61, 5 (2018), 90–99.
+[46] John Schulman, Philipp Moritz, Sergey Levine, Michael I. Jordan, and Pieter
+Abbeel. 2016. High-Dimensional Continuous Control Using Generalized Advan-
+tage Estimation. InProc. Int. Conf. Learn. Represent. (ICLR). https://arxiv.org/abs/
+1506.02438
+[47] John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov.
+2017. Proximal Policy Optimization Algorithms.arXiv preprint arXiv:1707.06347
+(2017).
+[48] Mohammad Soleymani, David Garcia, Brendan Jou, Björn Schuller, Shih-Fu
+Chang, and Maja Pantic. 2017. A survey of multimodal sentiment analysis.
+Image and Vision Computing65 (2017), 3–14.
+[49] Yixuan Su, Tian Lan, Huayang Li, Jialu Xu, Yan Wang, and Deng Cai. 2023.
+PandaGPT: One Model To Instruction-Follow Them All.arXiv preprint
+arXiv:2305.16355(2023).
+[50] Yao-Hung Hubert Tsai, Martin Q. Ma, Muqiao Yang, Ruslan Salakhutdinov, and
+Louis-Philippe Morency. 2020. Multimodal routing: Improving local and global
+interpretability of multimodal language analysis. InProceedings of the 2020 Con-
+ference on Empirical Methods in Natural Language Processing.
+[51] Kai Wang, Xiaojiang Peng, Jianfei Yang, Debin Meng, and Yu Qiao. 2020. Region
+attention networks for pose and occlusion robust facial expression recognition.
+IEEE Transactions on Image Processing29 (2020), 4057–4069.
+[52] Liang Wang, Nan Yang, Xiaolong Huang, Linjun Yang, Rangan Majumder, and
+Furu Wei. 2024. Multilingual E5 Text Embeddings: A Technical Report.arXiv
+preprint arXiv:2402.05672(2024).
+[53] Tao Wang, X. Lin, Y. Xu, Q. Ye, D. Guo, Sergio Escalera, G. Khoriba, and Z.
+Yu. 2026. Micro-gesture Recognition: A Comprehensive Survey of Datasets,
+Methods, and Challenges.Machine Intelligence Research23, 2 (2026), 308–331.
+doi:10.1007/s11633-025-1629-x
+[54] Yuzhu Wang, Lechao Cheng, Manni Duan, Yongheng Wang, Zunlei Feng, and Shu
+Kong. 2024. Improving Knowledge Distillation via Regularizing Feature Direction
+and Norm. InComputer Vision – ECCV 2024. Springer, 20–37. doi:10.1007/978-3-
+031-72691-0_2
+[55] Yuzhu Wang, Lechao Cheng, Chaowei Fang, Dingwen Zhang, Manni Duan,
+and Meng Wang. 2024. Revisiting the Power of Prompt for Visual Tuning. In
+Proceedings of the 41st International Conference on Machine Learning, Vol. 235.
+PMLR, 50233–50247.
+[56] Yelin Wang, Zijia Song, Chuanguang Yang, Miaoyu Wang, Zhulin An, Libo
+Huang, and Yongjun Xu. 2026. DFM: Difference Feature Modeling with Text-
+Guided Gated Contrastive Loss for Remote Sensing Image Change Captioning.
+arXiv:2606.27410 [cs.CV]
+[57] Yelin Wang, Zijia Song, Shuo Ye, Chuanguang Yang, Miaoyu Wang, Yong
+Xu, Zhulin An, Yongjun Xu, and Zitong Yu. 2026. RSICCLLM: A Multi-
+modal Large Language Model for Remote Sensing Image Change Captioning.
+arXiv:2606.28266 [cs.CV]
+[58] Zhuofan Wen, Zheng Lian, Shun Chen, Hailiang Yao, Longjiang Yang, Bin Liu, and
+Jianhua Tao. 2025. Listen, Watch, and Learn to Feel: Retrieval-Augmented Emo-
+tion Reasoning for Compound Emotion Generation. InFindings of the Association
+for Computational Linguistics: ACL 2025.
+[59] Fangwen Wu, Lechao Cheng, Shengeng Tang, Xiaofeng Zhu, Chaowei Fang,
+Dingwen Zhang, and Meng Wang. 2025. Navigating Semantic Drift in Task-
+Agnostic Class-Incremental Learning. InProceedings of the 42nd International
+Conference on Machine Learning, Vol. 267. PMLR, 67172–67183.
+[60] Qingyun Wu, Gagan Bansal, Jieyu Zhang, Yiran Wu, Beibin Li, Erkang Zhu, Li
+Jiang, Xiaoyun Zhang, Shaokun Zhang, Jiale Liu, Ahmed Hassan Awadallah,
+Ryen W. White, Doug Burger, and Chi Wang. 2023. AutoGen: Enabling Next-Gen
+LLM Applications via Multi-Agent Conversation.arXiv preprint arXiv:2308.08155
+(2023).
+[61] Yiping Xie, Bo Zhao, Mingtong Dai, Jian-Ping Zhou, Yue Sun, Tao Tan, Weicheng
+Xie, Linlin Shen, and Zitong Yu. 2025. Physllm: Harnessing large language models
+for cross-modal remote physiological sensing.arXiv preprint arXiv:2505.03621
+(2025).
+[62] Lei Xin, Caiyun Huang, Hao Li, Shihong Huang, Yuling Feng, Zhenglun Kong,
+Zicheng Liu, Siyuan Li, Chang Yu, Fei Shen, and Hao Tang. 2024. Artificial Intel-
+ligence for Central Dogma-Centric Multi-Omics: Challenges and Breakthroughs.
+arXiv:2412.12668 [q-bio.GN] https://arxiv.org/abs/2412.12668
+[63] Lei Xin, Yuhao Zheng, Ke Cheng, Changjiang Jiang, Zifan Zhang, and Fanhu
+Zeng. 2026. HyTRec: A Hybrid Temporal-Aware Attention Architecture for
+Long Behavior Sequential Recommendation. arXiv:2602.18283 [cs.IR] https:
+//arxiv.org/abs/2602.18283
+[64] Bohao Xing, Zitong Yu, Xin Liu, Kaishen Yuan, Qilang Ye, Weicheng Xie, Huan-
+jing Yue, Jingyu Yang, and Heikki Kälviäinen. 2026. EMO-LLaMA: Enhancing
+Facial Emotion Understanding with Instruction Tuning.International Journal of
+Computer Vision(2026). doi:10.1007/s11263-026-02918-9
+[65] Mingyu Xing, Lechao Cheng, Shengeng Tang, Yaxiong Wang, Zhun Zhong,
+and Meng Wang. 2025. Knowledge Swapping via Learning and Unlearning. In
+Proceedings of the 42nd International Conference on Machine Learning, Vol. 267.
+PMLR, 68889–68899.
+[66] Haiwei Xue, Xiangyang Luo, Zhanghao Hu, Xin Zhang, Xunzhi Xiang, Yuqin
+Dai, Jianzhuang Liu, Zhensong Zhang, Minglei Li, Jian Yang, Fei Ma, Zhiyong
+Wu, Changpeng Yang, Zonghong Dai, and Fei Richard Yu. 2025. Human Motion
+Video Generation: A Survey.IEEE Transactions on Pattern Analysis and Machine
+Intelligence47, 11 (2025), 10709–10730. doi:10.1109/TPAMI.2025.3594034
+[67] Qu Yang, M. Ye, and B. Du. 2024. EmoLLM: Multimodal Emotional Understanding
+Meets Large Language Models.arXiv preprint arXiv:2406.16442(2024).
+[68] Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan,
+and Yuan Cao. 2023. ReAct: Synergizing Reasoning and Acting in Language Mod-
+els. InProceedings of the 11th International Conference on Learning Representations
+(ICLR).
+[69] Michihiro Yasunaga, Armen Aghajanyan, Weijia Shi, Richard James, Jure
+Leskovec, Percy Liang, Mike Lewis, Luke Zettlemoyer, and Wen-tau Yih. 2023.
+Retrieval-Augmented Multimodal Language Modeling. InProceedings of the 40th
+International Conference on Machine Learning (ICML). 39755–39769.
+[70] Chao Yu, Akash Velu, Eugene Vinitsky, Jiaxuan Gao, Yu Wang, Alexandre Bayen,
+and Yi Wu. 2022. The Surprising Effectiveness of PPO in Cooperative Multi-Agent
+Games. InAdvances in Neural Information Processing Systems (NeurIPS), Vol. 35.
+24611–24624.
+[71] Amir Zadeh, Minghai Chen, Soujanya Poria, Erik Cambria, and Louis-Philippe
+Morency. 2017. Tensor fusion network for multimodal sentiment analysis. In
+Proceedings of the 2017 Conference on Empirical Methods in Natural Language
+Processing. 1103–1114.
+[72] AmirAli Bagher Zadeh, Paul Pu Liang, Soujanya Poria, Erik Cambria, and Louis-
+Philippe Morency. 2018. Multimodal language analysis in the wild: CMU-MOSEI
+dataset and interpretable dynamic fusion graph. InProceedings of the 56th Annual
+Meeting of the Association for Computational Linguistics. 2236–2246.
+[73] Hang Zhang, Xin Li, and Lidong Bing. 2023. Video-LLaMA: An Instruction-tuned
+Audio-Visual Language Model for Video Understanding. InProceedings of the
+2023 Conference on Empirical Methods in Natural Language Processing (EMNLP):
+System Demonstrations. 443–453.
+[74] Sitao Zhang, Yimu Pan, and James Z. Wang. 2023. Learning emotion representa-
+tions from verbal and nonverbal communication. InProceedings of the IEEE/CVF
+Conference on Computer Vision and Pattern Recognition. 18993–19004.
+[75] Bo Zhao, Dan Guo, Junzhe Cao, Yong Xu, Bochao Zou, Tao Tan, Yue Sun, and
+Zitong Yu. 2026. Phase-net: Physics-grounded harmonic attention system for effi-
+cient remote photoplethysmography measurement. InProceedings of the IEEE/CVF
+Conference on Computer Vision and Pattern Recognition. 21198–21207.
+[76] Bo Zhao, Dan Guo, Junzhe Cao, Yong Xu, Bochao Zou, Tao Tan, Yue Sun, and
+Zitong Yu. 2026. PHASE-Net: Physics-Grounded Harmonic Attention System
+for Efficient Remote Photoplethysmography Measurement. InProceedings of
+the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR).
+21198–21207.
+[77] Bo Zhao, Fanghua Ye, Yixin Ji, Sicheng Zhao, Xiaojiang Peng, and Zitong Yu.
+2026. AffectVerse: Emotional World Models for Multimodal Affective Computing.
+arXiv:2605.19950 [cs.CV]
+[78] Zijia Zhao, Longteng Guo, Tongtian Yue, Sihan Chen, Shuai Shao, Xinxin Zhu,
+Zehuan Yuan, and Jing Liu. 2023. ChatBridge: Bridging Modalities with Large
+Language Model as a Language Catalyst.arXiv preprint arXiv:2305.16103(2023).
+[79] Deyao Zhu, Jun Chen, Xiaoqian Shen, Xiang Li, and Mohamed Elhoseiny. 2024.
+MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large
+Language Models. InInternational Conference on Learning Representations.
+[80] Yijie Zhu, Jie He, Rui Shao, Kaishen Yuan, Tao Tan, Xiaochen Yuan, and Zitong Yu.
+2026. ΔVLA: Prior-Guided Vision-Language-Action Models via World Knowledge
+Variation.arXiv preprint arXiv:2603.08361(2026).
+[81] Yijie Zhu, Yibo Lyu, Zitong Yu, Rui Shao, Kaiyang Zhou, and Liqiang Nie. 2025.
+EmoSym: A Symbiotic Framework for Unified Emotional Understanding and
+Generation via Latent Reasoning. InProceedings of the 33rd ACM International
+Conference on Multimedia.
+[82] Yijie Zhu, Rui Shao, Ziyang Liu, Jie He, Jizhihui Liu, Jiuru Wang, and Zitong
+Yu. 2026. H-GAR: A Hierarchical Interaction Framework via Goal-Driven
+Observation-Action Refinement for Robotic Manipulation. InProceedings of the
+AAAI Conference on Artificial Intelligence.
+[83] Yijie Zhu, Lingsen Zhang, Zitong Yu, Rui Shao, Tao Tan, and Liqiang Nie. 2025.
+UniEmo: Unifying Emotional Understanding and Generation with Learnable
+Expert Queries.arXiv preprint arXiv:2507.23372(2025).

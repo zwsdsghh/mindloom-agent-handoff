@@ -1,0 +1,43 @@
+{
+  "figure_contract": {
+    "core_conclusion": "Compare nine models across six behavior-anchored dimensions without hiding dataset heterogeneity.",
+    "evidence_chain": "Three dataset panels; each spoke is a dual-judge case-level mean on the native 0-2 scale.",
+    "archetype": "quantitative grid",
+    "backend": "python",
+    "exports": [
+      "svg",
+      "pdf",
+      "png_300dpi",
+      "tiff_600dpi"
+    ]
+  },
+  "input_case_rows": 2747,
+  "source_rows": 162,
+  "datasets": [
+    "PsyDTCorpus",
+    "audio_transcription_ABC",
+    "audio_transcription_family"
+  ],
+  "models": [
+    "qwen3.8-27b",
+    "qwen3-32b",
+    "medgemma-27b-it",
+    "qwen3-omni-30b",
+    "qwen3-omni-30b-base",
+    "qwen3-4b",
+    "lingshu-32b",
+    "hulu-med-32b",
+    "qwen2.5-vl-7b"
+  ],
+  "dimensions": [
+    "contextual_fit",
+    "empathic_attunement",
+    "counseling_process",
+    "clinical_next_step",
+    "factual_boundary",
+    "language_utility"
+  ],
+  "scale": "raw_0_2_no_per_spoke_normalization",
+  "exclusions": [],
+  "reference_highlight": "qwen3-omni-30b"
+}

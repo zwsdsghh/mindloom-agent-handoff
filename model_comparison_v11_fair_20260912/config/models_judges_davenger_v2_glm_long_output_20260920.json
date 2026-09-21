@@ -1,0 +1,11 @@
+{
+  "judge_glm_5_3_flash": {
+    "base_url": "https://api.davenger.top/v1",
+    "model": "glm-5.3-flash",
+    "api_key_env": "DAVENGER_API_KEY",
+    "judge_reasoning_mode": "always_thinking_model_default",
+    "extra_body": {
+      "max_tokens": 8192
+    }
+  }
+}

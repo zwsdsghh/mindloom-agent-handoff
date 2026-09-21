@@ -1,0 +1,10 @@
+{
+  "protocol": "open_consultation_fair_v11_20260912_generation",
+  "model_name": "qwen3-omni-30b",
+  "request_model": "qwen3-omni-30b",
+  "records": 347,
+  "successes": 319,
+  "failure_rate": 0.080692,
+  "mean_response_chars": 136.686,
+  "history_truncation_rate": 0.0
+}

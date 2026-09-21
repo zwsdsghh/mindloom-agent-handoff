@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "run_id": "run",
+  "status": "complete",
+  "page_count": 1,
+  "output": "E:\\data expand\\figure2_editable_ppt\\run\\final\\Figure2_source_edited.pptx",
+  "validation": "E:\\data expand\\figure2_editable_ppt\\run\\final\\validation.json",
+  "completed_at": "2026-09-15T08:46:23Z"
+}

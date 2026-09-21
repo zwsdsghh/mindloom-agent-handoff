@@ -1,0 +1,10 @@
+{
+  "protocol": "open_consultation_fair_v11_20260912_generation",
+  "model_name": "qwen3-4b",
+  "request_model": "qwen/qwen3-4b",
+  "records": 347,
+  "successes": 347,
+  "failure_rate": 0.0,
+  "mean_response_chars": 110.634,
+  "history_truncation_rate": 0.0
+}

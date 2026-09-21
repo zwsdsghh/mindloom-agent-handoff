@@ -1,0 +1,1136 @@
+[
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "hulu-med-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.41964286,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "hulu-med-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.81696429,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "hulu-med-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.45982143,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "hulu-med-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.57142857,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "hulu-med-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.98214286,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "hulu-med-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.79910714,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "lingshu-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.46428571,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "lingshu-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.84375,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "lingshu-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.49553571,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "lingshu-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.66964286,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "lingshu-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.99107143,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "lingshu-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.81696429,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "medgemma-27b-it",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.5625,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "medgemma-27b-it",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.92410714,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "medgemma-27b-it",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.57142857,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "medgemma-27b-it",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.65625,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "medgemma-27b-it",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 2.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "medgemma-27b-it",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.87053571,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.53125,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.83035714,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.54464286,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.69642857,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 2.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.84375,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.66071429,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.96875,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.68303571,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.95982143,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 2.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.99107143,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-4b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.62053571,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-4b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.96428571,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-4b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.66517857,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-4b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.95982143,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-4b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.99553571,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-4b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.97321429,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.71938776,
+    "independent_cases": 98
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.96428571,
+    "independent_cases": 98
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.72959184,
+    "independent_cases": 98
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.93367347,
+    "independent_cases": 98
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 2.0,
+    "independent_cases": 98
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.96938776,
+    "independent_cases": 98
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.64893617,
+    "independent_cases": 94
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.92553191,
+    "independent_cases": 94
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.67021277,
+    "independent_cases": 94
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.90425532,
+    "independent_cases": 94
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.9893617,
+    "independent_cases": 94
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.94148936,
+    "independent_cases": 94
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3.8-27b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.87053571,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3.8-27b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.98214286,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3.8-27b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.88392857,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3.8-27b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.96428571,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3.8-27b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 2.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3.8-27b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.98214286,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "hulu-med-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.1,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "hulu-med-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.21111111,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "hulu-med-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.04444444,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "hulu-med-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.07777778,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "hulu-med-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.7,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "hulu-med-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.5,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "lingshu-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.05555556,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "lingshu-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.25555556,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "lingshu-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 0.97777778,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "lingshu-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.12222222,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "lingshu-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.77777778,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "lingshu-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.55555556,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "medgemma-27b-it",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.76666667,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "medgemma-27b-it",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.85555556,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "medgemma-27b-it",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.76666667,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "medgemma-27b-it",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.74444444,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "medgemma-27b-it",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.95555556,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "medgemma-27b-it",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.96666667,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.11111111,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.15555556,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 0.93333333,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.08888889,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.77777778,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.37777778,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.65555556,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.93333333,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.62222222,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.91111111,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.97777778,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.97777778,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-4b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.36666667,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-4b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.73333333,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-4b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.43333333,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-4b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.7,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-4b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.83333333,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-4b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.83333333,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.6037037,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.80092593,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.64907407,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.7787037,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.75092593,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.84814815,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.57962963,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.73518519,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.5962963,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.69074074,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.65925926,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.78148148,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3.8-27b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.91111111,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3.8-27b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.93333333,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3.8-27b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.91111111,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3.8-27b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.87777778,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3.8-27b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.97777778,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3.8-27b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.98888889,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "hulu-med-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.2,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "hulu-med-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.32105263,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "hulu-med-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.03947368,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "hulu-med-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.12105263,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "hulu-med-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.71842105,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "hulu-med-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.56052632,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "lingshu-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.19210526,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "lingshu-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.38684211,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "lingshu-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.05789474,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "lingshu-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.19210526,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "lingshu-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.80263158,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "lingshu-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.60526316,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "medgemma-27b-it",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.74473684,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "medgemma-27b-it",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.87105263,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "medgemma-27b-it",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.70263158,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "medgemma-27b-it",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.70526316,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "medgemma-27b-it",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.93421053,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "medgemma-27b-it",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.92894737,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.05789474,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.18421053,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 0.92368421,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.03947368,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.73684211,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.38421053,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.72368421,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.87105263,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.66315789,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.91315789,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.95263158,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.98157895,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-4b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.42631579,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-4b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.67631579,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-4b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.38684211,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-4b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.67105263,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-4b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.80526316,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-4b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.83947368,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.56629834,
+    "independent_cases": 181
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.72375691,
+    "independent_cases": 181
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.51933702,
+    "independent_cases": 181
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.68508287,
+    "independent_cases": 181
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.68508287,
+    "independent_cases": 181
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.79558011,
+    "independent_cases": 181
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.58379888,
+    "independent_cases": 179
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.76256983,
+    "independent_cases": 179
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.56703911,
+    "independent_cases": 179
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.73743017,
+    "independent_cases": 179
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.7122905,
+    "independent_cases": 179
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.84636872,
+    "independent_cases": 179
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3.8-27b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.91842105,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3.8-27b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.96578947,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3.8-27b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.89736842,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3.8-27b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.95,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3.8-27b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.91578947,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3.8-27b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.97894737,
+    "independent_cases": 190
+  }
+]

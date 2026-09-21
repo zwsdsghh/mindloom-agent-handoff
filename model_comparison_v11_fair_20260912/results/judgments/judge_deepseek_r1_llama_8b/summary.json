@@ -1,0 +1,10 @@
+{
+  "protocol": "open_consultation_fair_v11_20260912_pointwise",
+  "judge_name": "judge_deepseek_r1_llama_8b",
+  "judge_model": "deepseek-r1-llama-8b-judge",
+  "eligible": 660,
+  "records": 660,
+  "parse_success_rate": 1.0,
+  "single_candidate_per_prompt": true,
+  "candidate_identity_hidden": true
+}

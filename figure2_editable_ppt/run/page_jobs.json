@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "run_id": "run",
+  "run_status": "complete",
+  "max_concurrent_pages": 6,
+  "created_at": "2026-09-15T08:24:31Z",
+  "updated_at": "2026-09-15T08:46:23Z",
+  "pages": [
+    {
+      "page_id": "page_001",
+      "page_index": 1,
+      "status": "accepted",
+      "page_dir": "pages/page_001",
+      "source": "pages/page_001/source.png",
+      "page_request": "pages/page_001/page_request.json",
+      "manifest": "pages/page_001/manifest.json",
+      "validation": "pages/page_001/validation.json",
+      "dispatch": {
+        "agent_id": "main",
+        "agent_nickname": null,
+        "prompt": "pages/page_001/worker-prompt.md",
+        "prompt_sha256": "3ecc42a1b9cd9fb242fdf78b219c648b2077699af92bf605d43f3b09365e036d",
+        "page_request_sha256": "ce6c27dcd52607c85838390a7e4b3d4ecf85a629afe9eed13c60d51628eb9ac1",
+        "dispatched_at": "2026-09-15T08:26:01Z",
+        "execution_mode": "local"
+      },
+      "result": {
+        "agent_id": "main",
+        "record_mode": "local-main-agent",
+        "recorded_at": "2026-09-15T08:45:56Z",
+        "outputs": {
+          "page_manifest": "pages/page_001/manifest.json",
+          "imagegen_jobs": "pages/page_001/imagegen-jobs.json",
+          "page_pptx": "pages/page_001/page.pptx",
+          "preview": "pages/page_001/preview.png",
+          "contact_sheet": "pages/page_001/split_assets_contact.png",
+          "validation": "pages/page_001/validation.json",
+          "page_result": "pages/page_001/page_result.json"
+        },
+        "hashes": {
+          "page_manifest": "b4b68334438851c55e01fdede4a093c7cc6b7bed8ac12971ed0bf4b96edc8d20",
+          "imagegen_jobs": "0ba8fb5f6378bb9805edd7e54a25500b2ae0a49ea1f74cb62d577b53d67b3670",
+          "page_pptx": "1fab77c6bd44c7a4cfb1d85e006ec7a276e0761474b18ecec21a11e7e0e3ca33",
+          "preview": "42b55611dc7fa2bd16229de6999936fae418b0d699c20eaebc27f76d169fd3ea",
+          "contact_sheet": "4eedaeb20ecd4df008e37db4a59453f5a4a21bec9f1232d1d2eeb1b6ecb131d4",
+          "validation": "ff80a91996e7ee33b787962430f552ba9c62cca721d1dc6d5334618537659362",
+          "page_result": "948d22c96cf9aee5a056ec43ea13727467c5e2b6067ae2cb6ef6ccd0095b2ca5"
+        },
+        "validation_passed": true
+      },
+      "accepted": true,
+      "accepted_at": "2026-09-15T08:46:23Z"
+    }
+  ]
+}

@@ -1,0 +1,2390 @@
+{
+  "schema_version": 1,
+  "page_strategy": "native editable text, containers, connectors, and arrows with source-faithful asset-sheet separated semantic artwork",
+  "fit_text": false,
+  "slide": {
+    "width": 19.625,
+    "height": 8.375,
+    "size_mode": "source",
+    "px_per_inch": 96,
+    "background": "#FFFFFF"
+  },
+  "content_box": {
+    "left": 0,
+    "top": 0.0,
+    "width": 19.625,
+    "height": 8.375,
+    "fit": "contain"
+  },
+  "source": {
+    "path": "source.png",
+    "width_px": 1884,
+    "height_px": 804
+  },
+  "text_inventory": [
+    "A. ASDAgent: Real Intervention",
+    "Real Data",
+    "Real Dialogue",
+    "History",
+    "Child’s Real",
+    "Response",
+    "DoctorAgent",
+    "1.Observe",
+    "(Analysis Child’s Response)",
+    "2.Think",
+    "(Strategy & CoT)",
+    "3.Act",
+    "(Generate Response)",
+    "4.Correct",
+    "(Self-Correct)",
+    "Loop",
+    "Evaluation",
+    "Ground Truth",
+    "Doctor",
+    "B. ASDAgent: Dialogue Synthesis",
+    "INPUT: Topic & Turn",
+    "Generate 1st",
+    "Instruction",
+    "Pause",
+    "1. Observe",
+    "Categories:",
+    "Irrelevant",
+    "Relevant",
+    "Repetitive",
+    "Unresponsive",
+    "Psychological",
+    "Profile Analysis",
+    "2. Think",
+    "Chain-of-Thought",
+    "Process",
+    "Strategies:",
+    "Reinforcement",
+    "Half-Assistance",
+    "Full-Assistance",
+    "Other",
+    "Generate",
+    "Strategy-aware",
+    "Ensure consistency",
+    "in strategies and",
+    "responses.",
+    "Action",
+    "Needed?",
+    "NO",
+    "YES",
+    "Interaction",
+    "Channel",
+    "OUTPUT:",
+    "Synthetic",
+    "Intervention Dialogue",
+    "ChildAgent",
+    "Specific",
+    "Child Profile",
+    "Modeling",
+    "Choice 1:",
+    "Continue",
+    "Waiting",
+    "Persona Modeling",
+    "Output",
+    "Input",
+    "Choice 2:",
+    "Interrupt"
+  ],
+  "visual_inventory": [
+    "solid fills, rounded containers, dashed borders, straight connectors, arrowheads, and decision diamond are native structural elements",
+    "document, speech, evaluation, correction, profile-analysis, magnifier, gear, brain, persona, and smiley semantic artwork is asset-sheet separated via image edit",
+    "all readable labels are native editable PowerPoint text"
+  ],
+  "background_strategy": {
+    "mode": "native-or-script",
+    "source_consistency_contract": "preserve the white canvas, two-column composition, muted pastel palette, navy outlines, dashed frame, object positions, and visual hierarchy",
+    "removed_foreground": "none; the background is fully regular and reconstructed with native structural objects",
+    "comparison_note": "native background and containers reproduce the source composition without duplicated foreground content"
+  },
+  "quality_checks": {
+    "font_size_calibrated": true,
+    "visual_inventory_matched": true,
+    "background_strategy_checked": true,
+    "shape_corner_geometry_checked": true
+  },
+  "shapes": [
+    {
+      "id": "outer_top",
+      "type": "line",
+      "points_px": [
+        42,
+        38,
+        1860,
+        38
+      ],
+      "stroke": "#233A5E",
+      "stroke_width": 2,
+      "dash": "dash",
+      "z_index": 10
+    },
+    {
+      "id": "outer_bottom",
+      "type": "line",
+      "points_px": [
+        42,
+        785,
+        1860,
+        785
+      ],
+      "stroke": "#233A5E",
+      "stroke_width": 2,
+      "dash": "dash",
+      "z_index": 10
+    },
+    {
+      "id": "outer_left",
+      "type": "line",
+      "points_px": [
+        42,
+        38,
+        42,
+        785
+      ],
+      "stroke": "#233A5E",
+      "stroke_width": 2,
+      "dash": "dash",
+      "z_index": 10
+    },
+    {
+      "id": "outer_right",
+      "type": "line",
+      "points_px": [
+        1860,
+        38,
+        1860,
+        785
+      ],
+      "stroke": "#233A5E",
+      "stroke_width": 2,
+      "dash": "dash",
+      "z_index": 10
+    },
+    {
+      "id": "divider",
+      "type": "line",
+      "points_px": [
+        596,
+        38,
+        596,
+        785
+      ],
+      "stroke": "#233A5E",
+      "stroke_width": 2,
+      "dash": "dash",
+      "z_index": 10
+    },
+    {
+      "id": "real_data",
+      "type": "roundRect",
+      "box_px": [
+        60,
+        91,
+        524,
+        124
+      ],
+      "source_corner_radius_px": 18,
+      "corner_category": "small-radius",
+      "fill": "#F1F2F4",
+      "stroke": "#2A3B58",
+      "stroke_width": 1.5,
+      "z_index": 12
+    },
+    {
+      "id": "doctor_a",
+      "type": "roundRect",
+      "box_px": [
+        60,
+        235,
+        524,
+        381
+      ],
+      "source_corner_radius_px": 54,
+      "corner_category": "large-radius",
+      "fill": "#F5F1F5",
+      "stroke": "#2A3B58",
+      "stroke_width": 1.6,
+      "z_index": 12
+    },
+    {
+      "id": "observe_a",
+      "type": "roundRect",
+      "box_px": [
+        99,
+        280,
+        455,
+        70
+      ],
+      "source_corner_radius_px": 9,
+      "corner_category": "small-radius",
+      "fill": "#B8D8E8",
+      "stroke": "#365776",
+      "stroke_width": 1.2,
+      "z_index": 14
+    },
+    {
+      "id": "loop_box",
+      "type": "roundRect",
+      "box_px": [
+        106,
+        365,
+        445,
+        239
+      ],
+      "source_corner_radius_px": 35,
+      "corner_category": "large-radius",
+      "fill": "none",
+      "stroke": "#333333",
+      "stroke_width": 1.2,
+      "dash": "dash",
+      "z_index": 14
+    },
+    {
+      "id": "think_a",
+      "type": "roundRect",
+      "box_px": [
+        141,
+        370,
+        382,
+        68
+      ],
+      "source_corner_radius_px": 8,
+      "corner_category": "small-radius",
+      "fill": "#D5C8DF",
+      "stroke": "#4A4D70",
+      "stroke_width": 1.1,
+      "z_index": 15
+    },
+    {
+      "id": "act_a",
+      "type": "roundRect",
+      "box_px": [
+        141,
+        448,
+        382,
+        64
+      ],
+      "source_corner_radius_px": 8,
+      "corner_category": "small-radius",
+      "fill": "#BFE0C7",
+      "stroke": "#4D6B61",
+      "stroke_width": 1.1,
+      "z_index": 15
+    },
+    {
+      "id": "correct_a",
+      "type": "roundRect",
+      "box_px": [
+        141,
+        526,
+        382,
+        66
+      ],
+      "source_corner_radius_px": 8,
+      "corner_category": "small-radius",
+      "fill": "#F4BCB8",
+      "stroke": "#7D4C51",
+      "stroke_width": 1.1,
+      "z_index": 15
+    },
+    {
+      "id": "evaluation",
+      "type": "roundRect",
+      "box_px": [
+        63,
+        637,
+        521,
+        138
+      ],
+      "source_corner_radius_px": 18,
+      "corner_category": "small-radius",
+      "fill": "#FFF6D8",
+      "stroke": "#2A3B58",
+      "stroke_width": 1.5,
+      "z_index": 12
+    },
+    {
+      "id": "input",
+      "type": "roundRect",
+      "box_px": [
+        620,
+        87,
+        285,
+        44
+      ],
+      "source_corner_radius_px": 6,
+      "corner_category": "small-radius",
+      "fill": "#F4F4F4",
+      "stroke": "#313A49",
+      "stroke_width": 1.5,
+      "z_index": 14
+    },
+    {
+      "id": "doctor_b",
+      "type": "roundRect",
+      "box_px": [
+        620,
+        134,
+        580,
+        641
+      ],
+      "source_corner_radius_px": 92,
+      "corner_category": "large-radius",
+      "fill": "#D8E4F5",
+      "stroke": "#2A3B58",
+      "stroke_width": 1.8,
+      "z_index": 11
+    },
+    {
+      "id": "doctor_header",
+      "type": "polygon",
+      "box_px": [
+        933,
+        87,
+        267,
+        48
+      ],
+      "polygon_px": [
+        [
+          933,
+          135
+        ],
+        [
+          952,
+          87
+        ],
+        [
+          1200,
+          87
+        ],
+        [
+          1200,
+          135
+        ]
+      ],
+      "fill": "#93AFE0",
+      "stroke": "#2A3B58",
+      "stroke_width": 1.3,
+      "z_index": 13
+    },
+    {
+      "id": "pause",
+      "type": "roundRect",
+      "box_px": [
+        692,
+        201,
+        197,
+        68
+      ],
+      "source_corner_radius_px": 8,
+      "corner_category": "small-radius",
+      "fill": "#F4F4F4",
+      "stroke": "#3A4657",
+      "stroke_width": 1.3,
+      "z_index": 14
+    },
+    {
+      "id": "instruction",
+      "type": "roundRect",
+      "box_px": [
+        976,
+        150,
+        170,
+        69
+      ],
+      "source_corner_radius_px": 10,
+      "corner_category": "small-radius",
+      "fill": "#F4F4F4",
+      "stroke": "#3A4657",
+      "stroke_width": 1.3,
+      "z_index": 14
+    },
+    {
+      "id": "correct_b",
+      "type": "roundRect",
+      "box_px": [
+        693,
+        317,
+        195,
+        109
+      ],
+      "source_corner_radius_px": 18,
+      "corner_category": "small-radius",
+      "fill": "#FBE6D8",
+      "stroke": "#355370",
+      "stroke_width": 1.2,
+      "z_index": 14
+    },
+    {
+      "id": "act_b",
+      "type": "roundRect",
+      "box_px": [
+        692,
+        518,
+        197,
+        109
+      ],
+      "source_corner_radius_px": 18,
+      "corner_category": "small-radius",
+      "fill": "#DDEAF5",
+      "stroke": "#355370",
+      "stroke_width": 1.2,
+      "z_index": 14
+    },
+    {
+      "id": "observe_b",
+      "type": "roundRect",
+      "box_px": [
+        932,
+        248,
+        243,
+        178
+      ],
+      "source_corner_radius_px": 24,
+      "corner_category": "small-radius",
+      "fill": "#D9EAF6",
+      "stroke": "#355370",
+      "stroke_width": 1.2,
+      "z_index": 14
+    },
+    {
+      "id": "think_b",
+      "type": "roundRect",
+      "box_px": [
+        934,
+        443,
+        240,
+        248
+      ],
+      "source_corner_radius_px": 38,
+      "corner_category": "large-radius",
+      "fill": "#F1EDF4",
+      "stroke": "#355370",
+      "stroke_width": 1.2,
+      "z_index": 14
+    },
+    {
+      "id": "decision",
+      "type": "polygon",
+      "box_px": [
+        799,
+        708,
+        183,
+        63
+      ],
+      "polygon_px": [
+        [
+          890,
+          708
+        ],
+        [
+          982,
+          739
+        ],
+        [
+          890,
+          771
+        ],
+        [
+          799,
+          739
+        ]
+      ],
+      "fill": "#F4F4F4",
+      "stroke": "#2A3B58",
+      "stroke_width": 1.2,
+      "z_index": 15
+    },
+    {
+      "id": "channel",
+      "type": "roundRect",
+      "box_px": [
+        1297,
+        140,
+        140,
+        499
+      ],
+      "source_corner_radius_px": 21,
+      "corner_category": "small-radius",
+      "fill": "#DCEBE5",
+      "stroke": "#4D704B",
+      "stroke_width": 1.3,
+      "z_index": 12
+    },
+    {
+      "id": "response_callout",
+      "type": "roundRect",
+      "box_px": [
+        1317,
+        299,
+        98,
+        53
+      ],
+      "source_corner_radius_px": 8,
+      "corner_category": "small-radius",
+      "fill": "#FFF4CF",
+      "stroke": "#9A7000",
+      "stroke_width": 1.2,
+      "z_index": 16
+    },
+    {
+      "id": "output",
+      "type": "roundRect",
+      "box_px": [
+        1223,
+        690,
+        289,
+        83
+      ],
+      "source_corner_radius_px": 9,
+      "corner_category": "small-radius",
+      "fill": "#F4F4F4",
+      "stroke": "#2A3B58",
+      "stroke_width": 1.4,
+      "z_index": 14
+    },
+    {
+      "id": "child_panel",
+      "type": "roundRect",
+      "box_px": [
+        1554,
+        140,
+        288,
+        631
+      ],
+      "source_corner_radius_px": 45,
+      "corner_category": "large-radius",
+      "fill": "#FFF2CB",
+      "stroke": "#F3B65D",
+      "stroke_width": 1.4,
+      "z_index": 11
+    },
+    {
+      "id": "generate_response",
+      "type": "roundRect",
+      "box_px": [
+        1640,
+        419,
+        122,
+        55
+      ],
+      "source_corner_radius_px": 8,
+      "corner_category": "small-radius",
+      "fill": "#FFF3CF",
+      "stroke": "#9A7000",
+      "stroke_width": 1.2,
+      "z_index": 15
+    },
+    {
+      "id": "choice_loop",
+      "type": "ellipse",
+      "box_px": [
+        1607,
+        486,
+        177,
+        190
+      ],
+      "fill": "none",
+      "stroke": "#F4BC70",
+      "stroke_width": 5,
+      "z_index": 13
+    },
+    {
+      "id": "a_down1",
+      "type": "line",
+      "points_px": [
+        325,
+        216,
+        325,
+        234
+      ],
+      "stroke": "#74869C",
+      "stroke_width": 2,
+      "z_index": 18
+    },
+    {
+      "id": "a_down1_head",
+      "type": "polygon",
+      "box_px": [
+        316,
+        225,
+        18,
+        10
+      ],
+      "polygon_px": [
+        [
+          316,
+          225
+        ],
+        [
+          334,
+          225
+        ],
+        [
+          325,
+          235
+        ]
+      ],
+      "fill": "#DDE4EA",
+      "stroke": "#566B86",
+      "stroke_width": 1,
+      "z_index": 19
+    },
+    {
+      "id": "a_down2",
+      "type": "line",
+      "points_px": [
+        325,
+        616,
+        325,
+        635
+      ],
+      "stroke": "#74869C",
+      "stroke_width": 2,
+      "z_index": 18
+    },
+    {
+      "id": "a_down2_head",
+      "type": "polygon",
+      "box_px": [
+        316,
+        626,
+        18,
+        10
+      ],
+      "polygon_px": [
+        [
+          316,
+          626
+        ],
+        [
+          334,
+          626
+        ],
+        [
+          325,
+          636
+        ]
+      ],
+      "fill": "#DDE4EA",
+      "stroke": "#566B86",
+      "stroke_width": 1,
+      "z_index": 19
+    },
+    {
+      "id": "input_path1",
+      "type": "line",
+      "points_px": [
+        754,
+        132,
+        754,
+        186
+      ],
+      "stroke": "#C7D1DD",
+      "stroke_width": 5,
+      "z_index": 18
+    },
+    {
+      "id": "input_path2",
+      "type": "line",
+      "points_px": [
+        754,
+        186,
+        965,
+        186
+      ],
+      "stroke": "#C7D1DD",
+      "stroke_width": 5,
+      "z_index": 18
+    },
+    {
+      "id": "input_head",
+      "type": "polygon",
+      "box_px": [
+        965,
+        176,
+        15,
+        20
+      ],
+      "polygon_px": [
+        [
+          965,
+          176
+        ],
+        [
+          980,
+          186
+        ],
+        [
+          965,
+          196
+        ]
+      ],
+      "fill": "#C7D1DD",
+      "stroke": "#C7D1DD",
+      "stroke_width": 1,
+      "z_index": 19
+    },
+    {
+      "id": "pause_feedback",
+      "type": "line",
+      "points_px": [
+        889,
+        235,
+        1282,
+        235
+      ],
+      "stroke": "#9DCBE0",
+      "stroke_width": 6,
+      "z_index": 18
+    },
+    {
+      "id": "pause_head",
+      "type": "polygon",
+      "box_px": [
+        1282,
+        225,
+        15,
+        20
+      ],
+      "polygon_px": [
+        [
+          1282,
+          225
+        ],
+        [
+          1297,
+          235
+        ],
+        [
+          1282,
+          245
+        ]
+      ],
+      "fill": "#9DCBE0",
+      "stroke": "#9DCBE0",
+      "stroke_width": 1,
+      "z_index": 19
+    },
+    {
+      "id": "instruction_out",
+      "type": "line",
+      "points_px": [
+        1146,
+        184,
+        1282,
+        184
+      ],
+      "stroke": "#9DCBE0",
+      "stroke_width": 6,
+      "z_index": 18
+    },
+    {
+      "id": "instruction_out_head",
+      "type": "polygon",
+      "box_px": [
+        1282,
+        174,
+        15,
+        20
+      ],
+      "polygon_px": [
+        [
+          1282,
+          174
+        ],
+        [
+          1297,
+          184
+        ],
+        [
+          1282,
+          194
+        ]
+      ],
+      "fill": "#9DCBE0",
+      "stroke": "#9DCBE0",
+      "stroke_width": 1,
+      "z_index": 19
+    },
+    {
+      "id": "observe_to_correct",
+      "type": "line",
+      "points_px": [
+        932,
+        326,
+        889,
+        326
+      ],
+      "stroke": "#F3BE7B",
+      "stroke_width": 5,
+      "z_index": 18
+    },
+    {
+      "id": "observe_to_correct_head",
+      "type": "polygon",
+      "box_px": [
+        874,
+        316,
+        15,
+        20
+      ],
+      "polygon_px": [
+        [
+          889,
+          316
+        ],
+        [
+          874,
+          326
+        ],
+        [
+          889,
+          336
+        ]
+      ],
+      "fill": "#F3BE7B",
+      "stroke": "#F3BE7B",
+      "stroke_width": 1,
+      "z_index": 19
+    },
+    {
+      "id": "observe_down",
+      "type": "line",
+      "points_px": [
+        1053,
+        426,
+        1053,
+        442
+      ],
+      "stroke": "#8EC6DE",
+      "stroke_width": 5,
+      "z_index": 18
+    },
+    {
+      "id": "correct_down",
+      "type": "line",
+      "points_px": [
+        888,
+        367,
+        902,
+        367
+      ],
+      "stroke": "#EE9998",
+      "stroke_width": 5,
+      "z_index": 18
+    },
+    {
+      "id": "correct_down2",
+      "type": "line",
+      "points_px": [
+        902,
+        367,
+        902,
+        566
+      ],
+      "stroke": "#EE9998",
+      "stroke_width": 5,
+      "z_index": 18
+    },
+    {
+      "id": "correct_head",
+      "type": "polygon",
+      "box_px": [
+        902,
+        556,
+        16,
+        20
+      ],
+      "polygon_px": [
+        [
+          902,
+          556
+        ],
+        [
+          918,
+          566
+        ],
+        [
+          902,
+          576
+        ]
+      ],
+      "fill": "#EE9998",
+      "stroke": "#EE9998",
+      "stroke_width": 1,
+      "z_index": 19
+    },
+    {
+      "id": "think_to_decision",
+      "type": "line",
+      "points_px": [
+        1053,
+        691,
+        1053,
+        739
+      ],
+      "stroke": "#CDB5DE",
+      "stroke_width": 6,
+      "z_index": 18
+    },
+    {
+      "id": "think_to_decision2",
+      "type": "line",
+      "points_px": [
+        1053,
+        739,
+        982,
+        739
+      ],
+      "stroke": "#CDB5DE",
+      "stroke_width": 6,
+      "z_index": 18
+    },
+    {
+      "id": "think_head",
+      "type": "polygon",
+      "box_px": [
+        967,
+        729,
+        15,
+        20
+      ],
+      "polygon_px": [
+        [
+          982,
+          729
+        ],
+        [
+          967,
+          739
+        ],
+        [
+          982,
+          749
+        ]
+      ],
+      "fill": "#CDB5DE",
+      "stroke": "#CDB5DE",
+      "stroke_width": 1,
+      "z_index": 19
+    },
+    {
+      "id": "decision_to_act",
+      "type": "line",
+      "points_px": [
+        799,
+        739,
+        644,
+        739
+      ],
+      "stroke": "#B8E0C1",
+      "stroke_width": 6,
+      "z_index": 18
+    },
+    {
+      "id": "decision_to_act2",
+      "type": "line",
+      "points_px": [
+        785,
+        739,
+        785,
+        627
+      ],
+      "stroke": "#B8E0C1",
+      "stroke_width": 6,
+      "z_index": 18
+    },
+    {
+      "id": "act_head",
+      "type": "polygon",
+      "box_px": [
+        775,
+        627,
+        20,
+        16
+      ],
+      "polygon_px": [
+        [
+          775,
+          643
+        ],
+        [
+          785,
+          627
+        ],
+        [
+          795,
+          643
+        ]
+      ],
+      "fill": "#B8E0C1",
+      "stroke": "#B8E0C1",
+      "stroke_width": 1,
+      "z_index": 19
+    },
+    {
+      "id": "channel_down",
+      "type": "line",
+      "points_px": [
+        1367,
+        639,
+        1367,
+        675
+      ],
+      "stroke": "#9DCBE0",
+      "stroke_width": 6,
+      "z_index": 18
+    },
+    {
+      "id": "channel_down_head",
+      "type": "polygon",
+      "box_px": [
+        1357,
+        675,
+        20,
+        16
+      ],
+      "polygon_px": [
+        [
+          1357,
+          675
+        ],
+        [
+          1377,
+          675
+        ],
+        [
+          1367,
+          691
+        ]
+      ],
+      "fill": "#9DCBE0",
+      "stroke": "#9DCBE0",
+      "stroke_width": 1,
+      "z_index": 19
+    },
+    {
+      "id": "child_to_channel1",
+      "type": "line",
+      "points_px": [
+        1554,
+        326,
+        1452,
+        326
+      ],
+      "stroke": "#F3BE7B",
+      "stroke_width": 5,
+      "z_index": 18
+    },
+    {
+      "id": "child_to_channel1_head",
+      "type": "polygon",
+      "box_px": [
+        1437,
+        316,
+        15,
+        20
+      ],
+      "polygon_px": [
+        [
+          1452,
+          316
+        ],
+        [
+          1437,
+          326
+        ],
+        [
+          1452,
+          336
+        ]
+      ],
+      "fill": "#F3BE7B",
+      "stroke": "#F3BE7B",
+      "stroke_width": 1,
+      "z_index": 19
+    },
+    {
+      "id": "child_to_channel2",
+      "type": "line",
+      "points_px": [
+        1554,
+        579,
+        1452,
+        579
+      ],
+      "stroke": "#F3BE7B",
+      "stroke_width": 5,
+      "z_index": 18
+    },
+    {
+      "id": "child_to_channel2_head",
+      "type": "polygon",
+      "box_px": [
+        1437,
+        569,
+        15,
+        20
+      ],
+      "polygon_px": [
+        [
+          1452,
+          569
+        ],
+        [
+          1437,
+          579
+        ],
+        [
+          1452,
+          589
+        ]
+      ],
+      "fill": "#F3BE7B",
+      "stroke": "#F3BE7B",
+      "stroke_width": 1,
+      "z_index": 19
+    },
+    {
+      "id": "channel_to_child",
+      "type": "line",
+      "points_px": [
+        1437,
+        210,
+        1699,
+        210
+      ],
+      "stroke": "#9DCBE0",
+      "stroke_width": 6,
+      "z_index": 18
+    },
+    {
+      "id": "channel_to_child_down",
+      "type": "line",
+      "points_px": [
+        1699,
+        210,
+        1699,
+        249
+      ],
+      "stroke": "#9DCBE0",
+      "stroke_width": 6,
+      "z_index": 18
+    },
+    {
+      "id": "channel_to_child_head",
+      "type": "polygon",
+      "box_px": [
+        1689,
+        239,
+        20,
+        15
+      ],
+      "polygon_px": [
+        [
+          1689,
+          239
+        ],
+        [
+          1709,
+          239
+        ],
+        [
+          1699,
+          254
+        ]
+      ],
+      "fill": "#9DCBE0",
+      "stroke": "#9DCBE0",
+      "stroke_width": 1,
+      "z_index": 19
+    },
+    {
+      "id": "interrupt",
+      "type": "line",
+      "points_px": [
+        1588,
+        575,
+        1175,
+        390
+      ],
+      "stroke": "#C80000",
+      "stroke_width": 5,
+      "z_index": 20
+    },
+    {
+      "id": "interrupt_head",
+      "type": "polygon",
+      "box_px": [
+        1168,
+        381,
+        14,
+        19
+      ],
+      "polygon_px": [
+        [
+          1182,
+          381
+        ],
+        [
+          1168,
+          387
+        ],
+        [
+          1178,
+          400
+        ]
+      ],
+      "fill": "#C80000",
+      "stroke": "#C80000",
+      "stroke_width": 1,
+      "z_index": 21
+    },
+    {
+      "id": "modeling_dash",
+      "type": "line",
+      "points_px": [
+        1787,
+        196,
+        1757,
+        279
+      ],
+      "stroke": "#4E4E4E",
+      "stroke_width": 2,
+      "dash": "dash",
+      "z_index": 18
+    },
+    {
+      "id": "modeling_head",
+      "type": "polygon",
+      "box_px": [
+        1751,
+        267,
+        11,
+        16
+      ],
+      "polygon_px": [
+        [
+          1751,
+          267
+        ],
+        [
+          1762,
+          273
+        ],
+        [
+          1755,
+          283
+        ]
+      ],
+      "fill": "#4E4E4E",
+      "stroke": "#4E4E4E",
+      "stroke_width": 1,
+      "z_index": 19
+    }
+  ],
+  "images": [
+    {
+      "id": "history_art",
+      "path": "assets/icons/asset_03.png",
+      "box_px": [
+        91,
+        125,
+        47,
+        67
+      ],
+      "alt": "asset-sheet separated history artwork",
+      "z_index": 30
+    },
+    {
+      "id": "child_response_art",
+      "path": "assets/icons/asset_05.png",
+      "box_px": [
+        356,
+        141,
+        56,
+        46
+      ],
+      "alt": "asset-sheet separated response artwork",
+      "z_index": 30
+    },
+    {
+      "id": "ground_truth_art",
+      "path": "assets/icons/asset_09.png",
+      "box_px": [
+        92,
+        683,
+        72,
+        72
+      ],
+      "alt": "asset-sheet separated evaluation artwork",
+      "z_index": 30
+    },
+    {
+      "id": "doctor_response_art",
+      "path": "assets/icons/asset_10.png",
+      "box_px": [
+        360,
+        681,
+        58,
+        72
+      ],
+      "alt": "asset-sheet separated response document artwork",
+      "z_index": 30
+    },
+    {
+      "id": "correction_art",
+      "path": "assets/icons/asset_01.png",
+      "box_px": [
+        698,
+        350,
+        61,
+        60
+      ],
+      "alt": "asset-sheet separated correction artwork",
+      "z_index": 30
+    },
+    {
+      "id": "act_art",
+      "path": "assets/icons/asset_04.png",
+      "box_px": [
+        707,
+        558,
+        62,
+        46
+      ],
+      "alt": "asset-sheet separated action artwork",
+      "z_index": 30
+    },
+    {
+      "id": "profile_art",
+      "path": "assets/icons/asset_07.png",
+      "box_px": [
+        1077,
+        292,
+        85,
+        92
+      ],
+      "alt": "asset-sheet separated profile analysis artwork",
+      "z_index": 30
+    },
+    {
+      "id": "magnifier_art",
+      "path": "assets/icons/asset_11.png",
+      "box_px": [
+        958,
+        376,
+        46,
+        47
+      ],
+      "alt": "asset-sheet separated magnifier artwork",
+      "z_index": 30
+    },
+    {
+      "id": "gear_art",
+      "path": "assets/icons/asset_02.png",
+      "box_px": [
+        947,
+        486,
+        70,
+        66
+      ],
+      "alt": "asset-sheet separated reasoning artwork",
+      "z_index": 30
+    },
+    {
+      "id": "brain_art",
+      "path": "assets/icons/asset_06.png",
+      "box_px": [
+        1090,
+        573,
+        75,
+        82
+      ],
+      "alt": "asset-sheet separated brain artwork",
+      "z_index": 30
+    },
+    {
+      "id": "channel_art_top",
+      "path": "assets/icons/asset_04.png",
+      "box_px": [
+        1321,
+        169,
+        78,
+        61
+      ],
+      "alt": "asset-sheet separated interaction artwork",
+      "z_index": 30
+    },
+    {
+      "id": "channel_art_bottom",
+      "path": "assets/icons/asset_04.png",
+      "box_px": [
+        1321,
+        548,
+        78,
+        61
+      ],
+      "alt": "asset-sheet separated interaction artwork",
+      "z_index": 30
+    },
+    {
+      "id": "persona_art",
+      "path": "assets/icons/asset_08.png",
+      "box_px": [
+        1637,
+        251,
+        145,
+        145
+      ],
+      "alt": "asset-sheet separated persona artwork",
+      "z_index": 30
+    },
+    {
+      "id": "persona_small_art",
+      "path": "assets/icons/asset_08.png",
+      "box_px": [
+        1760,
+        146,
+        55,
+        55
+      ],
+      "alt": "asset-sheet separated persona artwork",
+      "z_index": 30
+    },
+    {
+      "id": "smiley_art",
+      "path": "assets/icons/asset_12.png",
+      "box_px": [
+        1588,
+        553,
+        59,
+        59
+      ],
+      "alt": "asset-sheet separated choice artwork",
+      "z_index": 31
+    }
+  ],
+  "asset_provenance": [
+    {
+      "path": "assets/icons/asset_03.png",
+      "source": "assets/icon-sheet.png",
+      "source_type": "asset-sheet-separated",
+      "provenance_note": "History artwork asset-sheet separated from the source by image edit."
+    },
+    {
+      "path": "assets/icons/asset_05.png",
+      "source": "assets/icon-sheet.png",
+      "source_type": "asset-sheet-separated",
+      "provenance_note": "Response artwork asset-sheet separated from the source by image edit."
+    },
+    {
+      "path": "assets/icons/asset_09.png",
+      "source": "assets/icon-sheet.png",
+      "source_type": "asset-sheet-separated",
+      "provenance_note": "Evaluation artwork asset-sheet separated from the source by image edit."
+    },
+    {
+      "path": "assets/icons/asset_10.png",
+      "source": "assets/icon-sheet.png",
+      "source_type": "asset-sheet-separated",
+      "provenance_note": "Response document artwork asset-sheet separated from the source by image edit."
+    },
+    {
+      "path": "assets/icons/asset_01.png",
+      "source": "assets/icon-sheet.png",
+      "source_type": "asset-sheet-separated",
+      "provenance_note": "Correction artwork asset-sheet separated from the source by image edit."
+    },
+    {
+      "path": "assets/icons/asset_04.png",
+      "source": "assets/icon-sheet.png",
+      "source_type": "asset-sheet-separated",
+      "provenance_note": "Conversation artwork asset-sheet separated from the source by image edit."
+    },
+    {
+      "path": "assets/icons/asset_07.png",
+      "source": "assets/icon-sheet.png",
+      "source_type": "asset-sheet-separated",
+      "provenance_note": "Profile analysis artwork asset-sheet separated from the source by image edit."
+    },
+    {
+      "path": "assets/icons/asset_11.png",
+      "source": "assets/icon-sheet.png",
+      "source_type": "asset-sheet-separated",
+      "provenance_note": "Magnifier artwork asset-sheet separated from the source by image edit."
+    },
+    {
+      "path": "assets/icons/asset_02.png",
+      "source": "assets/icon-sheet.png",
+      "source_type": "asset-sheet-separated",
+      "provenance_note": "Reasoning artwork asset-sheet separated from the source by image edit."
+    },
+    {
+      "path": "assets/icons/asset_06.png",
+      "source": "assets/icon-sheet.png",
+      "source_type": "asset-sheet-separated",
+      "provenance_note": "Brain artwork asset-sheet separated from the source by image edit."
+    },
+    {
+      "path": "assets/icons/asset_08.png",
+      "source": "assets/icon-sheet.png",
+      "source_type": "asset-sheet-separated",
+      "provenance_note": "Persona artwork asset-sheet separated from the source by image edit."
+    },
+    {
+      "path": "assets/icons/asset_12.png",
+      "source": "assets/icon-sheet.png",
+      "source_type": "asset-sheet-separated",
+      "provenance_note": "Choice artwork asset-sheet separated from the source by image edit."
+    }
+  ],
+  "text_boxes": [
+    {
+      "id": "a_title",
+      "text": "A. ASDAgent: Real Intervention",
+      "box_px": [
+        78,
+        45,
+        500,
+        34
+      ],
+      "font": "Times New Roman",
+      "font_size": 23,
+      "bold": true,
+      "color": "#111111",
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "real_data_title",
+      "text": "Real Data",
+      "box_px": [
+        220,
+        94,
+        230,
+        34
+      ],
+      "font": "Times New Roman",
+      "font_size": 22,
+      "bold": true,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "real_history",
+      "text": "Real Dialogue\nHistory",
+      "box_px": [
+        144,
+        139,
+        190,
+        58
+      ],
+      "font": "Times New Roman",
+      "font_size": 15.5,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "real_response",
+      "text": "Child’s Real\nResponse",
+      "box_px": [
+        414,
+        139,
+        160,
+        58
+      ],
+      "font": "Times New Roman",
+      "font_size": 15.5,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "doctor_a_title",
+      "text": "DoctorAgent",
+      "box_px": [
+        185,
+        238,
+        275,
+        34
+      ],
+      "font": "Times New Roman",
+      "font_size": 23,
+      "bold": true,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "observe_a_t",
+      "text": "1.Observe",
+      "box_px": [
+        190,
+        286,
+        275,
+        24
+      ],
+      "font": "Times New Roman",
+      "font_size": 18,
+      "bold": true,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "observe_a_s",
+      "text": "(Analysis Child’s Response)",
+      "box_px": [
+        150,
+        318,
+        350,
+        22
+      ],
+      "font": "Times New Roman",
+      "font_size": 12.5,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "think_a_t",
+      "text": "2.Think",
+      "box_px": [
+        190,
+        378,
+        275,
+        23
+      ],
+      "font": "Times New Roman",
+      "font_size": 17.5,
+      "bold": true,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "think_a_s",
+      "text": "(Strategy & CoT)",
+      "box_px": [
+        170,
+        408,
+        315,
+        20
+      ],
+      "font": "Times New Roman",
+      "font_size": 12.5,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "act_a_t",
+      "text": "3.Act",
+      "box_px": [
+        190,
+        455,
+        275,
+        23
+      ],
+      "font": "Times New Roman",
+      "font_size": 17.5,
+      "bold": true,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "act_a_s",
+      "text": "(Generate Response)",
+      "box_px": [
+        170,
+        484,
+        315,
+        20
+      ],
+      "font": "Times New Roman",
+      "font_size": 12.5,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "correct_a_t",
+      "text": "4.Correct",
+      "box_px": [
+        190,
+        533,
+        275,
+        23
+      ],
+      "font": "Times New Roman",
+      "font_size": 17.5,
+      "bold": true,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "correct_a_s",
+      "text": "(Self-Correct)",
+      "box_px": [
+        170,
+        563,
+        315,
+        20
+      ],
+      "font": "Times New Roman",
+      "font_size": 12.5,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "loop",
+      "text": "Loop",
+      "box_px": [
+        96,
+        430,
+        42,
+        100
+      ],
+      "font": "Times New Roman",
+      "font_size": 17,
+      "bold": true,
+      "rotation": -90,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "evaluation_title",
+      "text": "Evaluation",
+      "box_px": [
+        200,
+        638,
+        250,
+        32
+      ],
+      "font": "Times New Roman",
+      "font_size": 22,
+      "bold": true,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "ground_truth",
+      "text": "Ground Truth\nDoctor\nResponse",
+      "box_px": [
+        170,
+        674,
+        150,
+        83
+      ],
+      "font": "Times New Roman",
+      "font_size": 15,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "doctor_response",
+      "text": "DoctorAgent\nResponse",
+      "box_px": [
+        430,
+        690,
+        135,
+        62
+      ],
+      "font": "Times New Roman",
+      "font_size": 15,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "b_title",
+      "text": "B. ASDAgent: Dialogue Synthesis",
+      "box_px": [
+        950,
+        45,
+        550,
+        35
+      ],
+      "font": "Times New Roman",
+      "font_size": 23,
+      "bold": true,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "input_text",
+      "runs": [
+        {
+          "text": "INPUT: ",
+          "bold": true
+        },
+        {
+          "text": "Topic & Turn"
+        }
+      ],
+      "box_px": [
+        640,
+        95,
+        245,
+        30
+      ],
+      "font": "Times New Roman",
+      "font_size": 15.5,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "doctor_b_title",
+      "text": "DoctorAgent",
+      "box_px": [
+        945,
+        93,
+        245,
+        36
+      ],
+      "font": "Times New Roman",
+      "font_size": 23,
+      "bold": true,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "instruction_text",
+      "text": "Generate 1st\nInstruction",
+      "box_px": [
+        988,
+        159,
+        146,
+        50
+      ],
+      "font": "Times New Roman",
+      "font_size": 15,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "pause_text",
+      "text": "Pause",
+      "box_px": [
+        715,
+        215,
+        150,
+        40
+      ],
+      "font": "Times New Roman",
+      "font_size": 16,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "correct_b_t",
+      "text": "4.Correct",
+      "box_px": [
+        730,
+        324,
+        120,
+        27
+      ],
+      "font": "Times New Roman",
+      "font_size": 17,
+      "bold": true,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "correct_b_s",
+      "text": "Ensure consistency\nin strategies and\nresponses.",
+      "box_px": [
+        760,
+        352,
+        120,
+        66
+      ],
+      "font": "Times New Roman",
+      "font_size": 10.5,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "act_b_t",
+      "text": "3.Act",
+      "box_px": [
+        735,
+        526,
+        110,
+        26
+      ],
+      "font": "Times New Roman",
+      "font_size": 17,
+      "bold": true,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "act_b_s",
+      "text": "Generate\nStrategy-aware\nResponse",
+      "box_px": [
+        770,
+        554,
+        110,
+        65
+      ],
+      "font": "Times New Roman",
+      "font_size": 10.5,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "observe_b_t",
+      "text": "1. Observe",
+      "box_px": [
+        973,
+        255,
+        165,
+        27
+      ],
+      "font": "Times New Roman",
+      "font_size": 17.5,
+      "bold": true,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "observe_categories",
+      "text": "Categories:\n•   Irrelevant\n•   Relevant\n•   Repetitive\n•   Unresponsive",
+      "box_px": [
+        952,
+        283,
+        118,
+        96
+      ],
+      "font": "Times New Roman",
+      "font_size": 10.5,
+      "align": "left",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "observe_profile",
+      "text": "Psychological\nProfile Analysis",
+      "box_px": [
+        1045,
+        379,
+        122,
+        40
+      ],
+      "font": "Times New Roman",
+      "font_size": 10.5,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "think_b_t",
+      "text": "2. Think",
+      "box_px": [
+        976,
+        450,
+        155,
+        27
+      ],
+      "font": "Times New Roman",
+      "font_size": 17.5,
+      "bold": true,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "cot",
+      "text": "Chain-of-Thought\nProcess",
+      "box_px": [
+        1031,
+        497,
+        125,
+        43
+      ],
+      "font": "Times New Roman",
+      "font_size": 10.5,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "strategies",
+      "text": "Strategies:\n•   Instruction\n•   Reinforcement\n•   Half-Assistance\n•   Full-Assistance\n•   Other\n•   Pause",
+      "box_px": [
+        949,
+        548,
+        135,
+        131
+      ],
+      "font": "Times New Roman",
+      "font_size": 10,
+      "align": "left",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "decision_text",
+      "text": "Action\nNeeded?",
+      "box_px": [
+        835,
+        718,
+        110,
+        43
+      ],
+      "font": "Times New Roman",
+      "font_size": 11.5,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "no",
+      "text": "NO",
+      "box_px": [
+        690,
+        704,
+        55,
+        27
+      ],
+      "font": "Times New Roman",
+      "font_size": 14,
+      "bold": true,
+      "color": "#B7C0C9",
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "yes",
+      "text": "YES",
+      "box_px": [
+        795,
+        674,
+        60,
+        28
+      ],
+      "font": "Times New Roman",
+      "font_size": 14,
+      "bold": true,
+      "color": "#98CB9C",
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "channel_title",
+      "text": "Interaction\nChannel",
+      "box_px": [
+        1280,
+        84,
+        175,
+        54
+      ],
+      "font": "Times New Roman",
+      "font_size": 19,
+      "bold": true,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "response_text",
+      "text": "Response",
+      "box_px": [
+        1325,
+        311,
+        82,
+        30
+      ],
+      "font": "Times New Roman",
+      "font_size": 12,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "output_prefix",
+      "text": "OUTPUT:",
+      "box_px": [
+        1260,
+        706,
+        95,
+        26
+      ],
+      "font": "Times New Roman",
+      "font_size": 15,
+      "bold": true,
+      "align": "right",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "output_rest",
+      "text": "Synthetic\nIntervention Dialogue",
+      "box_px": [
+        1356,
+        702,
+        135,
+        56
+      ],
+      "font": "Times New Roman",
+      "font_size": 14.5,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "doctor_out1",
+      "text": "Doctor\nOutput",
+      "box_px": [
+        1198,
+        132,
+        85,
+        48
+      ],
+      "font": "Times New Roman",
+      "font_size": 11.5,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "doctor_out2",
+      "text": "Doctor\nOutput",
+      "box_px": [
+        1198,
+        230,
+        88,
+        49
+      ],
+      "font": "Times New Roman",
+      "font_size": 11.5,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "child_in1",
+      "text": "Child\nInput",
+      "box_px": [
+        1200,
+        337,
+        85,
+        49
+      ],
+      "font": "Times New Roman",
+      "font_size": 11.5,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "doctor_out3",
+      "text": "Doctor\nOutput",
+      "box_px": [
+        1445,
+        222,
+        92,
+        50
+      ],
+      "font": "Times New Roman",
+      "font_size": 11.5,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "child_in2",
+      "text": "Child Input",
+      "box_px": [
+        1445,
+        337,
+        100,
+        27
+      ],
+      "font": "Times New Roman",
+      "font_size": 12,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "choice2",
+      "text": "Choice 2:\nInterrupt",
+      "box_px": [
+        1445,
+        454,
+        105,
+        58
+      ],
+      "font": "Times New Roman",
+      "font_size": 15,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "child_in3",
+      "text": "Child Input",
+      "box_px": [
+        1445,
+        578,
+        100,
+        27
+      ],
+      "font": "Times New Roman",
+      "font_size": 12,
+      "align": "center",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "child_title",
+      "text": "ChildAgent",
+      "box_px": [
+        1590,
+        93,
+        220,
+        38
+      ],
+      "font": "Times New Roman",
+      "font_size": 23,
+      "bold": true,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "specific_profile",
+      "text": "Specific\nChild Profile",
+      "box_px": [
+        1620,
+        151,
+        140,
+        54
+      ],
+      "font": "Times New Roman",
+      "font_size": 14,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "modeling",
+      "text": "Modeling",
+      "box_px": [
+        1765,
+        200,
+        70,
+        74
+      ],
+      "font": "Times New Roman",
+      "font_size": 14,
+      "rotation": -65,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "generate_response_text",
+      "text": "Generate\nResponse",
+      "box_px": [
+        1650,
+        425,
+        102,
+        43
+      ],
+      "font": "Times New Roman",
+      "font_size": 14,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\times.ttf"
+    },
+    {
+      "id": "choice1",
+      "text": "Choice 1:\nContinue\nWaiting",
+      "box_px": [
+        1648,
+        560,
+        128,
+        87
+      ],
+      "font": "Times New Roman",
+      "font_size": 15,
+      "bold": true,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    },
+    {
+      "id": "persona_modeling",
+      "text": "Persona Modeling",
+      "box_px": [
+        1585,
+        716,
+        225,
+        35
+      ],
+      "font": "Times New Roman",
+      "font_size": 17,
+      "bold": true,
+      "align": "center",
+      "valign": "middle",
+      "z_index": 40,
+      "preview_font": "C:\\Windows\\Fonts\\timesbd.ttf"
+    }
+  ]
+}

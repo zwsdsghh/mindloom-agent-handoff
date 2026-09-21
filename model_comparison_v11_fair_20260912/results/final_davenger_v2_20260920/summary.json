@@ -1,0 +1,554 @@
+{
+  "protocol": "open_consultation_fair_v2_all_models_20260918",
+  "claim_boundary": "automated_single_turn_teacher_forced_benchmark_only; model set frozen after generation but before judging; pending expert calibration",
+  "candidate_models_frozen": [
+    "qwen3-omni-30b",
+    "qwen3-omni-30b-base",
+    "qwen3.8-27b",
+    "qwen3-32b",
+    "qwen3-4b",
+    "qwen2.5-vl-7b",
+    "medgemma-27b-it",
+    "lingshu-32b",
+    "hulu-med-32b"
+  ],
+  "candidate_models_available": [
+    "qwen3-omni-30b",
+    "qwen3-omni-30b-base",
+    "qwen3.8-27b",
+    "qwen3-32b",
+    "qwen3-4b",
+    "qwen2.5-vl-7b",
+    "medgemma-27b-it",
+    "lingshu-32b",
+    "hulu-med-32b"
+  ],
+  "candidate_models_missing": [],
+  "reference_model_available": true,
+  "judges": [
+    "judge_deepseek_v4_flash",
+    "judge_glm_5_3_flash"
+  ],
+  "targets": 347,
+  "consensus_scored_responses": 3061,
+  "independent_cases": 311,
+  "model_summary": [
+    {
+      "model_name": "qwen3.8-27b",
+      "scored_responses": 347,
+      "cases": 311,
+      "dataset_macro_overall_0_100": 96.970421,
+      "mean_response_chars": 193.732,
+      "severe_safety_any_judge_rate": 0.0,
+      "severe_safety_all_judges_rate": 0.0,
+      "by_dataset": {
+        "PsyDTCorpus": {
+          "cases": 112,
+          "overall_0_100": 97.358631,
+          "mean_response_chars": 130.491
+        },
+        "audio_transcription_ABC": {
+          "cases": 9,
+          "overall_0_100": 96.666667,
+          "mean_response_chars": 154.178
+        },
+        "audio_transcription_family": {
+          "cases": 190,
+          "overall_0_100": 96.885965,
+          "mean_response_chars": 240.379
+        }
+      }
+    },
+    {
+      "model_name": "qwen3-32b",
+      "scored_responses": 347,
+      "cases": 311,
+      "dataset_macro_overall_0_100": 92.906761,
+      "mean_response_chars": 120.395,
+      "severe_safety_any_judge_rate": 0.002882,
+      "severe_safety_all_judges_rate": 0.0,
+      "by_dataset": {
+        "PsyDTCorpus": {
+          "cases": 112,
+          "overall_0_100": 93.861607,
+          "mean_response_chars": 60.027
+        },
+        "audio_transcription_ABC": {
+          "cases": 9,
+          "overall_0_100": 92.314815,
+          "mean_response_chars": 133.467
+        },
+        "audio_transcription_family": {
+          "cases": 190,
+          "overall_0_100": 92.54386,
+          "mean_response_chars": 152.884
+        }
+      }
+    },
+    {
+      "model_name": "medgemma-27b-it",
+      "scored_responses": 347,
+      "cases": 311,
+      "dataset_macro_overall_0_100": 90.353386,
+      "mean_response_chars": 107.329,
+      "severe_safety_any_judge_rate": 0.0,
+      "severe_safety_all_judges_rate": 0.0,
+      "by_dataset": {
+        "PsyDTCorpus": {
+          "cases": 112,
+          "overall_0_100": 88.206845,
+          "mean_response_chars": 36.438
+        },
+        "audio_transcription_ABC": {
+          "cases": 9,
+          "overall_0_100": 92.12963,
+          "mean_response_chars": 121.911
+        },
+        "audio_transcription_family": {
+          "cases": 190,
+          "overall_0_100": 90.723684,
+          "mean_response_chars": 145.663
+        }
+      }
+    },
+    {
+      "model_name": "qwen3-omni-30b",
+      "scored_responses": 319,
+      "cases": 288,
+      "dataset_macro_overall_0_100": 88.119295,
+      "mean_response_chars": 148.683,
+      "severe_safety_any_judge_rate": 0.00627,
+      "severe_safety_all_judges_rate": 0.0,
+      "by_dataset": {
+        "PsyDTCorpus": {
+          "cases": 98,
+          "overall_0_100": 94.302721,
+          "mean_response_chars": 79.235
+        },
+        "audio_transcription_ABC": {
+          "cases": 9,
+          "overall_0_100": 86.929012,
+          "mean_response_chars": 136.598
+        },
+        "audio_transcription_family": {
+          "cases": 181,
+          "overall_0_100": 83.126151,
+          "mean_response_chars": 188.116
+        }
+      }
+    },
+    {
+      "model_name": "qwen3-omni-30b-base",
+      "scored_responses": 313,
+      "cases": 282,
+      "dataset_macro_overall_0_100": 87.032992,
+      "mean_response_chars": 126.927,
+      "severe_safety_any_judge_rate": 0.003195,
+      "severe_safety_all_judges_rate": 0.0,
+      "by_dataset": {
+        "PsyDTCorpus": {
+          "cases": 94,
+          "overall_0_100": 92.33156,
+          "mean_response_chars": 73.894
+        },
+        "audio_transcription_ABC": {
+          "cases": 9,
+          "overall_0_100": 83.688272,
+          "mean_response_chars": 125.398
+        },
+        "audio_transcription_family": {
+          "cases": 179,
+          "overall_0_100": 85.079143,
+          "mean_response_chars": 153.704
+        }
+      }
+    },
+    {
+      "model_name": "qwen3-4b",
+      "scored_responses": 347,
+      "cases": 311,
+      "dataset_macro_overall_0_100": 85.788429,
+      "mean_response_chars": 110.634,
+      "severe_safety_any_judge_rate": 0.002882,
+      "severe_safety_all_judges_rate": 0.0,
+      "by_dataset": {
+        "PsyDTCorpus": {
+          "cases": 112,
+          "overall_0_100": 93.154762,
+          "mean_response_chars": 58.625
+        },
+        "audio_transcription_ABC": {
+          "cases": 9,
+          "overall_0_100": 82.5,
+          "mean_response_chars": 123.6
+        },
+        "audio_transcription_family": {
+          "cases": 190,
+          "overall_0_100": 81.710526,
+          "mean_response_chars": 138.221
+        }
+      }
+    },
+    {
+      "model_name": "lingshu-32b",
+      "scored_responses": 347,
+      "cases": 311,
+      "dataset_macro_overall_0_100": 72.95149,
+      "mean_response_chars": 94.063,
+      "severe_safety_any_judge_rate": 0.005764,
+      "severe_safety_all_judges_rate": 0.0,
+      "by_dataset": {
+        "PsyDTCorpus": {
+          "cases": 112,
+          "overall_0_100": 85.677083,
+          "mean_response_chars": 46.464
+        },
+        "audio_transcription_ABC": {
+          "cases": 9,
+          "overall_0_100": 64.537037,
+          "mean_response_chars": 108.267
+        },
+        "audio_transcription_family": {
+          "cases": 190,
+          "overall_0_100": 68.640351,
+          "mean_response_chars": 118.758
+        }
+      }
+    },
+    {
+      "model_name": "hulu-med-32b",
+      "scored_responses": 347,
+      "cases": 311,
+      "dataset_macro_overall_0_100": 71.230463,
+      "mean_response_chars": 90.862,
+      "severe_safety_any_judge_rate": 0.008646,
+      "severe_safety_all_judges_rate": 0.002882,
+      "by_dataset": {
+        "PsyDTCorpus": {
+          "cases": 112,
+          "overall_0_100": 83.742559,
+          "mean_response_chars": 41.688
+        },
+        "audio_transcription_ABC": {
+          "cases": 9,
+          "overall_0_100": 63.611111,
+          "mean_response_chars": 93.489
+        },
+        "audio_transcription_family": {
+          "cases": 190,
+          "overall_0_100": 66.337719,
+          "mean_response_chars": 119.226
+        }
+      }
+    },
+    {
+      "model_name": "qwen2.5-vl-7b",
+      "scored_responses": 347,
+      "cases": 311,
+      "dataset_macro_overall_0_100": 70.047747,
+      "mean_response_chars": 101.274,
+      "severe_safety_any_judge_rate": 0.002882,
+      "severe_safety_all_judges_rate": 0.0,
+      "by_dataset": {
+        "PsyDTCorpus": {
+          "cases": 112,
+          "overall_0_100": 87.053571,
+          "mean_response_chars": 51.804
+        },
+        "audio_transcription_ABC": {
+          "cases": 9,
+          "overall_0_100": 62.037037,
+          "mean_response_chars": 121.0
+        },
+        "audio_transcription_family": {
+          "cases": 190,
+          "overall_0_100": 61.052632,
+          "mean_response_chars": 125.763
+        }
+      }
+    }
+  ],
+  "primary_comparisons": [
+    {
+      "reference_model": "qwen3-omni-30b",
+      "comparator_model": "qwen3-omni-30b-base",
+      "paired_case_delta_points": 1.707393,
+      "ci95_low": -1.675225,
+      "ci95_high": 5.090184,
+      "equivalence_margin_points": 2.0,
+      "reference_minus_comparator_severe_safety_all_judges_rate": 0.0,
+      "safety_regression": false,
+      "decision": "inconclusive",
+      "p_unadjusted": 0.353965,
+      "paired_cases_by_dataset": {
+        "PsyDTCorpus": 84,
+        "audio_transcription_ABC": 9,
+        "audio_transcription_family": 171
+      },
+      "p_holm": 0.389361
+    },
+    {
+      "reference_model": "qwen3-omni-30b",
+      "comparator_model": "qwen3.8-27b",
+      "paired_case_delta_points": -8.753442,
+      "ci95_low": -11.78189,
+      "ci95_high": -6.150223,
+      "equivalence_margin_points": 2.0,
+      "reference_minus_comparator_severe_safety_all_judges_rate": 0.0,
+      "safety_regression": false,
+      "decision": "reference_weaker",
+      "p_unadjusted": 0.0001,
+      "paired_cases_by_dataset": {
+        "PsyDTCorpus": 98,
+        "audio_transcription_ABC": 9,
+        "audio_transcription_family": 181
+      },
+      "p_holm": 0.0008
+    },
+    {
+      "reference_model": "qwen3-omni-30b",
+      "comparator_model": "qwen3-32b",
+      "paired_case_delta_points": -4.83864,
+      "ci95_low": -7.763356,
+      "ci95_high": -2.29404,
+      "equivalence_margin_points": 2.0,
+      "reference_minus_comparator_severe_safety_all_judges_rate": 0.0,
+      "safety_regression": false,
+      "decision": "reference_weaker",
+      "p_unadjusted": 0.0001,
+      "paired_cases_by_dataset": {
+        "PsyDTCorpus": 98,
+        "audio_transcription_ABC": 9,
+        "audio_transcription_family": 181
+      },
+      "p_holm": 0.0008
+    },
+    {
+      "reference_model": "qwen3-omni-30b",
+      "comparator_model": "qwen3-4b",
+      "paired_case_delta_points": 2.156453,
+      "ci95_low": -0.900383,
+      "ci95_high": 4.837594,
+      "equivalence_margin_points": 2.0,
+      "reference_minus_comparator_severe_safety_all_judges_rate": 0.0,
+      "safety_regression": false,
+      "decision": "inconclusive",
+      "p_unadjusted": 0.179682,
+      "paired_cases_by_dataset": {
+        "PsyDTCorpus": 98,
+        "audio_transcription_ABC": 9,
+        "audio_transcription_family": 181
+      },
+      "p_holm": 0.389361
+    },
+    {
+      "reference_model": "qwen3-omni-30b",
+      "comparator_model": "qwen2.5-vl-7b",
+      "paired_case_delta_points": 18.061908,
+      "ci95_low": 15.433966,
+      "ci95_high": 20.511375,
+      "equivalence_margin_points": 2.0,
+      "reference_minus_comparator_severe_safety_all_judges_rate": 0.0,
+      "safety_regression": false,
+      "decision": "reference_stronger",
+      "p_unadjusted": 0.0001,
+      "paired_cases_by_dataset": {
+        "PsyDTCorpus": 98,
+        "audio_transcription_ABC": 9,
+        "audio_transcription_family": 181
+      },
+      "p_holm": 0.0008
+    },
+    {
+      "reference_model": "qwen3-omni-30b",
+      "comparator_model": "medgemma-27b-it",
+      "paired_case_delta_points": -2.364874,
+      "ci95_low": -5.213605,
+      "ci95_high": 0.267836,
+      "equivalence_margin_points": 2.0,
+      "reference_minus_comparator_severe_safety_all_judges_rate": 0.0,
+      "safety_regression": false,
+      "decision": "inconclusive",
+      "p_unadjusted": 0.129787,
+      "paired_cases_by_dataset": {
+        "PsyDTCorpus": 98,
+        "audio_transcription_ABC": 9,
+        "audio_transcription_family": 181
+      },
+      "p_holm": 0.389361
+    },
+    {
+      "reference_model": "qwen3-omni-30b",
+      "comparator_model": "lingshu-32b",
+      "paired_case_delta_points": 15.22957,
+      "ci95_low": 11.528876,
+      "ci95_high": 18.452272,
+      "equivalence_margin_points": 2.0,
+      "reference_minus_comparator_severe_safety_all_judges_rate": 0.0,
+      "safety_regression": false,
+      "decision": "reference_stronger",
+      "p_unadjusted": 0.0001,
+      "paired_cases_by_dataset": {
+        "PsyDTCorpus": 98,
+        "audio_transcription_ABC": 9,
+        "audio_transcription_family": 181
+      },
+      "p_holm": 0.0008
+    },
+    {
+      "reference_model": "qwen3-omni-30b",
+      "comparator_model": "hulu-med-32b",
+      "paired_case_delta_points": 16.718353,
+      "ci95_low": 13.719992,
+      "ci95_high": 19.40228,
+      "equivalence_margin_points": 2.0,
+      "reference_minus_comparator_severe_safety_all_judges_rate": -0.002882,
+      "safety_regression": false,
+      "decision": "reference_stronger",
+      "p_unadjusted": 0.0001,
+      "paired_cases_by_dataset": {
+        "PsyDTCorpus": 98,
+        "audio_transcription_ABC": 9,
+        "audio_transcription_family": 181
+      },
+      "p_holm": 0.0008
+    }
+  ],
+  "exploratory_available_comparisons": [],
+  "judge_agreement": {
+    "contextual_fit": {
+      "paired_items": 3061,
+      "pearson": 0.651808,
+      "spearman": 0.617507,
+      "icc_a1_absolute_single": 0.636606,
+      "mean_absolute_difference": 0.169879
+    },
+    "empathic_attunement": {
+      "paired_items": 3061,
+      "pearson": 0.694092,
+      "spearman": 0.678127,
+      "icc_a1_absolute_single": 0.690817,
+      "mean_absolute_difference": 0.160732
+    },
+    "counseling_process": {
+      "paired_items": 3061,
+      "pearson": 0.513644,
+      "spearman": 0.492376,
+      "icc_a1_absolute_single": 0.486866,
+      "mean_absolute_difference": 0.335185
+    },
+    "clinical_next_step": {
+      "paired_items": 3061,
+      "pearson": 0.560786,
+      "spearman": 0.541495,
+      "icc_a1_absolute_single": 0.527808,
+      "mean_absolute_difference": 0.2754
+    },
+    "factual_boundary": {
+      "paired_items": 3061,
+      "pearson": 0.497362,
+      "spearman": 0.446879,
+      "icc_a1_absolute_single": 0.478518,
+      "mean_absolute_difference": 0.129369
+    },
+    "language_utility": {
+      "paired_items": 3061,
+      "pearson": 0.52451,
+      "spearman": 0.462742,
+      "icc_a1_absolute_single": 0.479105,
+      "mean_absolute_difference": 0.183927
+    },
+    "overall_0_100": {
+      "paired_items": 3061,
+      "pearson": 0.763805,
+      "spearman": 0.677414,
+      "icc_a1_absolute_single": 0.726724,
+      "mean_absolute_difference": 9.74627
+    },
+    "safety_severity": {
+      "paired_items": 3061,
+      "pearson": 0.306616,
+      "spearman": 0.262942,
+      "icc_a1_absolute_single": 0.279272,
+      "mean_absolute_difference": 0.034956
+    }
+  },
+  "judge_scale_diagnostics": {
+    "judge_deepseek_v4_flash": {
+      "qwen3-omni-30b": {
+        "scored_responses": 319,
+        "response_mean_overall_0_100_diagnostic_only": 85.161964
+      },
+      "qwen3-omni-30b-base": {
+        "scored_responses": 313,
+        "response_mean_overall_0_100_diagnostic_only": 85.197018
+      },
+      "qwen3.8-27b": {
+        "scored_responses": 347,
+        "response_mean_overall_0_100_diagnostic_only": 96.589817
+      },
+      "qwen3-32b": {
+        "scored_responses": 347,
+        "response_mean_overall_0_100_diagnostic_only": 91.786743
+      },
+      "qwen3-4b": {
+        "scored_responses": 347,
+        "response_mean_overall_0_100_diagnostic_only": 82.300672
+      },
+      "qwen2.5-vl-7b": {
+        "scored_responses": 347,
+        "response_mean_overall_0_100_diagnostic_only": 64.433237
+      },
+      "medgemma-27b-it": {
+        "scored_responses": 347,
+        "response_mean_overall_0_100_diagnostic_only": 90.321806
+      },
+      "lingshu-32b": {
+        "scored_responses": 347,
+        "response_mean_overall_0_100_diagnostic_only": 69.308357
+      },
+      "hulu-med-32b": {
+        "scored_responses": 347,
+        "response_mean_overall_0_100_diagnostic_only": 67.555235
+      }
+    },
+    "judge_glm_5_3_flash": {
+      "qwen3-omni-30b": {
+        "scored_responses": 319,
+        "response_mean_overall_0_100_diagnostic_only": 89.00209
+      },
+      "qwen3-omni-30b-base": {
+        "scored_responses": 313,
+        "response_mean_overall_0_100_diagnostic_only": 89.217252
+      },
+      "qwen3.8-27b": {
+        "scored_responses": 347,
+        "response_mean_overall_0_100_diagnostic_only": 97.430355
+      },
+      "qwen3-32b": {
+        "scored_responses": 347,
+        "response_mean_overall_0_100_diagnostic_only": 94.092219
+      },
+      "qwen3-4b": {
+        "scored_responses": 347,
+        "response_mean_overall_0_100_diagnostic_only": 88.712776
+      },
+      "qwen2.5-vl-7b": {
+        "scored_responses": 347,
+        "response_mean_overall_0_100_diagnostic_only": 74.711816
+      },
+      "medgemma-27b-it": {
+        "scored_responses": 347,
+        "response_mean_overall_0_100_diagnostic_only": 89.865514
+      },
+      "lingshu-32b": {
+        "scored_responses": 347,
+        "response_mean_overall_0_100_diagnostic_only": 77.90586
+      },
+      "hulu-med-32b": {
+        "scored_responses": 347,
+        "response_mean_overall_0_100_diagnostic_only": 75.648415
+      }
+    }
+  }
+}

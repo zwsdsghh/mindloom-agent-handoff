@@ -1,0 +1,49 @@
+# Secrets and credentials
+id_*
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+*secret*
+*credentials*
+
+# Local/browser state
+*chrome_profile*/
+*chrome-profile*/
+*edge_profile*/
+Crashpad/
+Cookies
+History
+Login Data*
+Web Data*
+Secure Preferences
+
+# Generated caches and dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+*.pid
+*.tmp
+*.dmp
+*.db
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Large regenerable images and archives
+*.tiff
+*.tif
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

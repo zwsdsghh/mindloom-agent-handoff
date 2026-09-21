@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "run_id": "run",
+  "page_id": "page_001",
+  "page_index": 1,
+  "page_dir": "E:\\data expand\\figure2_editable_ppt\\run\\pages\\page_001",
+  "source_image": "E:\\data expand\\figure2_editable_ppt\\run\\pages\\page_001\\source.png",
+  "source_size_px": {
+    "width": 1884,
+    "height": 804
+  },
+  "slide": {
+    "width": 19.625,
+    "height": 8.375,
+    "size_mode": "source",
+    "px_per_inch": 96
+  },
+  "content_box": {
+    "left": 0,
+    "top": 0.0,
+    "width": 19.625,
+    "height": 8.375,
+    "fit": "contain"
+  },
+  "max_concurrent_pages": 6,
+  "allowed_write_scope": "E:\\data expand\\figure2_editable_ppt\\run\\pages\\page_001",
+  "forbidden_paths": [
+    "E:\\data expand\\figure2_editable_ppt\\run\\deck_manifest.json",
+    "E:\\data expand\\figure2_editable_ppt\\run\\page_jobs.json",
+    "E:\\data expand\\figure2_editable_ppt\\run\\notes_manifest.json",
+    "E:\\data expand\\figure2_editable_ppt\\run\\final",
+    "E:\\data expand\\figure2_editable_ppt\\run\\input"
+  ],
+  "required_outputs": {
+    "manifest": "E:\\data expand\\figure2_editable_ppt\\run\\pages\\page_001\\manifest.json",
+    "imagegen_jobs": "E:\\data expand\\figure2_editable_ppt\\run\\pages\\page_001\\imagegen-jobs.json",
+    "page_pptx": "E:\\data expand\\figure2_editable_ppt\\run\\pages\\page_001\\page.pptx",
+    "preview": "E:\\data expand\\figure2_editable_ppt\\run\\pages\\page_001\\preview.png",
+    "contact_sheet": "E:\\data expand\\figure2_editable_ppt\\run\\pages\\page_001\\split_assets_contact.png",
+    "validation": "E:\\data expand\\figure2_editable_ppt\\run\\pages\\page_001\\validation.json",
+    "page_result": "E:\\data expand\\figure2_editable_ppt\\run\\pages\\page_001\\page_result.json"
+  },
+  "image_backend": {
+    "backend_id": "builtin-imagegen",
+    "tool_name": "image_gen.imagegen",
+    "tool_call": "image_gen.imagegen",
+    "fallback_command": "editppt image generate/edit",
+    "runtime_home": "~/.editppt",
+    "model": null,
+    "requires_openai_api_key": false,
+    "mode_policy": "generate-or-edit-per-asset",
+    "chroma_key_helper": "editppt image process-sheet",
+    "input_context_policy": "generation needs prompt; for editing inspect every local input with view_image first, then pass prompt plus absolute local paths in referenced_image_paths",
+    "save_path_policy": "accept only an explicit output_hint or local path returned by image_gen.imagegen, verify it exists, import the selected output, and never scan for the newest file",
+    "handoff_rule": "call image_gen.imagegen serially, then import the selected local output; use editppt image generate/edit only when the built-in tool fallback policy applies",
+    "fallback_order": [
+      "codex-oauth",
+      "openai-compatible-api"
+    ],
+    "required_parameters": {
+      "generate": [
+        "prompt"
+      ],
+      "edit": [
+        "prompt",
+        "referenced_image_paths"
+      ]
+    },
+    "fallback_policy": {
+      "on": [
+        "tool-unavailable",
+        "tool-error",
+        "input-unreadable",
+        "no-valid-local-output"
+      ],
+      "missing_optional_parameters": false
+    }
+  }
+}

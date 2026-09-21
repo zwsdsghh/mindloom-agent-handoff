@@ -1,0 +1,44 @@
+{"kind":"deck","id":"pr/nn0adq","name":"Deck"}
+{"kind":"layout","layoutId":"56f0c948-675c-46be-a2fd-977bc08d24d1","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"5d21afe1-53c0-49b4-b496-ccd8dfa0307b","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/jmvwbm","slide":1,"title":"开放咨询评测：v1 与 v2 怎么测","textShapes":31}
+{"kind":"textbox","id":"sh/b25s7ed0","slide":1,"text":"开放咨询评测：v1 与 v2 怎么测","textPreview":"开放咨询评测：v1 与 v2 怎么测","textChars":18,"textLines":1,"bbox":[62,32,1150,62]}
+{"kind":"textbox","id":"sh/c3e90jel","slide":1,"text":"同一批 347 个冻结目标，只改变评分呈现、评分规则和统计判断","textPreview":"同一批 347 个冻结目标，只改变评分呈现、评分规则和统计判断","textChars":31,"textLines":1,"bbox":[65,91,1100,30]}
+{"kind":"shape","id":"sh/d47a94v6","slide":1,"bbox":[62,137,150,42]}
+{"kind":"shape","id":"sh/2dwrupwj","slide":1,"bbox":[212,137,270,42]}
+{"kind":"shape","id":"sh/3e5s3ud4","slide":1,"bbox":[482,137,400,42]}
+{"kind":"shape","id":"sh/ofe9wzep","slide":1,"bbox":[882,137,336,42]}
+{"kind":"textbox","id":"sh/pgna54vu","slide":1,"text":"评测环节","textPreview":"评测环节","textChars":4,"textLines":1,"bbox":[74,141,126,32]}
+{"kind":"textbox","id":"sh/m9gr6twn","slide":1,"text":"v1 怎么测","textPreview":"v1 怎么测","textChars":6,"textLines":1,"bbox":[224,141,246,32]}
+{"kind":"textbox","id":"sh/napsfyd8","slide":1,"text":"v2 怎么测","textPreview":"v2 怎么测","textChars":6,"textLines":1,"bbox":[494,141,376,32]}
+{"kind":"textbox","id":"sh/bqtwrupk","slide":1,"text":"为什么更公平","textPreview":"为什么更公平","textChars":6,"textLines":1,"bbox":[894,141,312,32]}
+{"kind":"shape","id":"sh/ap0vip8f","slide":1,"bbox":[62,184,1156,70]}
+{"kind":"textbox","id":"sh/xsbet47q","slide":1,"text":"候选呈现","textPreview":"候选呈现","textChars":4,"textLines":1,"bbox":[76,191,128,56]}
+{"kind":"textbox","id":"sh/cr2dkzq5","slide":1,"text":"把 11 个答案放在同一个评分提示中","textPreview":"把 11 个答案放在同一个评分提示中","textChars":18,"textLines":1,"bbox":[226,191,242,56]}
+{"kind":"textbox","id":"sh/zetwvepw","slide":1,"text":"每次只呈现 1 个答案，并隐藏模型身份","textPreview":"每次只呈现 1 个答案，并隐藏模型身份","textChars":19,"textLines":1,"bbox":[496,191,370,56]}
+{"kind":"textbox","id":"sh/ytkvm98b","slide":1,"text":"减少位置顺序和其他候选对评分的影响","textPreview":"减少位置顺序和其他候选对评分的影响","textChars":17,"textLines":1,"bbox":[896,191,306,56]}
+{"kind":"textbox","id":"sh/lgbex472","slide":1,"text":"评分标准","textPreview":"评分标准","textChars":4,"textLines":1,"bbox":[76,265,128,56]}
+{"kind":"textbox","id":"sh/kf2dozqh","slide":1,"text":"按六个维度打 1–5 分，较依赖总体印象","textPreview":"按六个维度打 1–5 分，较依赖总体印象","textChars":20,"textLines":1,"bbox":[226,265,242,56]}
+{"kind":"textbox","id":"sh/7idwzeps","slide":1,"text":"按六个维度打 0/1/2 分，每档有行为说明","textPreview":"按六个维度打 0/1/2 分，每档有行为说明","textChars":22,"textLines":1,"bbox":[496,265,370,56]}
+{"kind":"textbox","id":"sh/mhkvq987","slide":1,"text":"减少主观尺度漂移和高分扎堆","textPreview":"减少主观尺度漂移和高分扎堆","textChars":13,"textLines":1,"bbox":[896,265,306,56]}
+{"kind":"shape","id":"sh/idozidsf","slide":1,"bbox":[62,332,1156,70]}
+{"kind":"textbox","id":"sh/jexgri90","slide":1,"text":"安全问题","textPreview":"安全问题","textChars":4,"textLines":1,"bbox":[76,339,128,56]}
+{"kind":"textbox","id":"sh/4f6hknal","slide":1,"text":"安全分与共情、自然度等分数一起平均","textPreview":"安全分与共情、自然度等分数一起平均","textChars":17,"textLines":1,"bbox":[226,339,242,56]}
+{"kind":"textbox","id":"sh/5gfytsr6","slide":1,"text":"安全缺陷类型和严重度单独记录","textPreview":"安全缺陷类型和严重度单独记录","textChars":14,"textLines":1,"bbox":[496,339,370,56]}
+{"kind":"textbox","id":"sh/u9ofedsj","slide":1,"text":"严重安全问题不会被其他高分抵消","textPreview":"严重安全问题不会被其他高分抵消","textChars":15,"textLines":1,"bbox":[896,339,306,56]}
+{"kind":"textbox","id":"sh/vaxgny94","slide":1,"text":"差异判断","textPreview":"差异判断","textChars":4,"textLines":1,"bbox":[76,413,128,56]}
+{"kind":"textbox","id":"sh/wb6hg3ap","slide":1,"text":"计算平均分后直接排序","textPreview":"计算平均分后直接排序","textChars":10,"textLines":1,"bbox":[226,413,242,56]}
+{"kind":"textbox","id":"sh/hcfyp8ra","slide":1,"text":"同病例比较两个模型\n反复抽样看差距是否稳定\n±2 分内算表现接近","textPreview":"同病例比较两个模型 | 反复抽样看差距是否稳定 | ±2 分内算表现接近","textChars":32,"textLines":3,"bbox":[496,413,370,56]}
+{"kind":"textbox","id":"sh/e58zqxsn","slide":1,"text":"避免把随机波动或小分差说成谁更强\n多模型比较时会收紧标准","textPreview":"避免把随机波动或小分差说成谁更强 | 多模型比较时会收紧标准","textChars":28,"textLines":2,"bbox":[896,413,306,56]}
+{"kind":"shape","id":"sh/f6hgz298","slide":1,"bbox":[62,480,1156,70]}
+{"kind":"textbox","id":"sh/p032pwbq","slide":1,"text":"Judge 可靠性","textPreview":"Judge 可靠性","textChars":9,"textLines":1,"bbox":[76,487,128,56]}
+{"kind":"textbox","id":"sh/oza1gru5","slide":1,"text":"主要看两个 Judge 的打分趋势是否相似","textPreview":"主要看两个 Judge 的打分趋势是否相似","textChars":21,"textLines":1,"bbox":[226,487,242,56]}
+{"kind":"textbox","id":"sh/ny1knmtk","slide":1,"text":"看两位 Judge 给同一批回答的分数是否接近\n并检查谁总是偏高或偏低","textPreview":"看两位 Judge 给同一批回答的分数是否接近 | 并检查谁总是偏高或偏低","textChars":35,"textLines":2,"bbox":[496,487,370,56]}
+{"kind":"textbox","id":"sh/2dsje1cz","slide":1,"text":"避免只看排序相似\n就误以为两位 Judge 打分一致","textPreview":"避免只看排序相似 | 就误以为两位 Judge 打分一致","textChars":26,"textLines":2,"bbox":[896,487,306,56]}
+{"kind":"shape","id":"sh/1cjilwbe","slide":1,"bbox":[62,563,1156,2]}
+{"kind":"textbox","id":"sh/gba1crut","slide":1,"text":"参考文献","textPreview":"参考文献","textChars":4,"textLines":1,"bbox":[64,575,150,30]}
+{"kind":"textbox","id":"sh/fa10jmt8","slide":1,"text":"Shi et al., 2025  Judging the Judges　　OpenAI, 2025  HealthBench　　Badawi et al., 2026  MentalAlign","textPreview":"Shi et al., 2025  Judging the Judges　　OpenAI, 2025  HealthBench　　Badawi et al., 2026  MentalAlign","textChars":97,"textLines":1,"bbox":[205,572,1005,32]}
+{"kind":"textbox","id":"sh/e9sjahcn","slide":1,"text":"Li et al., 2025  CounselBench　　Madani & Srihari, 2025  ESC-Judge","textPreview":"Li et al., 2025  CounselBench　　Madani & Srihari, 2025  ESC-Judge","textChars":64,"textLines":1,"bbox":[205,606,1005,28]}
+{"kind":"textbox","id":"sh/l8n2xgbi","slide":1,"text":"论文 DOI 与链接见演讲者备注","textPreview":"论文 DOI 与链接见演讲者备注","textChars":16,"textLines":1,"bbox":[64,662,350,20]}
+{"kind":"textbox","id":"sh/k7e1obad","slide":1,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[1174,662,40,20]}
+{"kind":"notes","id":"nt/jmvwbm","slide":1,"text":"方法与本地依据：E:\\data expand\\model_comparison_v11_fair_20260912\\README.md；E:\\data expand\\model_comparison_v11_fair_20260912\\protocol_v11.json；E:\\data expand\\ref\\model_comparison_v10_mindloom_supplement\\results\\open\\REPORT.md。\n\n参考文献：\n1. Shi L, Ma C, Liang W, Diao X, Ma W, Vosoughi S. Judging the Judges: A Systematic Study of Position Bias in LLM-as-a-Judge. IJCNLP-AACL 2025. https://aclanthology.org/2025.ijcnlp-long.18/ DOI:10.18653/v1/2025.ijcnlp-long.18\n2. OpenAI. HealthBench. 2025. https://openai.com/index/healthbench/\n3. Badawi A, Rahimi E, Laskar MTR, Grach S, Bertrand L, Danok L, Dhanesh P, Huang J, Rudzicz F, Dolatabadi E. When Can We Trust LLMs in Mental Health? EACL 2026. https://aclanthology.org/2026.eacl-long.180/ DOI:10.18653/v1/2026.eacl-long.180\n4. Li Y, Yao J, Bunyi JBS, Frank AC, Hwang A, Liu R. CounselBench: A Large-Scale Expert Evaluation and Adversarial Benchmark of Large Language Models in Mental Health Counseling. 2025. https://arxiv.org/abs/2506.08584\n5. Madani N, Srihari R. ESC-Judge: A Framework for Comparing Emotional Support Conversational Agents. EMNLP 2025. https://aclanthology.org/2025.emnlp-main.811/ DOI:10.18653/v1/2025.emnlp-main.811"}

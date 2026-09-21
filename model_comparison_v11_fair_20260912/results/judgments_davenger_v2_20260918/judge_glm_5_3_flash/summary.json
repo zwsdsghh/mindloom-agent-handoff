@@ -1,0 +1,10 @@
+{
+  "protocol": "open_consultation_fair_v11_20260912_pointwise",
+  "judge_name": "judge_glm_5_3_flash",
+  "judge_model": "glm-5.3-flash",
+  "eligible": 3061,
+  "records": 3061,
+  "parse_success_rate": 1.0,
+  "single_candidate_per_prompt": true,
+  "candidate_identity_hidden": true
+}

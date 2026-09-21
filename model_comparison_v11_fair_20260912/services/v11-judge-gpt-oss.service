@@ -1,0 +1,14 @@
+[Unit]
+Description=v11 independent GPT-OSS 20B judge endpoint
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/home/guofeng/.conda/envs/h100_vllm/bin/python -m vllm.entrypoints.openai.api_server --model /data/shared/hf_models/GPT-OSS-20B --served-model-name gpt-oss-20b-judge --host 0.0.0.0 --port 18030 --gpu-memory-utilization 0.88 --max-model-len 8192 --trust-remote-code
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=60
+Environment=CUDA_VISIBLE_DEVICES=0
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+

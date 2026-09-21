@@ -1,0 +1,56 @@
+{
+  "status": "generation_complete_judging_deferred",
+  "protocol": "open_consultation_fair_v11_20260912_generation",
+  "model_name": "lingshu-32b",
+  "request_model": "lingshu-32b",
+  "endpoint": "http://10.6.51.128:18013/v1",
+  "input_modality": "text_only",
+  "thinking_mode": "disabled",
+  "thinking_control": "chat_template_kwargs.enable_thinking=false",
+  "thinking_probe_reasoning_chars": 0,
+  "started_at_utc": "2026-09-17T13:17:28.6377555Z",
+  "completed_at_utc": "2026-09-17T13:28:29.2457508Z",
+  "generation_parameters": {
+    "temperature": 0,
+    "max_tokens": 512,
+    "workers": 1,
+    "max_history_chars": 12000,
+    "timeout_seconds": 300,
+    "retries": 2,
+    "enable_thinking": false
+  },
+  "targets": {
+    "records": 347,
+    "unique_target_ids": 347,
+    "sha256": "9BAEA45B46FB5C2E147D5CCA3D016DCB8080E223B670BB35D9D802E0BF0AC0CF"
+  },
+  "system_prompt_sha256": "78a91226309de46ab0dee0db9cda0d63e6451685d23e40f668d05342ae2d15c6",
+  "results": {
+    "records": 347,
+    "valid_responses": 347,
+    "empty_responses": 0,
+    "failure_rate": 0.0,
+    "history_truncated": 0,
+    "finish_reason_stop": 347,
+    "finish_reason_length": 0,
+    "single_attempt_successes": 347,
+    "valid_responses_with_assistant_prefix": 0,
+    "mean_response_chars": 94.063,
+    "min_response_chars": 8,
+    "max_response_chars": 333,
+    "by_dataset": {
+      "PsyDTCorpus": {"records": 112, "valid": 112},
+      "audio_transcription_ABC": {"records": 45, "valid": 45},
+      "audio_transcription_family": {"records": 190, "valid": 190}
+    }
+  },
+  "artifacts": {
+    "predictions_jsonl_sha256": "8A3A891427A5AAFD2C20D795992F2ED11654CFC1AE3CAB8CE98648672DE4A670",
+    "summary_json_sha256": "EA3F6A5DAA8AFC3E6771284AFF72D3DB1C1E3DBFF5BF52A520C278D6407F0D8D",
+    "config_json_sha256": "0D3812BA359E62E0CC0D10C2E113E77C0C6CFDD5029C4A44C84F781DC5B106A2"
+  },
+  "judging": {
+    "status": "deferred",
+    "planned_judges": ["glm-5.3-flash", "deepseek-v4-flash"]
+  }
+}

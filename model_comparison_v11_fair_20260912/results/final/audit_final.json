@@ -1,0 +1,94 @@
+{
+  "protocol": "open_consultation_fair_v11_20260912",
+  "status": "PARTIAL",
+  "targets": 347,
+  "generation": {
+    "psytwin-psych-s9b1m-ckpt1200": {
+      "available": false,
+      "latest_records": 0,
+      "valid_records": 0,
+      "missing": 347
+    },
+    "qwen3-omni-30b-base": {
+      "available": true,
+      "latest_records": 347,
+      "valid_records": 313,
+      "model_nonresponses": 34
+    },
+    "qwen3.8-27b": {
+      "available": true,
+      "latest_records": 347,
+      "valid_records": 347,
+      "model_nonresponses": 0
+    },
+    "qwen3-32b": {
+      "available": false,
+      "latest_records": 0,
+      "valid_records": 0,
+      "missing": 347
+    }
+  },
+  "judgments": {
+    "judge_deepseek_r1_llama_8b": {
+      "latest_records": 660,
+      "valid_records": 660,
+      "missing": 0,
+      "identity_visible_rows": 0,
+      "bad_range_rows": 0
+    },
+    "judge_gpt_oss_20b": {
+      "latest_records": 660,
+      "valid_records": 660,
+      "missing": 0,
+      "identity_visible_rows": 0,
+      "bad_range_rows": 0
+    }
+  },
+  "errors": [],
+  "limitations": [
+    "candidate unavailable for psytwin-psych-s9b1m-ckpt1200",
+    "candidate unavailable for qwen3-32b"
+  ],
+  "manifest": {
+    "/home/guofeng/benchmark_v9_test/model_comparison_v11_fair_20260912/protocol_v11.json": {
+      "bytes": 1839,
+      "sha256": "2182e26d77ad34255c9d3354c4ddcf9a128a5d1b8f828872c5ee1d1e7d034fd0"
+    },
+    "/home/guofeng/benchmark_v9_test/model_comparison_open_dialogue/targets_primary.jsonl": {
+      "bytes": 1416372,
+      "sha256": "9baea45b46fb5c2e147d5cca3d016dcb8080e223b670bb35d9d802e0bf0ac0cf"
+    },
+    "/home/guofeng/benchmark_v9_test/model_comparison_v11_fair_20260912/results/generations/qwen3-omni-30b-base/predictions.jsonl": {
+      "bytes": 489596,
+      "sha256": "10d958929aa035e79603b665bca5e481b8bdff2b11f0f25601498b8d84b7df94"
+    },
+    "/home/guofeng/benchmark_v9_test/model_comparison_v11_fair_20260912/results/generations/qwen3.8-27b/predictions.jsonl": {
+      "bytes": 655773,
+      "sha256": "e6b861e381de532f72d78a9c60c439c144d2ae8a4573b962265c3fe1388de984"
+    },
+    "/home/guofeng/benchmark_v9_test/model_comparison_v11_fair_20260912/results/judgments/judge_deepseek_r1_llama_8b/judgments.jsonl": {
+      "bytes": 5200642,
+      "sha256": "31888a416851941acdad8bafed655920dc166674f124113d30f8cae2310dd687"
+    },
+    "/home/guofeng/benchmark_v9_test/model_comparison_v11_fair_20260912/results/judgments/judge_gpt_oss_20b/judgments.jsonl": {
+      "bytes": 1563040,
+      "sha256": "a4d457b407dba83e20ef1d5ad8ab0b4966744f9df799e31f33454a4428bf711b"
+    },
+    "/home/guofeng/benchmark_v9_test/model_comparison_v11_fair_20260912/results/final/summary.json": {
+      "bytes": 4932,
+      "sha256": "d31ac4d8823c2b8e256f3439e3dd0a2cd300ad2284ae1169377047b96b84082e"
+    },
+    "/home/guofeng/benchmark_v9_test/model_comparison_v11_fair_20260912/results/final/REPORT.md": {
+      "bytes": 1783,
+      "sha256": "5e81e7a61c7eda8f9730402bc27d457b81a9556452471021d2fa8ba84bf6e7c3"
+    },
+    "/home/guofeng/benchmark_v9_test/model_comparison_v11_fair_20260912/results/final/case_scores.csv": {
+      "bytes": 59952,
+      "sha256": "4bb915e6ae2993446e86bfcb75822236bb6f71046687101d9eba3f4dc0715933"
+    },
+    "/home/guofeng/benchmark_v9_test/model_comparison_v11_fair_20260912/results/final/paired_comparisons.csv": {
+      "bytes": 235,
+      "sha256": "76290a191da4469e9ca205a19fd58400c85ed2d65fa4d7c57604b6ed54d70cd5"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "run_id": "run",
+  "page_id": "page_001",
+  "jobs": [
+    {
+      "job_id": "icon-sheet",
+      "role": "asset_sheet",
+      "status": "processed",
+      "source_image": "E:\\data expand\\figure2_editable_ppt\\run\\pages\\page_001\\assets\\asset-sheet-output.png",
+      "output": "assets/icon-sheet.png",
+      "output_sha256": "590b1716120a0c41b68e5936b3198e99ac8b54bcc5bf2c0254effa4dbf6be59b",
+      "prompt_file": null,
+      "backend": "codex-oauth",
+      "fallback_reason": "no-valid-local-output",
+      "note": null,
+      "recorded_at": "2026-09-15T08:32:44Z",
+      "processed_at": "2026-09-15T08:32:47Z",
+      "alpha": "assets/icon-sheet.asset-sheet-alpha.png",
+      "assets_dir": "assets/icons",
+      "split_manifest": "assets/icon-sheet.split-report.json"
+    }
+  ],
+  "updated_at": "2026-09-15T08:32:47Z"
+}

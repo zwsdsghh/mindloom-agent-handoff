@@ -1,0 +1,10 @@
+{
+  "protocol": "open_consultation_fair_v11_20260912_pointwise",
+  "judge_name": "judge_gpt_oss_20b",
+  "judge_model": "gpt-oss-20b-judge",
+  "eligible": 660,
+  "records": 660,
+  "parse_success_rate": 1.0,
+  "single_candidate_per_prompt": true,
+  "candidate_identity_hidden": true
+}

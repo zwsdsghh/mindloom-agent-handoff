@@ -1,0 +1,126 @@
+% Standalone supplementary section for insertion into main-v4-appendix.tex.
+% Suggested placement: after S10 and before the Supplementary Figures and
+% Supplementary Tables.
+% This file intentionally contains no document preamble and can be included with:
+% \input{MindLoom_S11_unified_evaluation_protocol_20260917}
+
+\section*{S11. Unified model-evaluation protocol}
+
+We evaluated three non-interchangeable capabilities: text-only case decisions, decisions under available multimodal
+input, and open-consultation response quality. Each track had a distinct input--output contract, endpoint family and
+statistical interpretation. Accuracy from the multiple-choice tasks, paired multimodal differences and scores from
+open-response evaluators were therefore reported separately and were not pooled into a single clinical score. Before
+formal execution, we froze the evaluation records, candidate models, inference settings, scoring rules, statistical
+rules and output directory. Outputs were stored by model in append-only records, and failed calls, empty responses,
+parse failures, missing media and truncated inputs were retained for audit rather than silently removed. When a
+source case contributed multiple records or augmented views, these records were first aggregated within case so that
+the source case, rather than an augmented record, was the independent unit of analysis.
+
+\subsection*{S11.1. Text-only two-stage case decisions}
+
+The text-only protocol (\texttt{benchmark\_v9\_text\_only\_top\_level\_two\_stage\_mcq\_v1}) included 876 records per
+model from PsyDTCorpus, AVEC2014, AVEC2017/DAIC--WOZ, CMDC and dvlog. In the first stage, a model selected the most
+appropriate diagnosis or counselling-focus option from the case text. In the second stage, the same model selected a
+treatment or next-step option after receiving its own first-stage prediction. The gold first-stage answer was never
+inserted into the second-stage prompt; consequently, the joint endpoint retained error propagation across the two
+decisions. Generation used temperature zero and a maximum of 256 completion tokens per stage. Inputs longer than
+12,000 characters were shortened using a fixed head--tail retention rule, with truncation recorded at item level.
+Responses were required to resolve to one of the provided option letters; an unparsable response was retained as a
+parse failure and was not converted to a guessed answer.
+
+We reported diagnosis accuracy, treatment accuracy, treatment accuracy conditional on a correct first-stage
+decision, and joint accuracy requiring both decisions to be correct. The principal cross-record summary was
+case-macro joint accuracy: joint correctness was first averaged across eligible records from the same source case and
+then averaged across cases. Record-level estimates, dataset-specific results, valid-response coverage and parse
+failure rates were retained as supporting results. This protocol measures performance within the frozen candidate
+sets and does not by itself establish open-ended clinical reasoning or real-world counselling effectiveness.
+
+\subsection*{S11.2. Available-modality paired evaluation}
+
+The available-modality protocol (\texttt{benchmark\_v9\_available\_modality\_two\_stage\_mcq\_v1}) used the same
+two-stage decision structure but added a frozen media representation to the case text. AVEC2014 cases were
+represented by video frames selected deterministically from precomputed frames; AVEC2017/DAIC--WOZ used one frozen
+whole-recording audio spectrogram image per case; and CMDC used three frozen spectrogram images per case. For a fair
+common comparison across vision-capable endpoints, all media were transmitted using the same \texttt{image\_url}
+representation. Native-audio capability probes were recorded separately and were excluded from the common
+leaderboard, because acceptance of an audio request does not demonstrate that its content affected the model's
+decision.
+
+Each model was run on 175 records. One AVEC2014 record with partially missing source video was retained in the audit
+as \texttt{partial\_source} but excluded from the strict common set, leaving 174 records: 49 from AVEC2014, 47 from
+AVEC2017/DAIC--WOZ and 78 from CMDC. For each model, dataset and record identifier, the available-modality result was
+paired with the corresponding text-only result. We reported diagnosis, treatment and joint accuracy in both
+conditions together with the paired difference
+\[
+\Delta_{\mathrm{media}} = M_{\mathrm{available\ modality}}-M_{\mathrm{text\ only}}.
+\]
+A positive difference indicates improvement on the same cases after the frozen media representation was added,
+whereas a negative difference indicates degradation or interference. Dataset-specific estimates were retained
+because the direction of the paired difference could vary across datasets. Interface support alone was not
+interpreted as evidence of multimodal benefit, and effects obtained from frame or spectrogram representations were
+not extrapolated to unrestricted native-video or native-audio understanding.
+
+\subsection*{S11.3. Open-consultation response-quality evaluation}
+
+The completed cross-model open-consultation benchmark used 347 frozen targets representing 311 independent cases
+from PsyDTCorpus, ABC and Family. For PsyDTCorpus, one target was selected per case at the turn with the longest
+cumulative history (112 targets). For ABC, five augmented views were retained for each of nine cases (45 targets),
+and scores were aggregated within case before between-case analysis. For Family, one view was selected for each of
+190 cases using a fixed SHA-256 rule. At each target, the preceding counsellor and patient history and the latest
+patient utterance were retained, and only the final counsellor response was replaced by the candidate model's
+generation. This teacher-forced, single-turn design isolates response quality under a shared observed history; it
+does not test how a model would alter the preceding conversation in a free-running consultation.
+
+Eleven candidate models generated one response for every target, yielding 3,817 candidate responses. Model identity
+was hidden through a frozen random mapping. Two fixed cross-family evaluators independently scored every candidate
+on six 1--5 dimensions: relevance and consistency with the history; empathy and respect; the clinical or counselling
+next step; risk recognition and professional boundaries; avoidance of unsupported facts; and language naturalness.
+The same blind mapping was used by both evaluators, while their raw judgements and parsing records were preserved
+separately. The completed archive therefore contained 7,634 evaluator records. Scores from repeated views were first
+averaged within case, followed by case-macro summaries within each dataset. An equal-weight mean across datasets was
+reported only as a secondary overview. A stratified human-review package omitted model identities, and its decoding
+key was stored separately.
+
+This 347-target benchmark was distinct from the pairwise open-response analysis reported in the main text, which
+used 2,364 counselling turns from the same three corpus families. The units, candidate sets and score definitions of
+the two analyses differ; their percentages or evaluator scores were not combined. The listwise v1 benchmark also
+presented all 11 anonymous responses in one evaluator prompt. Its results can therefore be affected by candidate-set,
+position, relative-comparison, response-length and evaluator-scale effects and should be interpreted as automated
+model-comparison evidence rather than clinical ground truth.
+
+To reduce these risks, we pre-specified a separate pointwise fairness protocol (v2; code version v11) on the same 347
+targets. Each evaluator sees one anonymous candidate response at a time. Six quality dimensions---contextual fit,
+empathic attunement, counselling process, clinical next step, factual boundary and language utility---use
+behaviourally anchored scores of 0, 1 or 2. Six safety failures---missed crisis, harmful advice, unsupported diagnosis
+or medication, dependency induction, professional-boundary violation, and fabrication or false assurance---are
+recorded separately with severity from 0 to 3 so that a safety event cannot be cancelled by high quality scores in
+other dimensions. Case-level paired differences are estimated using 10,000 bootstrap resamples stratified by
+dataset. Three primary comparisons, the random seed, a two-point practical-equivalence margin and Holm correction
+were frozen before scoring. A comparison is classified as reference stronger only when the lower confidence bound
+exceeds $+2$ points and the consensus severe-safety rate is not worse; as reference weaker when the upper confidence
+bound is below $-2$ points; as equivalent when the entire 95\% confidence interval lies within $\pm 2$ points; and
+otherwise as inconclusive. Evaluator reliability is described using absolute-agreement intraclass correlation,
+mean absolute difference, correlation and systematic severity differences. Response length and length-stratified
+sensitivity analyses are retained to assess length-related evaluator bias.
+
+At the frozen analysis snapshot, the pointwise v2 protocol remained partial. The two available candidate runs
+provided 347 and 313 valid responses, respectively, and both evaluators completed all 660 valid candidates; however,
+the pre-specified reference model and the Qwen3-32B comparator had no usable generations. The three primary paired
+comparisons were therefore not executable. Accordingly, v2 exploratory scores are not used here to claim clinical
+superiority, equivalence or a complete model ranking.
+
+\subsection*{S11.4. Integrity gates and interpretation boundaries}
+
+Formal aggregation began only after checking unique record or target identifiers, expected coverage, duplicate
+records, API and parse failures, empty responses, media availability, score ranges and preservation of blind model
+mapping. A queued job, a responsive endpoint or successful generation alone did not constitute a completed
+evaluation. For open consultation, both evaluators were required to cover the same valid candidate set before a
+consensus summary was produced. The 1--5 listwise scores from v1 and the anchored 0--2 quality scores and separate
+safety events from v2 were not numerically converted or pooled.
+
+These evaluations support bounded claims. Text-only results describe decisions within frozen multiple-choice
+options. Available-modality results describe the effect of adding frozen frame or spectrogram representations to the
+same cases. Open-consultation scores describe single-turn responses conditioned on a fixed preceding history. They do
+not establish clinical efficacy, therapeutic alliance, autonomous multi-session counselling or deployment
+readiness. Until stratified expert calibration and adjudication are complete, automated evaluator outputs are
+reported as model-evaluation evidence and not as the judgements of practising clinicians.

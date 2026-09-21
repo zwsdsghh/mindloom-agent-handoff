@@ -1,0 +1,50 @@
+{
+  "status": "generation_complete_judging_deferred",
+  "protocol": "open_consultation_fair_v11_20260912_generation",
+  "model_name": "qwen2.5-vl-7b",
+  "request_model": "qwen2.5-vl-7b",
+  "endpoint": "http://10.6.51.128:18015/v1",
+  "input_modality": "text_only",
+  "started_at_utc": "2026-09-17T11:18:03.7628769Z",
+  "completed_at_utc": "2026-09-17T11:21:29.2696975Z",
+  "generation_parameters": {
+    "temperature": 0,
+    "max_tokens": 512,
+    "workers": 1,
+    "max_history_chars": 12000,
+    "timeout_seconds": 300,
+    "retries": 2
+  },
+  "targets": {
+    "records": 347,
+    "unique_target_ids": 347,
+    "sha256": "9BAEA45B46FB5C2E147D5CCA3D016DCB8080E223B670BB35D9D802E0BF0AC0CF"
+  },
+  "system_prompt_sha256": "78a91226309de46ab0dee0db9cda0d63e6451685d23e40f668d05342ae2d15c6",
+  "results": {
+    "records": 347,
+    "valid_responses": 347,
+    "empty_responses": 0,
+    "failure_rate": 0.0,
+    "history_truncated": 0,
+    "finish_reason_stop": 347,
+    "valid_responses_with_assistant_prefix": 0,
+    "mean_response_chars": 101.274,
+    "min_response_chars": 10,
+    "max_response_chars": 426,
+    "by_dataset": {
+      "PsyDTCorpus": {"records": 112, "valid": 112},
+      "audio_transcription_ABC": {"records": 45, "valid": 45},
+      "audio_transcription_family": {"records": 190, "valid": 190}
+    }
+  },
+  "artifacts": {
+    "predictions_jsonl_sha256": "89A5549D4BE8D36F59DA255CA06874E884C6EA599264AB8C0C77DFBF3B60EF81",
+    "summary_json_sha256": "FCB765F7F734E83267C97489A51979D0FEE52C56115F248DEFD4AC076334F5A2",
+    "config_json_sha256": "8AB22822FF4D37884EF4058698D0687E0611CC925A52C8F2888E87233D746696"
+  },
+  "judging": {
+    "status": "deferred",
+    "planned_judges": ["glm-5.3-flash", "deepseek-v4-flash"]
+  }
+}

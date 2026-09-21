@@ -1,0 +1,48 @@
+{
+  "protocol": "stratified_case_independent_blinded_pair_review_v1",
+  "seed": 20260920,
+  "models_hidden": [
+    "qwen3.8-27b",
+    "MindLoom"
+  ],
+  "sample_size": 30,
+  "independent_cases": 30,
+  "stratification": "dataset x automated case-level gap direction",
+  "gap_thresholds": {
+    "qwen38_ahead": ">= +10",
+    "close": "(-10, +10)",
+    "mindloom_ahead": "<= -10"
+  },
+  "dataset_counts": {
+    "PsyDTCorpus": 10,
+    "audio_transcription_ABC": 9,
+    "audio_transcription_family": 11
+  },
+  "selected_stratum_counts": {
+    "PsyDTCorpus|close": 4,
+    "PsyDTCorpus|mindloom_ahead": 3,
+    "PsyDTCorpus|qwen38_ahead": 3,
+    "audio_transcription_ABC|close": 7,
+    "audio_transcription_ABC|qwen38_ahead": 2,
+    "audio_transcription_family|close": 4,
+    "audio_transcription_family|mindloom_ahead": 3,
+    "audio_transcription_family|qwen38_ahead": 4
+  },
+  "available_case_counts": {
+    "PsyDTCorpus|close": 87,
+    "PsyDTCorpus|mindloom_ahead": 3,
+    "PsyDTCorpus|qwen38_ahead": 8,
+    "audio_transcription_ABC|close": 7,
+    "audio_transcription_ABC|mindloom_ahead": 0,
+    "audio_transcription_ABC|qwen38_ahead": 2,
+    "audio_transcription_family|close": 112,
+    "audio_transcription_family|mindloom_ahead": 7,
+    "audio_transcription_family|qwen38_ahead": 62
+  },
+  "position_balance": {
+    "qwen3.8_as_A": 15,
+    "MindLoom_as_A": 15
+  },
+  "review_key_sha256": "4dcd3c06faacef87a211df82ced346e577bd3e78cef5200920fd038239d2beae",
+  "claim_boundary": "purposeful stratified qualitative audit; not a prevalence estimate or replacement for the full benchmark"
+}

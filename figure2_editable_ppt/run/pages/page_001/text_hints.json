@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "backend": "builtin-ink",
+  "source": {
+    "width_px": 1884,
+    "height_px": 804
+  },
+  "lines": [
+    {
+      "box_px": [
+        564,
+        78,
+        76,
+        68
+      ],
+      "glyph_height_px": 42.0,
+      "line_count": 1,
+      "id": "L01",
+      "size_group": "g1",
+      "group_glyph_px": 42.0,
+      "font_pt_if_cjk": 33.0,
+      "font_pt_if_latin": 44.0
+    },
+    {
+      "box_px": [
+        34,
+        108,
+        35,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L02",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        34,
+        130,
+        35,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L03",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        575,
+        130,
+        32,
+        32
+      ],
+      "glyph_height_px": 20.0,
+      "line_count": 1,
+      "id": "L04",
+      "size_group": "g2",
+      "group_glyph_px": 20.0,
+      "font_pt_if_cjk": 16.0,
+      "font_pt_if_latin": 21.0
+    },
+    {
+      "box_px": [
+        34,
+        153,
+        35,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L05",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        575,
+        153,
+        32,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L06",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        34,
+        176,
+        36,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L07",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        574,
+        176,
+        33,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L08",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        34,
+        289,
+        35,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L09",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        34,
+        311,
+        35,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L10",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        34,
+        334,
+        35,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L11",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        34,
+        357,
+        35,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L12",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        34,
+        379,
+        35,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L13",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        34,
+        402,
+        35,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L14",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        34,
+        424,
+        35,
+        32
+      ],
+      "glyph_height_px": 20.0,
+      "line_count": 1,
+      "id": "L15",
+      "size_group": "g2",
+      "group_glyph_px": 20.0,
+      "font_pt_if_cjk": 16.0,
+      "font_pt_if_latin": 21.0
+    },
+    {
+      "box_px": [
+        34,
+        447,
+        35,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L16",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        34,
+        470,
+        35,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L17",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        34,
+        492,
+        35,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L18",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        34,
+        515,
+        35,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L19",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        34,
+        538,
+        36,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L20",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        575,
+        719,
+        32,
+        31
+      ],
+      "glyph_height_px": 19.0,
+      "line_count": 1,
+      "id": "L21",
+      "size_group": "g3",
+      "group_glyph_px": 19.0,
+      "font_pt_if_cjk": 15.0,
+      "font_pt_if_latin": 20.0
+    },
+    {
+      "box_px": [
+        887,
+        724,
+        17,
+        12
+      ],
+      "glyph_height_px": 8.0,
+      "line_count": 1,
+      "id": "L22",
+      "size_group": "g7",
+      "group_glyph_px": 8.0,
+      "font_pt_if_cjk": 6.5,
+      "font_pt_if_latin": 8.5
+    },
+    {
+      "box_px": [
+        885,
+        739,
+        22,
+        21
+      ],
+      "glyph_height_px": 13.0,
+      "line_count": 1,
+      "id": "L23",
+      "size_group": "g6",
+      "group_glyph_px": 13.0,
+      "font_pt_if_cjk": 10.5,
+      "font_pt_if_latin": 13.5
+    },
+    {
+      "box_px": [
+        573,
+        742,
+        33,
+        28
+      ],
+      "glyph_height_px": 18.0,
+      "line_count": 1,
+      "id": "L24",
+      "size_group": "g4",
+      "group_glyph_px": 18.0,
+      "font_pt_if_cjk": 14.0,
+      "font_pt_if_latin": 19.0
+    },
+    {
+      "box_px": [
+        36,
+        769,
+        34,
+        23
+      ],
+      "glyph_height_px": 15.0,
+      "line_count": 1,
+      "id": "L25",
+      "size_group": "g5",
+      "group_glyph_px": 15.0,
+      "font_pt_if_cjk": 12.0,
+      "font_pt_if_latin": 15.5
+    },
+    {
+      "box_px": [
+        574,
+        769,
+        45,
+        23
+      ],
+      "glyph_height_px": 15.0,
+      "line_count": 1,
+      "id": "L26",
+      "size_group": "g5",
+      "group_glyph_px": 15.0,
+      "font_pt_if_cjk": 12.0,
+      "font_pt_if_latin": 15.5
+    }
+  ],
+  "note": "ADVISORY ONLY: these measurements are a reference, and some text lines may be missed or merged with graphics. Lines sharing a size_group are the same text level and must use exactly one font size. When assembling the final PPT: keep same-level text at identical font sizes (apply the group's size to similar lines, including ones you add yourself), and fill in every text the detector missed from your own reading of the source image. box_px values are source pixels usable directly in text_boxes. Pick font_pt_if_cjk for CJK text and font_pt_if_latin for Latin text, and add \"font_size_source\": \"measured\" to boxes you size from these hints."
+}

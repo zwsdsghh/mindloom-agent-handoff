@@ -1,0 +1,18 @@
+[Unit]
+Description=PsyTwin v11 psych checkpoint evaluation endpoint
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/liujiaxiang/omni_multimodal
+ExecStart=/data/shared/conda_envs/painllm/bin/python3.10 /data/shared/conda_envs/painllm/bin/swift deploy --model /data/shared/models/Qwen3-Omni-30B-psych-s9b1m-ckpt1200 --torch_dtype bfloat16 --attn_impl sdpa --host 0.0.0.0 --port 18006 --served_model_name psytwin-psych-s9b1m-ckpt1200 --max_new_tokens 512
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=60
+Environment=CUDA_VISIBLE_DEVICES=2
+Environment=PYTHONUNBUFFERED=1
+Environment=FPS=0.5
+Environment=FPS_MAX_FRAMES=64
+Environment=VIDEO_MAX_TOKEN_NUM=256
+Environment=PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+

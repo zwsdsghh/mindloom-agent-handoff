@@ -1,0 +1,17 @@
+[Unit]
+Description=PsyTwin v11 Qwen3-Omni base evaluation endpoint on gn13
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/guofeng
+ExecStart=/home/guofeng/.conda/envs/h100_vllm/bin/vllm serve /data/shared/models/Qwen3-Omni-30B-A3B-Instruct --served-model-name qwen3-omni-30b-base --host 0.0.0.0 --port 18040 --dtype bfloat16 --max-model-len 16384 --gpu-memory-utilization 0.90 --trust-remote-code
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=60
+Environment=CUDA_VISIBLE_DEVICES=0
+Environment=PYTHONUNBUFFERED=1
+Environment=FPS=0.5
+Environment=FPS_MAX_FRAMES=64
+Environment=VIDEO_MAX_TOKEN_NUM=256
+Environment=PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True

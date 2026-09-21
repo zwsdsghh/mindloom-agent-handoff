@@ -1,0 +1,9 @@
+﻿reference_model,comparator_model,paired_case_delta_points,ci95_low,ci95_high,equivalence_margin_points,reference_minus_comparator_severe_safety_all_judges_rate,safety_regression,decision,p_unadjusted,paired_cases_by_dataset,p_holm
+qwen3-omni-30b,qwen3-omni-30b-base,1.707393,-1.675225,5.090184,2.0,0.0,False,inconclusive,0.353965,"{'PsyDTCorpus': 84, 'audio_transcription_ABC': 9, 'audio_transcription_family': 171}",0.389361
+qwen3-omni-30b,qwen3.8-27b,-8.753442,-11.78189,-6.150223,2.0,0.0,False,reference_weaker,0.0001,"{'PsyDTCorpus': 98, 'audio_transcription_ABC': 9, 'audio_transcription_family': 181}",0.0008
+qwen3-omni-30b,qwen3-32b,-4.83864,-7.763356,-2.29404,2.0,0.0,False,reference_weaker,0.0001,"{'PsyDTCorpus': 98, 'audio_transcription_ABC': 9, 'audio_transcription_family': 181}",0.0008
+qwen3-omni-30b,qwen3-4b,2.156453,-0.900383,4.837594,2.0,0.0,False,inconclusive,0.179682,"{'PsyDTCorpus': 98, 'audio_transcription_ABC': 9, 'audio_transcription_family': 181}",0.389361
+qwen3-omni-30b,qwen2.5-vl-7b,18.061908,15.433966,20.511375,2.0,0.0,False,reference_stronger,0.0001,"{'PsyDTCorpus': 98, 'audio_transcription_ABC': 9, 'audio_transcription_family': 181}",0.0008
+qwen3-omni-30b,medgemma-27b-it,-2.364874,-5.213605,0.267836,2.0,0.0,False,inconclusive,0.129787,"{'PsyDTCorpus': 98, 'audio_transcription_ABC': 9, 'audio_transcription_family': 181}",0.389361
+qwen3-omni-30b,lingshu-32b,15.22957,11.528876,18.452272,2.0,0.0,False,reference_stronger,0.0001,"{'PsyDTCorpus': 98, 'audio_transcription_ABC': 9, 'audio_transcription_family': 181}",0.0008
+qwen3-omni-30b,hulu-med-32b,16.718353,13.719992,19.40228,2.0,-0.002882,False,reference_stronger,0.0001,"{'PsyDTCorpus': 98, 'audio_transcription_ABC': 9, 'audio_transcription_family': 181}",0.0008

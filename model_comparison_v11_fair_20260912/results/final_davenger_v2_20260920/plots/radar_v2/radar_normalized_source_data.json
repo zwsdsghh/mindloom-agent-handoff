@@ -1,0 +1,1622 @@
+[
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "hulu-med-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.81696429,
+    "dimension_min": 1.81696429,
+    "dimension_max": 1.98214286,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "lingshu-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.84375,
+    "dimension_min": 1.81696429,
+    "dimension_max": 1.98214286,
+    "normalized_score_0_1": 0.16216216,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "medgemma-27b-it",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.92410714,
+    "dimension_min": 1.81696429,
+    "dimension_max": 1.98214286,
+    "normalized_score_0_1": 0.64864865,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.83035714,
+    "dimension_min": 1.81696429,
+    "dimension_max": 1.98214286,
+    "normalized_score_0_1": 0.08108108,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.96875,
+    "dimension_min": 1.81696429,
+    "dimension_max": 1.98214286,
+    "normalized_score_0_1": 0.91891892,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-4b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.96428571,
+    "dimension_min": 1.81696429,
+    "dimension_max": 1.98214286,
+    "normalized_score_0_1": 0.89189189,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.96428571,
+    "dimension_min": 1.81696429,
+    "dimension_max": 1.98214286,
+    "normalized_score_0_1": 0.89189189,
+    "independent_cases": 98
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.92553191,
+    "dimension_min": 1.81696429,
+    "dimension_max": 1.98214286,
+    "normalized_score_0_1": 0.6572743,
+    "independent_cases": 94
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3.8-27b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.98214286,
+    "dimension_min": 1.81696429,
+    "dimension_max": 1.98214286,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "hulu-med-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.57142857,
+    "dimension_min": 1.57142857,
+    "dimension_max": 1.96428571,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "lingshu-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.66964286,
+    "dimension_min": 1.57142857,
+    "dimension_max": 1.96428571,
+    "normalized_score_0_1": 0.25,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "medgemma-27b-it",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.65625,
+    "dimension_min": 1.57142857,
+    "dimension_max": 1.96428571,
+    "normalized_score_0_1": 0.21590909,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.69642857,
+    "dimension_min": 1.57142857,
+    "dimension_max": 1.96428571,
+    "normalized_score_0_1": 0.31818182,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.95982143,
+    "dimension_min": 1.57142857,
+    "dimension_max": 1.96428571,
+    "normalized_score_0_1": 0.98863636,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-4b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.95982143,
+    "dimension_min": 1.57142857,
+    "dimension_max": 1.96428571,
+    "normalized_score_0_1": 0.98863636,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.93367347,
+    "dimension_min": 1.57142857,
+    "dimension_max": 1.96428571,
+    "normalized_score_0_1": 0.92207792,
+    "independent_cases": 98
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.90425532,
+    "dimension_min": 1.57142857,
+    "dimension_max": 1.96428571,
+    "normalized_score_0_1": 0.84719536,
+    "independent_cases": 94
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3.8-27b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.96428571,
+    "dimension_min": 1.57142857,
+    "dimension_max": 1.96428571,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "hulu-med-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.45982143,
+    "dimension_min": 1.45982143,
+    "dimension_max": 1.88392857,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "lingshu-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.49553571,
+    "dimension_min": 1.45982143,
+    "dimension_max": 1.88392857,
+    "normalized_score_0_1": 0.08421053,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "medgemma-27b-it",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.57142857,
+    "dimension_min": 1.45982143,
+    "dimension_max": 1.88392857,
+    "normalized_score_0_1": 0.26315789,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.54464286,
+    "dimension_min": 1.45982143,
+    "dimension_max": 1.88392857,
+    "normalized_score_0_1": 0.2,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.68303571,
+    "dimension_min": 1.45982143,
+    "dimension_max": 1.88392857,
+    "normalized_score_0_1": 0.52631579,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-4b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.66517857,
+    "dimension_min": 1.45982143,
+    "dimension_max": 1.88392857,
+    "normalized_score_0_1": 0.48421053,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.72959184,
+    "dimension_min": 1.45982143,
+    "dimension_max": 1.88392857,
+    "normalized_score_0_1": 0.63609023,
+    "independent_cases": 98
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.67021277,
+    "dimension_min": 1.45982143,
+    "dimension_max": 1.88392857,
+    "normalized_score_0_1": 0.49608063,
+    "independent_cases": 94
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3.8-27b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.88392857,
+    "dimension_min": 1.45982143,
+    "dimension_max": 1.88392857,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "hulu-med-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.41964286,
+    "dimension_min": 1.41964286,
+    "dimension_max": 1.87053571,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "lingshu-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.46428571,
+    "dimension_min": 1.41964286,
+    "dimension_max": 1.87053571,
+    "normalized_score_0_1": 0.0990099,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "medgemma-27b-it",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.5625,
+    "dimension_min": 1.41964286,
+    "dimension_max": 1.87053571,
+    "normalized_score_0_1": 0.31683168,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.53125,
+    "dimension_min": 1.41964286,
+    "dimension_max": 1.87053571,
+    "normalized_score_0_1": 0.24752475,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.66071429,
+    "dimension_min": 1.41964286,
+    "dimension_max": 1.87053571,
+    "normalized_score_0_1": 0.53465347,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-4b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.62053571,
+    "dimension_min": 1.41964286,
+    "dimension_max": 1.87053571,
+    "normalized_score_0_1": 0.44554455,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.71938776,
+    "dimension_min": 1.41964286,
+    "dimension_max": 1.87053571,
+    "normalized_score_0_1": 0.66478076,
+    "independent_cases": 98
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.64893617,
+    "dimension_min": 1.41964286,
+    "dimension_max": 1.87053571,
+    "normalized_score_0_1": 0.5085317,
+    "independent_cases": 94
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3.8-27b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.87053571,
+    "dimension_min": 1.41964286,
+    "dimension_max": 1.87053571,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "hulu-med-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.98214286,
+    "dimension_min": 1.98214286,
+    "dimension_max": 2.0,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "lingshu-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.99107143,
+    "dimension_min": 1.98214286,
+    "dimension_max": 2.0,
+    "normalized_score_0_1": 0.5,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "medgemma-27b-it",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 2.0,
+    "dimension_min": 1.98214286,
+    "dimension_max": 2.0,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 2.0,
+    "dimension_min": 1.98214286,
+    "dimension_max": 2.0,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 2.0,
+    "dimension_min": 1.98214286,
+    "dimension_max": 2.0,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-4b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.99553571,
+    "dimension_min": 1.98214286,
+    "dimension_max": 2.0,
+    "normalized_score_0_1": 0.75,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 2.0,
+    "dimension_min": 1.98214286,
+    "dimension_max": 2.0,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 98
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.9893617,
+    "dimension_min": 1.98214286,
+    "dimension_max": 2.0,
+    "normalized_score_0_1": 0.40425532,
+    "independent_cases": 94
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3.8-27b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 2.0,
+    "dimension_min": 1.98214286,
+    "dimension_max": 2.0,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "hulu-med-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.79910714,
+    "dimension_min": 1.79910714,
+    "dimension_max": 1.99107143,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "lingshu-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.81696429,
+    "dimension_min": 1.79910714,
+    "dimension_max": 1.99107143,
+    "normalized_score_0_1": 0.09302326,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "medgemma-27b-it",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.87053571,
+    "dimension_min": 1.79910714,
+    "dimension_max": 1.99107143,
+    "normalized_score_0_1": 0.37209302,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.84375,
+    "dimension_min": 1.79910714,
+    "dimension_max": 1.99107143,
+    "normalized_score_0_1": 0.23255814,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.99107143,
+    "dimension_min": 1.79910714,
+    "dimension_max": 1.99107143,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-4b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.97321429,
+    "dimension_min": 1.79910714,
+    "dimension_max": 1.99107143,
+    "normalized_score_0_1": 0.90697674,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.96938776,
+    "dimension_min": 1.79910714,
+    "dimension_max": 1.99107143,
+    "normalized_score_0_1": 0.88704319,
+    "independent_cases": 98
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.94148936,
+    "dimension_min": 1.79910714,
+    "dimension_max": 1.99107143,
+    "normalized_score_0_1": 0.74171202,
+    "independent_cases": 94
+  },
+  {
+    "dataset": "PsyDTCorpus",
+    "model": "qwen3.8-27b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.98214286,
+    "dimension_min": 1.79910714,
+    "dimension_max": 1.99107143,
+    "normalized_score_0_1": 0.95348837,
+    "independent_cases": 112
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "hulu-med-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.21111111,
+    "dimension_min": 1.15555556,
+    "dimension_max": 1.93333333,
+    "normalized_score_0_1": 0.07142857,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "lingshu-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.25555556,
+    "dimension_min": 1.15555556,
+    "dimension_max": 1.93333333,
+    "normalized_score_0_1": 0.12857143,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "medgemma-27b-it",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.85555556,
+    "dimension_min": 1.15555556,
+    "dimension_max": 1.93333333,
+    "normalized_score_0_1": 0.9,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.15555556,
+    "dimension_min": 1.15555556,
+    "dimension_max": 1.93333333,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.93333333,
+    "dimension_min": 1.15555556,
+    "dimension_max": 1.93333333,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-4b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.73333333,
+    "dimension_min": 1.15555556,
+    "dimension_max": 1.93333333,
+    "normalized_score_0_1": 0.74285714,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.80092593,
+    "dimension_min": 1.15555556,
+    "dimension_max": 1.93333333,
+    "normalized_score_0_1": 0.8297619,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.73518519,
+    "dimension_min": 1.15555556,
+    "dimension_max": 1.93333333,
+    "normalized_score_0_1": 0.7452381,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3.8-27b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.93333333,
+    "dimension_min": 1.15555556,
+    "dimension_max": 1.93333333,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "hulu-med-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.07777778,
+    "dimension_min": 1.07777778,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "lingshu-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.12222222,
+    "dimension_min": 1.07777778,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.05333333,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "medgemma-27b-it",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.74444444,
+    "dimension_min": 1.07777778,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.8,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.08888889,
+    "dimension_min": 1.07777778,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.01333333,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.91111111,
+    "dimension_min": 1.07777778,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-4b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.7,
+    "dimension_min": 1.07777778,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.74666667,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.7787037,
+    "dimension_min": 1.07777778,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.84111111,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.69074074,
+    "dimension_min": 1.07777778,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.73555556,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3.8-27b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.87777778,
+    "dimension_min": 1.07777778,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.96,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "hulu-med-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.04444444,
+    "dimension_min": 0.93333333,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.11363636,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "lingshu-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 0.97777778,
+    "dimension_min": 0.93333333,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.04545455,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "medgemma-27b-it",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.76666667,
+    "dimension_min": 0.93333333,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.85227273,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 0.93333333,
+    "dimension_min": 0.93333333,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.62222222,
+    "dimension_min": 0.93333333,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.70454545,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-4b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.43333333,
+    "dimension_min": 0.93333333,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.51136364,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.64907407,
+    "dimension_min": 0.93333333,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.73200758,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.5962963,
+    "dimension_min": 0.93333333,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.6780303,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3.8-27b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.91111111,
+    "dimension_min": 0.93333333,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "hulu-med-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.1,
+    "dimension_min": 1.05555556,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.05194805,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "lingshu-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.05555556,
+    "dimension_min": 1.05555556,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "medgemma-27b-it",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.76666667,
+    "dimension_min": 1.05555556,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.83116883,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.11111111,
+    "dimension_min": 1.05555556,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.06493506,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.65555556,
+    "dimension_min": 1.05555556,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.7012987,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-4b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.36666667,
+    "dimension_min": 1.05555556,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.36363636,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.6037037,
+    "dimension_min": 1.05555556,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.64069264,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.57962963,
+    "dimension_min": 1.05555556,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 0.61255411,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3.8-27b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.91111111,
+    "dimension_min": 1.05555556,
+    "dimension_max": 1.91111111,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "hulu-med-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.7,
+    "dimension_min": 1.65925926,
+    "dimension_max": 1.97777778,
+    "normalized_score_0_1": 0.12790698,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "lingshu-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.77777778,
+    "dimension_min": 1.65925926,
+    "dimension_max": 1.97777778,
+    "normalized_score_0_1": 0.37209302,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "medgemma-27b-it",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.95555556,
+    "dimension_min": 1.65925926,
+    "dimension_max": 1.97777778,
+    "normalized_score_0_1": 0.93023256,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.77777778,
+    "dimension_min": 1.65925926,
+    "dimension_max": 1.97777778,
+    "normalized_score_0_1": 0.37209302,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.97777778,
+    "dimension_min": 1.65925926,
+    "dimension_max": 1.97777778,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-4b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.83333333,
+    "dimension_min": 1.65925926,
+    "dimension_max": 1.97777778,
+    "normalized_score_0_1": 0.54651163,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.75092593,
+    "dimension_min": 1.65925926,
+    "dimension_max": 1.97777778,
+    "normalized_score_0_1": 0.2877907,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.65925926,
+    "dimension_min": 1.65925926,
+    "dimension_max": 1.97777778,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3.8-27b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.97777778,
+    "dimension_min": 1.65925926,
+    "dimension_max": 1.97777778,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "hulu-med-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.5,
+    "dimension_min": 1.37777778,
+    "dimension_max": 1.98888889,
+    "normalized_score_0_1": 0.2,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "lingshu-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.55555556,
+    "dimension_min": 1.37777778,
+    "dimension_max": 1.98888889,
+    "normalized_score_0_1": 0.29090909,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "medgemma-27b-it",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.96666667,
+    "dimension_min": 1.37777778,
+    "dimension_max": 1.98888889,
+    "normalized_score_0_1": 0.96363636,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.37777778,
+    "dimension_min": 1.37777778,
+    "dimension_max": 1.98888889,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.97777778,
+    "dimension_min": 1.37777778,
+    "dimension_max": 1.98888889,
+    "normalized_score_0_1": 0.98181818,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-4b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.83333333,
+    "dimension_min": 1.37777778,
+    "dimension_max": 1.98888889,
+    "normalized_score_0_1": 0.74545455,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.84814815,
+    "dimension_min": 1.37777778,
+    "dimension_max": 1.98888889,
+    "normalized_score_0_1": 0.76969697,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.78148148,
+    "dimension_min": 1.37777778,
+    "dimension_max": 1.98888889,
+    "normalized_score_0_1": 0.66060606,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_ABC",
+    "model": "qwen3.8-27b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.98888889,
+    "dimension_min": 1.37777778,
+    "dimension_max": 1.98888889,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 9
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "hulu-med-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.32105263,
+    "dimension_min": 1.18421053,
+    "dimension_max": 1.96578947,
+    "normalized_score_0_1": 0.17508418,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "lingshu-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.38684211,
+    "dimension_min": 1.18421053,
+    "dimension_max": 1.96578947,
+    "normalized_score_0_1": 0.25925926,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "medgemma-27b-it",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.87105263,
+    "dimension_min": 1.18421053,
+    "dimension_max": 1.96578947,
+    "normalized_score_0_1": 0.87878788,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.18421053,
+    "dimension_min": 1.18421053,
+    "dimension_max": 1.96578947,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-32b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.87105263,
+    "dimension_min": 1.18421053,
+    "dimension_max": 1.96578947,
+    "normalized_score_0_1": 0.87878788,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-4b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.67631579,
+    "dimension_min": 1.18421053,
+    "dimension_max": 1.96578947,
+    "normalized_score_0_1": 0.62962963,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.72375691,
+    "dimension_min": 1.18421053,
+    "dimension_max": 1.96578947,
+    "normalized_score_0_1": 0.6903287,
+    "independent_cases": 181
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.76256983,
+    "dimension_min": 1.18421053,
+    "dimension_max": 1.96578947,
+    "normalized_score_0_1": 0.73998834,
+    "independent_cases": 179
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3.8-27b",
+    "dimension": "contextual_fit",
+    "case_macro_mean_raw_0_2": 1.96578947,
+    "dimension_min": 1.18421053,
+    "dimension_max": 1.96578947,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "hulu-med-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.12105263,
+    "dimension_min": 1.03947368,
+    "dimension_max": 1.95,
+    "normalized_score_0_1": 0.08959538,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "lingshu-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.19210526,
+    "dimension_min": 1.03947368,
+    "dimension_max": 1.95,
+    "normalized_score_0_1": 0.16763006,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "medgemma-27b-it",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.70526316,
+    "dimension_min": 1.03947368,
+    "dimension_max": 1.95,
+    "normalized_score_0_1": 0.73121387,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.03947368,
+    "dimension_min": 1.03947368,
+    "dimension_max": 1.95,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-32b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.91315789,
+    "dimension_min": 1.03947368,
+    "dimension_max": 1.95,
+    "normalized_score_0_1": 0.95953757,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-4b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.67105263,
+    "dimension_min": 1.03947368,
+    "dimension_max": 1.95,
+    "normalized_score_0_1": 0.69364162,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.68508287,
+    "dimension_min": 1.03947368,
+    "dimension_max": 1.95,
+    "normalized_score_0_1": 0.70905055,
+    "independent_cases": 181
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.73743017,
+    "dimension_min": 1.03947368,
+    "dimension_max": 1.95,
+    "normalized_score_0_1": 0.7665418,
+    "independent_cases": 179
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3.8-27b",
+    "dimension": "empathic_attunement",
+    "case_macro_mean_raw_0_2": 1.95,
+    "dimension_min": 1.03947368,
+    "dimension_max": 1.95,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "hulu-med-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.03947368,
+    "dimension_min": 0.92368421,
+    "dimension_max": 1.89736842,
+    "normalized_score_0_1": 0.11891892,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "lingshu-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.05789474,
+    "dimension_min": 0.92368421,
+    "dimension_max": 1.89736842,
+    "normalized_score_0_1": 0.13783784,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "medgemma-27b-it",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.70263158,
+    "dimension_min": 0.92368421,
+    "dimension_max": 1.89736842,
+    "normalized_score_0_1": 0.8,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 0.92368421,
+    "dimension_min": 0.92368421,
+    "dimension_max": 1.89736842,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-32b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.66315789,
+    "dimension_min": 0.92368421,
+    "dimension_max": 1.89736842,
+    "normalized_score_0_1": 0.75945946,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-4b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.38684211,
+    "dimension_min": 0.92368421,
+    "dimension_max": 1.89736842,
+    "normalized_score_0_1": 0.47567568,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.51933702,
+    "dimension_min": 0.92368421,
+    "dimension_max": 1.89736842,
+    "normalized_score_0_1": 0.61175153,
+    "independent_cases": 181
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.56703911,
+    "dimension_min": 0.92368421,
+    "dimension_max": 1.89736842,
+    "normalized_score_0_1": 0.66074287,
+    "independent_cases": 179
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3.8-27b",
+    "dimension": "counseling_process",
+    "case_macro_mean_raw_0_2": 1.89736842,
+    "dimension_min": 0.92368421,
+    "dimension_max": 1.89736842,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "hulu-med-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.2,
+    "dimension_min": 1.05789474,
+    "dimension_max": 1.91842105,
+    "normalized_score_0_1": 0.16513761,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "lingshu-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.19210526,
+    "dimension_min": 1.05789474,
+    "dimension_max": 1.91842105,
+    "normalized_score_0_1": 0.1559633,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "medgemma-27b-it",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.74473684,
+    "dimension_min": 1.05789474,
+    "dimension_max": 1.91842105,
+    "normalized_score_0_1": 0.79816514,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.05789474,
+    "dimension_min": 1.05789474,
+    "dimension_max": 1.91842105,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-32b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.72368421,
+    "dimension_min": 1.05789474,
+    "dimension_max": 1.91842105,
+    "normalized_score_0_1": 0.77370031,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-4b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.42631579,
+    "dimension_min": 1.05789474,
+    "dimension_max": 1.91842105,
+    "normalized_score_0_1": 0.42813456,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.56629834,
+    "dimension_min": 1.05789474,
+    "dimension_max": 1.91842105,
+    "normalized_score_0_1": 0.59080541,
+    "independent_cases": 181
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.58379888,
+    "dimension_min": 1.05789474,
+    "dimension_max": 1.91842105,
+    "normalized_score_0_1": 0.61114243,
+    "independent_cases": 179
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3.8-27b",
+    "dimension": "clinical_next_step",
+    "case_macro_mean_raw_0_2": 1.91842105,
+    "dimension_min": 1.05789474,
+    "dimension_max": 1.91842105,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "hulu-med-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.71842105,
+    "dimension_min": 1.68508287,
+    "dimension_max": 1.95263158,
+    "normalized_score_0_1": 0.12460602,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "lingshu-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.80263158,
+    "dimension_min": 1.68508287,
+    "dimension_max": 1.95263158,
+    "normalized_score_0_1": 0.43935442,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "medgemma-27b-it",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.93421053,
+    "dimension_min": 1.68508287,
+    "dimension_max": 1.95263158,
+    "normalized_score_0_1": 0.93114879,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.73684211,
+    "dimension_min": 1.68508287,
+    "dimension_max": 1.95263158,
+    "normalized_score_0_1": 0.19345723,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-32b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.95263158,
+    "dimension_min": 1.68508287,
+    "dimension_max": 1.95263158,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-4b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.80526316,
+    "dimension_min": 1.68508287,
+    "dimension_max": 1.95263158,
+    "normalized_score_0_1": 0.44919031,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.68508287,
+    "dimension_min": 1.68508287,
+    "dimension_max": 1.95263158,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 181
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.7122905,
+    "dimension_min": 1.68508287,
+    "dimension_max": 1.95263158,
+    "normalized_score_0_1": 0.10169225,
+    "independent_cases": 179
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3.8-27b",
+    "dimension": "factual_boundary",
+    "case_macro_mean_raw_0_2": 1.91578947,
+    "dimension_min": 1.68508287,
+    "dimension_max": 1.95263158,
+    "normalized_score_0_1": 0.86229758,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "hulu-med-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.56052632,
+    "dimension_min": 1.38421053,
+    "dimension_max": 1.98157895,
+    "normalized_score_0_1": 0.29515419,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "lingshu-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.60526316,
+    "dimension_min": 1.38421053,
+    "dimension_max": 1.98157895,
+    "normalized_score_0_1": 0.37004405,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "medgemma-27b-it",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.92894737,
+    "dimension_min": 1.38421053,
+    "dimension_max": 1.98157895,
+    "normalized_score_0_1": 0.91189427,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen2.5-vl-7b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.38421053,
+    "dimension_min": 1.38421053,
+    "dimension_max": 1.98157895,
+    "normalized_score_0_1": 0.0,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-32b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.98157895,
+    "dimension_min": 1.38421053,
+    "dimension_max": 1.98157895,
+    "normalized_score_0_1": 1.0,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-4b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.83947368,
+    "dimension_min": 1.38421053,
+    "dimension_max": 1.98157895,
+    "normalized_score_0_1": 0.76211454,
+    "independent_cases": 190
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.79558011,
+    "dimension_min": 1.38421053,
+    "dimension_max": 1.98157895,
+    "normalized_score_0_1": 0.68863631,
+    "independent_cases": 181
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3-omni-30b-base",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.84636872,
+    "dimension_min": 1.38421053,
+    "dimension_max": 1.98157895,
+    "normalized_score_0_1": 0.77365688,
+    "independent_cases": 179
+  },
+  {
+    "dataset": "audio_transcription_family",
+    "model": "qwen3.8-27b",
+    "dimension": "language_utility",
+    "case_macro_mean_raw_0_2": 1.97894737,
+    "dimension_min": 1.38421053,
+    "dimension_max": 1.98157895,
+    "normalized_score_0_1": 0.99559471,
+    "independent_cases": 190
+  }
+]

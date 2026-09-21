@@ -1,0 +1,14 @@
+{
+  "judge_gpt_oss_20b": {
+    "base_url": "http://10.6.51.230:18030/v1",
+    "model": "gpt-oss-20b-judge",
+    "extra_body": {
+      "reasoning_effort": "low"
+    }
+  },
+  "judge_deepseek_r1_llama_8b": {
+    "base_url": "http://10.6.51.230:18031/v1",
+    "model": "deepseek-r1-llama-8b-judge",
+    "extra_body": {}
+  }
+}

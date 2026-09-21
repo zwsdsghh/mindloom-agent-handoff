@@ -1,0 +1,11 @@
+{
+  "qwen3-4b": {
+    "base_url": "http://10.6.51.247:8100/v1",
+    "model": "qwen/qwen3-4b",
+    "extra_body": {
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    }
+  }
+}

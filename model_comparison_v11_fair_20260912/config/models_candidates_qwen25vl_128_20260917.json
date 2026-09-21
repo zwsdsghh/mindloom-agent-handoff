@@ -1,0 +1,7 @@
+{
+  "qwen2.5-vl-7b": {
+    "base_url": "http://10.6.51.128:18015/v1",
+    "model": "qwen2.5-vl-7b",
+    "extra_body": {}
+  }
+}

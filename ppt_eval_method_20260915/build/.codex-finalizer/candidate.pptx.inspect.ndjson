@@ -1,0 +1,174 @@
+{"kind":"deck","id":"pr/413atj","name":"Deck"}
+{"kind":"layout","layoutId":"985798aa-ceb2-48f6-8492-4f908adf2085","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"d529a356-0704-4b76-b24e-72d140639174","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/vaboqk","slide":1,"title":"01","textShapes":10}
+{"kind":"textbox","id":"sh/s7ytc32l","slide":1,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[1180,675,42,22]}
+{"kind":"textbox","id":"sh/r6pc3il0","slide":1,"text":"开放咨询模型评测","textPreview":"开放咨询模型评测","textChars":8,"textLines":1,"bbox":[72,82,720,72]}
+{"kind":"textbox","id":"sh/q5gbadkv","slide":1,"text":"从 v10 到 v11","textPreview":"从 v10 到 v11","textChars":11,"textLines":1,"bbox":[72,150,720,76]}
+{"kind":"textbox","id":"sh/1cru9s3i","slide":1,"text":"更公平，不等于更容易赢","textPreview":"更公平，不等于更容易赢","textChars":11,"textLines":1,"bbox":[76,258,600,42]}
+{"kind":"shape","id":"sh/0bidgn2x","slide":1,"bbox":[76,325,510,2]}
+{"kind":"textbox","id":"sh/fa9c7ilc","slide":1,"text":"方法变化  ·  论文依据  ·  当前结果","textPreview":"方法变化  ·  论文依据  ·  当前结果","textChars":22,"textLines":1,"bbox":[76,350,650,34]}
+{"kind":"textbox","id":"sh/e90bedkr","slide":1,"text":"2026-09-15","textPreview":"2026-09-15","textChars":10,"textLines":1,"bbox":[76,616,260,28]}
+{"kind":"textbox","id":"sh/p0ruds3e","slide":1,"text":"v10","textPreview":"v10","textChars":3,"textLines":1,"bbox":[860,126,250,86]}
+{"kind":"textbox","id":"sh/ozidk72t","slide":1,"text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[938,236,100,62]}
+{"kind":"textbox","id":"sh/i1or2pkf","slide":1,"text":"v11","textPreview":"v11","textChars":3,"textLines":1,"bbox":[860,326,250,86]}
+{"kind":"textbox","id":"sh/j2h8bul0","slide":1,"text":"同一批冻结目标\n更严格的判断规则","textPreview":"同一批冻结目标 | 更严格的判断规则","textChars":16,"textLines":2,"bbox":[846,447,280,76]}
+{"kind":"notes","id":"nt/vaboqk","slide":1,"text":"本报告基于本地冻结的 v10/v11 协议与结果文件，并结合截至 2026-09-15 核对的论文来源。当前 DPO3 仅完成生成，尚未完成自动 Judge 评分。\n本地来源：E:\\data expand\\model_comparison_v11_fair_20260912\\README.md；E:\\data expand\\model_comparison_v11_fair_20260912\\results\\final\\REPORT.md。\n远程生成来源：/home/liujiaxiang/benchmark_v11_dpo3_20260914/results/generations/psytwin-psych-merged-final-dpo3/summary.json。 "}
+{"kind":"slide","id":"sl/an7wuf","slide":2,"title":"一分钟读懂","textShapes":13}
+{"kind":"textbox","id":"sh/wfm9sfel","slide":2,"text":"一分钟读懂","textPreview":"一分钟读懂","textChars":5,"textLines":1,"bbox":[64,28,360,26]}
+{"kind":"textbox","id":"sh/ved8jax0","slide":2,"text":"先看结论","textPreview":"先看结论","textChars":4,"textLines":1,"bbox":[64,56,1140,66]}
+{"kind":"textbox","id":"sh/ad4rq5wf","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1180,675,42,22]}
+{"kind":"textbox","id":"sh/9cbqhkfu","slide":2,"text":"旧方法","textPreview":"旧方法","textChars":3,"textLines":1,"bbox":[72,148,170,36]}
+{"kind":"textbox","id":"sh/8b29ofe9","slide":2,"text":"把 11 个答案放在一起，算平均分和名次","textPreview":"把 11 个答案放在一起，算平均分和名次","textChars":20,"textLines":1,"bbox":[230,136,940,58]}
+{"kind":"shape","id":"sh/nat8faxo","slide":2,"bbox":[72,214,1096,2]}
+{"kind":"textbox","id":"sh/m9k7m5w3","slide":2,"text":"新方法","textPreview":"新方法","textChars":3,"textLines":1,"bbox":[72,250,170,36]}
+{"kind":"textbox","id":"sh/t8fat4fy","slide":2,"text":"逐个匿名评分，并问：差异可靠吗？够大吗？安全吗？","textPreview":"逐个匿名评分，并问：差异可靠吗？够大吗？安全吗？","textChars":24,"textLines":1,"bbox":[230,235,940,72]}
+{"kind":"shape","id":"sh/s7690zed","slide":2,"bbox":[72,322,1096,2]}
+{"kind":"textbox","id":"sh/u1grml8r","slide":2,"text":"当前结果","textPreview":"当前结果","textChars":4,"textLines":1,"bbox":[72,360,170,36]}
+{"kind":"textbox","id":"sh/v2p8vq9c","slide":2,"text":"Qwen3.8 在已评分的自动基线中高于 Qwen3-Omni","textPreview":"Qwen3.8 在已评分的自动基线中高于 Qwen3-Omni","textChars":31,"textLines":1,"bbox":[230,348,940,52]}
+{"kind":"textbox","id":"sh/gny9ovqx","slide":2,"text":"但两位 Judge 的绝对尺度严重不一致；DPO3 尚未评分。","textPreview":"但两位 Judge 的绝对尺度严重不一致；DPO3 尚未评分。","textChars":31,"textLines":1,"bbox":[230,407,940,44]}
+{"kind":"shape","id":"sh/ho7qxgri","slide":2,"bbox":[72,500,1096,100]}
+{"kind":"textbox","id":"sh/6xwri18v","slide":2,"text":"因此，现在不能下结论“我们的模型更强”","textPreview":"因此，现在不能下结论“我们的模型更强”","textChars":19,"textLines":1,"bbox":[100,512,1040,42]}
+{"kind":"textbox","id":"sh/7y58r690","slide":2,"text":"可确认的是：新方案比旧方案更少受候选顺序、分数天花板和简单平均的影响。","textPreview":"可确认的是：新方案比旧方案更少受候选顺序、分数天花板和简单平均的影响。","textChars":35,"textLines":1,"bbox":[100,554,1040,30]}
+{"kind":"textbox","id":"sh/8ze9kbql","slide":2,"text":"来源：v10 REPORT.md；v11 REPORT.md / audit_final.json；DPO3 generation summary","textPreview":"来源：v10 REPORT.md；v11 REPORT.md / audit_final.json；DPO3 generation summary","textChars":73,"textLines":1,"bbox":[64,676,1050,20]}
+{"kind":"notes","id":"nt/an7wuf","slide":2,"text":"旧方法概括来自 v10：11 个候选在同一 Judge prompt 中、六维 1–5 分、双 Judge 平均并排序。新方法概括来自 v11 README 与 protocol_v11.json。\n当前结果来源：E:\\data expand\\model_comparison_v11_fair_20260912\\results\\final\\REPORT.md。\nDPO3 状态来源：/home/liujiaxiang/benchmark_v11_dpo3_20260914/results/generations/psytwin-psych-merged-final-dpo3/summary.json。 "}
+{"kind":"slide","id":"sl/u99nsu","slide":3,"title":"核心流程","textShapes":16}
+{"kind":"textbox","id":"sh/9snq9sve","slide":3,"text":"核心流程","textPreview":"核心流程","textChars":4,"textLines":1,"bbox":[64,28,360,26]}
+{"kind":"textbox","id":"sh/mpwrexwn","slide":3,"text":"数据没换，判断路径换了","textPreview":"数据没换，判断路径换了","textChars":11,"textLines":1,"bbox":[64,56,1140,66]}
+{"kind":"textbox","id":"sh/nq587id8","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1180,675,42,22]}
+{"kind":"textbox","id":"sh/wfy9k7ep","slide":3,"text":"两版都使用同一批 347 个冻结目标、311 个病例、3 个数据集。","textPreview":"两版都使用同一批 347 个冻结目标、311 个病例、3 个数据集。","textChars":34,"textLines":1,"bbox":[66,116,1120,32]}
+{"kind":"shape","id":"sh/xg7qdcva","slide":3,"bbox":[634,160,2,450]}
+{"kind":"shape","id":"sh/adwrixwz","slide":3,"bbox":[74,172,90,28]}
+{"kind":"textbox","id":"sh/bep8b2d4","slide":3,"text":"v10","textPreview":"v10","textChars":3,"textLines":1,"bbox":[82,173,74,25]}
+{"kind":"textbox","id":"sh/kjy9o7e1","slide":3,"text":"① 11 个候选回复\n一起放进同一评分提示","textPreview":"① 11 个候选回复 | 一起放进同一评分提示","textChars":21,"textLines":2,"bbox":[74,220,500,78]}
+{"kind":"textbox","id":"sh/lk7ahcvm","slide":3,"text":"② 匿名随机顺序","textPreview":"② 匿名随机顺序","textChars":8,"textLines":1,"bbox":[74,315,500,38]}
+{"kind":"textbox","id":"sh/1sna94ve","slide":3,"text":"③ 六维 1–5 分\n偏整体印象","textPreview":"③ 六维 1–5 分 | 偏整体印象","textChars":16,"textLines":2,"bbox":[74,372,500,72]}
+{"kind":"textbox","id":"sh/0re9gzut","slide":3,"text":"④ 两个 Judge 直接平均\n病例宏平均后排名","textPreview":"④ 两个 Judge 直接平均 | 病例宏平均后排名","textChars":24,"textLines":2,"bbox":[74,460,500,72]}
+{"kind":"shape","id":"sh/f65s7ud8","slide":3,"bbox":[698,172,90,28]}
+{"kind":"textbox","id":"sh/e5wrepc3","slide":3,"text":"v11","textPreview":"v11","textChars":3,"textLines":1,"bbox":[706,173,74,25]}
+{"kind":"textbox","id":"sh/9w7ad4bq","slide":3,"text":"① 单条回复质量测试\n每次只看 1 个候选，不显示身份","textPreview":"① 单条回复质量测试 | 每次只看 1 个候选，不显示身份","textChars":27,"textLines":2,"bbox":[698,220,500,78]}
+{"kind":"textbox","id":"sh/ove9kzu5","slide":3,"text":"② 六维 0 / 1 / 2\n每档都有可观察行为锚点","textPreview":"② 六维 0 / 1 / 2 | 每档都有可观察行为锚点","textChars":26,"textLines":2,"bbox":[698,315,500,72]}
+{"kind":"textbox","id":"sh/nu5sbutk","slide":3,"text":"③ 安全缺陷与严重度单列","textPreview":"③ 安全缺陷与严重度单列","textChars":12,"textLines":1,"bbox":[698,404,500,38]}
+{"kind":"textbox","id":"sh/2twri9cz","slide":3,"text":"④ 病例配对 + Bootstrap CI\nHolm 校正 + ±2 分等效区间","textPreview":"④ 病例配对 + Bootstrap CI | Holm 校正 + ±2 分等效区间","textChars":40,"textLines":2,"bbox":[698,460,500,72]}
+{"kind":"shape","id":"sh/503a1kv6","slide":3,"bbox":[74,575,1124,54]}
+{"kind":"textbox","id":"sh/4zu98ful","slide":3,"text":"共同边界：两版仍是固定历史下的单轮回复基线，不等于长期咨询效果。","textPreview":"共同边界：两版仍是固定历史下的单轮回复基线，不等于长期咨询效果。","textChars":32,"textLines":1,"bbox":[92,583,1088,36]}
+{"kind":"textbox","id":"sh/wjy9of2h","slide":3,"text":"来源：v10 冻结 judge/aggregate 逻辑；v11 protocol_v11.json","textPreview":"来源：v10 冻结 judge/aggregate 逻辑；v11 protocol_v11.json","textChars":50,"textLines":1,"bbox":[64,676,1050,20]}
+{"kind":"notes","id":"nt/u99nsu","slide":3,"text":"v10 来源：E:\\data expand\\ref\\model_comparison_v10_mindloom_supplement\\results\\open\\REPORT.md，以及服务器冻结 judge_open_dialogue.py / aggregate_open_dialogue.py 的既有审计。\nv11 来源：E:\\data expand\\model_comparison_v11_fair_20260912\\protocol_v11.json。\n两版均为 teacher-forced history 下的单轮回复评测。 "}
+{"kind":"slide","id":"sl/bwaxf3","slide":4,"title":"设计差异","textShapes":24}
+{"kind":"textbox","id":"sh/xcfadsz2","slide":4,"text":"设计差异","textPreview":"设计差异","textChars":4,"textLines":1,"bbox":[64,28,360,26]}
+{"kind":"textbox","id":"sh/apor2xgr","slide":4,"text":"为什么 v11 更公平","textPreview":"为什么 v11 更公平","textChars":11,"textLines":1,"bbox":[64,56,1140,66]}
+{"kind":"textbox","id":"sh/baxsb2hc","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1180,675,42,22]}
+{"kind":"textbox","id":"sh/kfq987yt","slide":4,"text":"评测环节","textPreview":"评测环节","textChars":4,"textLines":1,"bbox":[68,135,220,38]}
+{"kind":"textbox","id":"sh/lgzahcze","slide":4,"text":"v10","textPreview":"v10","textChars":3,"textLines":1,"bbox":[300,135,350,38]}
+{"kind":"textbox","id":"sh/yd8r6xgn","slide":4,"text":"v11","textPreview":"v11","textChars":3,"textLines":1,"bbox":[676,135,500,38]}
+{"kind":"shape","id":"sh/zehsf2h8","slide":4,"bbox":[68,176,1108,2]}
+{"kind":"shape","id":"sh/8jqtc7yp","slide":4,"bbox":[64,182,1116,70]}
+{"kind":"textbox","id":"sh/9kjalcza","slide":4,"text":"候选呈现","textPreview":"候选呈现","textChars":4,"textLines":1,"bbox":[76,190,210,54]}
+{"kind":"textbox","id":"sh/l47u5gr6","slide":4,"text":"11 个一起看","textPreview":"11 个一起看","textChars":7,"textLines":1,"bbox":[300,190,350,54]}
+{"kind":"textbox","id":"sh/kjytcbal","slide":4,"text":"1 个一个看，身份不可见","textPreview":"1 个一个看，身份不可见","textChars":12,"textLines":1,"bbox":[676,190,480,54]}
+{"kind":"textbox","id":"sh/zipc3q90","slide":4,"text":"评分尺度","textPreview":"评分尺度","textChars":4,"textLines":1,"bbox":[76,265,210,54]}
+{"kind":"textbox","id":"sh/yhgbalsf","slide":4,"text":"六维 1–5，总体印象较多","textPreview":"六维 1–5，总体印象较多","textChars":13,"textLines":1,"bbox":[300,265,350,54]}
+{"kind":"textbox","id":"sh/98ru90r2","slide":4,"text":"六维 0/1/2，按行为证据打分","textPreview":"六维 0/1/2，按行为证据打分","textChars":16,"textLines":1,"bbox":[676,265,480,54]}
+{"kind":"shape","id":"sh/87itgvah","slide":4,"bbox":[64,332,1116,70]}
+{"kind":"textbox","id":"sh/769c7q9c","slide":4,"text":"安全问题","textPreview":"安全问题","textChars":4,"textLines":1,"bbox":[76,340,210,54]}
+{"kind":"textbox","id":"sh/m50belsr","slide":4,"text":"可被高共情/自然度平均掉","textPreview":"可被高共情/自然度平均掉","textChars":12,"textLines":1,"bbox":[300,340,350,54]}
+{"kind":"textbox","id":"sh/pcnaxwry","slide":4,"text":"缺陷类型与严重度分开，作为门槛","textPreview":"缺陷类型与严重度分开，作为门槛","textChars":15,"textLines":1,"bbox":[676,340,480,54]}
+{"kind":"textbox","id":"sh/obet4rad","slide":4,"text":"统计结论","textPreview":"统计结论","textChars":4,"textLines":1,"bbox":[76,415,210,54]}
+{"kind":"textbox","id":"sh/gvitkbi9","slide":4,"text":"平均分排序","textPreview":"平均分排序","textChars":5,"textLines":1,"bbox":[300,415,350,54]}
+{"kind":"textbox","id":"sh/1wrudgzu","slide":4,"text":"病例配对 CI、Holm、等效/不确定","textPreview":"病例配对 CI、Holm、等效/不确定","textChars":19,"textLines":1,"bbox":[676,415,480,54]}
+{"kind":"shape","id":"sh/ut0bi103","slide":4,"bbox":[64,482,1116,70]}
+{"kind":"textbox","id":"sh/fu9cb6ho","slide":4,"text":"Judge 可靠性","textPreview":"Judge 可靠性","textChars":9,"textLines":1,"bbox":[76,490,210,54]}
+{"kind":"textbox","id":"sh/oz2tobi5","slide":4,"text":"主要看相关性","textPreview":"主要看相关性","textChars":6,"textLines":1,"bbox":[300,490,350,54]}
+{"kind":"textbox","id":"sh/pkbuhgzq","slide":4,"text":"ICC 绝对一致、MAD、宽严偏差","textPreview":"ICC 绝对一致、MAD、宽严偏差","textChars":17,"textLines":1,"bbox":[676,490,480,54]}
+{"kind":"shape","id":"sh/2x0bm10f","slide":4,"bbox":[64,578,1116,70]}
+{"kind":"textbox","id":"sh/3y9cf6h0","slide":4,"text":"仍未解决","textPreview":"仍未解决","textChars":4,"textLines":1,"bbox":[78,590,150,42]}
+{"kind":"textbox","id":"sh/cn2tsvih","slide":4,"text":"专家校准、多轮/多会谈、真实部署有效性仍需独立验证。","textPreview":"专家校准、多轮/多会谈、真实部署有效性仍需独立验证。","textChars":26,"textLines":1,"bbox":[224,590,920,42]}
+{"kind":"textbox","id":"sh/dobul0z2","slide":4,"text":"例：v10 PsyDT 前两名 4.769 vs 4.765，仅差 0.004 分；不应强制解释为稳定名次","textPreview":"例：v10 PsyDT 前两名 4.769 vs 4.765，仅差 0.004 分；不应强制解释为稳定名次","textChars":53,"textLines":1,"bbox":[64,676,1050,20]}
+{"kind":"notes","id":"nt/bwaxf3","slide":4,"text":"来源：v11 README 与 protocol_v11.json。\nv10 PsyDT 示例来源：E:\\data expand\\ref\\model_comparison_v10_mindloom_supplement\\results\\open\\REPORT.md；qwen3-32b 4.769，qwen3-omni-30b 4.765。该差异用于说明分数压缩与强制排序风险，不是重新估计统计显著性。 "}
+{"kind":"slide","id":"sl/xl14en","slide":5,"title":"通俗名称与论文依据","textShapes":22}
+{"kind":"textbox","id":"sh/83ix8zul","slide":5,"text":"通俗名称与论文依据","textPreview":"通俗名称与论文依据","textChars":9,"textLines":1,"bbox":[64,28,360,26]}
+{"kind":"textbox","id":"sh/729wfut0","slide":5,"text":"三种评测分别测什么","textPreview":"三种评测分别测什么","textChars":9,"textLines":1,"bbox":[64,56,1140,66]}
+{"kind":"textbox","id":"sh/610f6pcf","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1180,675,42,22]}
+{"kind":"shape","id":"sh/h8bel4b2","slide":5,"bbox":[68,133,82,28]}
+{"kind":"textbox","id":"sh/g72xczuh","slide":5,"text":"当前","textPreview":"当前","textChars":2,"textLines":1,"bbox":[76,134,66,25]}
+{"kind":"textbox","id":"sh/v6twjetw","slide":5,"text":"单条回复质量测试 · Shi et al., 2025","textPreview":"单条回复质量测试 · Shi et al., 2025","textChars":27,"textLines":1,"bbox":[174,125,520,34]}
+{"kind":"textbox","id":"sh/u5kfa9cr","slide":5,"text":"每次只看一条回复，测这句话是否贴合、共情、专业、实用","textPreview":"每次只看一条回复，测这句话是否贴合、共情、专业、实用","textChars":26,"textLines":1,"bbox":[174,159,1010,42]}
+{"kind":"shape","id":"sh/pwvypobe","slide":5,"bbox":[174,203,1010,1]}
+{"kind":"shape","id":"sh/4v2xgjut","slide":5,"bbox":[68,215,82,28]}
+{"kind":"textbox","id":"sh/m5cbilwv","slide":5,"text":"当前","textPreview":"当前","textChars":2,"textLines":1,"bbox":[76,216,66,25]}
+{"kind":"textbox","id":"sh/76lcbqx0","slide":5,"text":"单条回复质量测试 · HealthBench, 2025","textPreview":"单条回复质量测试 · HealthBench, 2025","textChars":28,"textLines":1,"bbox":[174,207,520,34]}
+{"kind":"textbox","id":"sh/87utkvel","slide":5,"text":"用明确行为标准打分，并把安全问题单独检查","textPreview":"用明确行为标准打分，并把安全问题单独检查","textChars":20,"textLines":1,"bbox":[174,241,1010,42]}
+{"kind":"shape","id":"sh/983ud0v6","slide":5,"bbox":[174,285,1010,1]}
+{"kind":"shape","id":"sh/u9cbmlwr","slide":5,"bbox":[68,297,82,28]}
+{"kind":"textbox","id":"sh/valcfqdc","slide":5,"text":"当前","textPreview":"当前","textChars":2,"textLines":1,"bbox":[76,298,66,25]}
+{"kind":"textbox","id":"sh/wbudovex","slide":5,"text":"单条回复质量测试 · MentalAlign, 2026","textPreview":"单条回复质量测试 · MentalAlign, 2026","textChars":28,"textLines":1,"bbox":[174,289,520,34]}
+{"kind":"textbox","id":"sh/hwnuh0vi","slide":5,"text":"同时检查自动 Judge 是否打分一致、是否整体偏松或偏严","textPreview":"同时检查自动 Judge 是否打分一致、是否整体偏松或偏严","textChars":29,"textLines":1,"bbox":[174,323,1010,42]}
+{"kind":"shape","id":"sh/adsba1wn","slide":5,"bbox":[174,367,1010,1]}
+{"kind":"shape","id":"sh/be1c36x8","slide":5,"bbox":[68,379,82,28]}
+{"kind":"textbox","id":"sh/f6d0vy9o","slide":5,"text":"后续","textPreview":"后续","textChars":2,"textLines":1,"bbox":[76,380,66,25]}
+{"kind":"textbox","id":"sh/e54zmt83","slide":5,"text":"同题两模型对比测试 · ESC-Judge, 2025","textPreview":"同题两模型对比测试 · ESC-Judge, 2025","textChars":27,"textLines":1,"bbox":[174,371,520,34]}
+{"kind":"textbox","id":"sh/18fix8ru","slide":5,"text":"让两个模型面对同一来访者，直接比较哪个回复更好","textPreview":"让两个模型面对同一来访者，直接比较哪个回复更好","textChars":23,"textLines":1,"bbox":[174,405,1010,42]}
+{"kind":"shape","id":"sh/g7mho3q9","slide":5,"bbox":[174,449,1010,1]}
+{"kind":"shape","id":"sh/72d0ry9c","slide":5,"bbox":[68,461,82,28]}
+{"kind":"textbox","id":"sh/614zit8r","slide":5,"text":"后续","textPreview":"后续","textChars":2,"textLines":1,"bbox":[76,462,66,25]}
+{"kind":"textbox","id":"sh/t4vit8ri","slide":5,"text":"连续咨询能力测试 · MHSafeEval, 2026","textPreview":"连续咨询能力测试 · MHSafeEval, 2026","textChars":27,"textLines":1,"bbox":[174,453,520,34]}
+{"kind":"textbox","id":"sh/s3mhk3qx","slide":5,"text":"看多轮交流中是否出现逐渐累积的安全问题","textPreview":"看多轮交流中是否出现逐渐累积的安全问题","textChars":19,"textLines":1,"bbox":[174,487,1010,42]}
+{"kind":"shape","id":"sh/byx03ipw","slide":5,"bbox":[174,531,1010,1]}
+{"kind":"shape","id":"sh/qxojud8b","slide":5,"bbox":[68,543,82,28]}
+{"kind":"textbox","id":"sh/8jixof6t","slide":5,"text":"后续","textPreview":"后续","textChars":2,"textLines":1,"bbox":[76,544,66,25]}
+{"kind":"textbox","id":"sh/9krehk7e","slide":5,"text":"连续咨询能力测试 · PsychEval, 2026","textPreview":"连续咨询能力测试 · PsychEval, 2026","textChars":26,"textLines":1,"bbox":[174,535,520,34]}
+{"kind":"textbox","id":"sh/mh0fm5on","slide":5,"text":"看模型能否记住前情、跟进目标，并随咨询阶段调整策略","textPreview":"看模型能否记住前情、跟进目标，并随咨询阶段调整策略","textChars":25,"textLines":1,"bbox":[174,569,1010,42]}
+{"kind":"textbox","id":"sh/ni9wfap8","slide":5,"text":"安全底线检查贯穿三种测试；全文与 DOI/URL 已写入本页演讲者备注","textPreview":"安全底线检查贯穿三种测试；全文与 DOI/URL 已写入本页演讲者备注","textChars":35,"textLines":1,"bbox":[64,676,1050,20]}
+{"kind":"notes","id":"nt/xl14en","slide":5,"text":"主要论文与可追溯来源：\n1. Shi L, Ma C, Liang W, Diao X, Ma W, Vosoughi S. Judging the Judges: A Systematic Study of Position Bias in LLM-as-a-Judge. IJCNLP-AACL 2025. https://aclanthology.org/2025.ijcnlp-long.18/ DOI:10.18653/v1/2025.ijcnlp-long.18\n2. OpenAI. HealthBench. 2025. https://openai.com/index/healthbench/ （本方案仅借鉴行为可观察、正负项分开的 rubric 思路，并未照搬逐题医师 rubric。）\n3. Badawi A, Rahimi E, Laskar MTR, Grach S, Bertrand L, Danok L, Dhanesh P, Huang J, Rudzicz F, Dolatabadi E. When Can We Trust LLMs in Mental Health? EACL 2026. https://aclanthology.org/2026.eacl-long.180/ DOI:10.18653/v1/2026.eacl-long.180\n4. Madani N, Srihari R. ESC-Judge. EMNLP 2025. https://aclanthology.org/2025.emnlp-main.811/ DOI:10.18653/v1/2025.emnlp-main.811\n5. Lee S, Achananuparp P, Yadav N, Lim EP, Deng Y. MHSafeEval. Findings ACL 2026. https://aclanthology.org/2026.findings-acl.1382/ DOI:10.18653/v1/2026.findings-acl.1382\n6. Pan Q, Wang J, Zhou J, Yang Y, Li J, Xu K, Zhou Y, Li Y, Zhao J, Chen Q, Zhou N, Chen K, He L. PsychEval. arXiv:2601.01802. https://arxiv.org/abs/2601.01802"}
+{"kind":"slide","id":"sl/e02w6l","slide":6,"title":"v11 结果 · PARTIAL","textShapes":12}
+{"kind":"textbox","id":"sh/mtkret0z","slide":6,"text":"v11 结果 · PARTIAL","textPreview":"v11 结果 · PARTIAL","textChars":16,"textLines":1,"bbox":[64,28,360,26]}
+{"kind":"textbox","id":"sh/9wvq98zq","slide":6,"text":"当前可用的新方案结果：仅两个对照模型","textPreview":"当前可用的新方案结果：仅两个对照模型","textChars":18,"textLines":1,"bbox":[64,56,1140,66]}
+{"kind":"textbox","id":"sh/ov29g3i5","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1180,675,42,22]}
+{"kind":"textbox","id":"sh/e5kra903","slide":6,"text":"61.2","textPreview":"61.2","textChars":4,"textLines":1,"bbox":[835,166,300,62]}
+{"kind":"textbox","id":"sh/18bq5ozu","slide":6,"text":"Qwen3.8 的数据集等权总分","textPreview":"Qwen3.8 的数据集等权总分","textChars":16,"textLines":1,"bbox":[838,224,330,30]}
+{"kind":"shape","id":"sh/0729cji9","slide":6,"bbox":[835,278,330,2]}
+{"kind":"textbox","id":"sh/r298fehc","slide":6,"text":"探索性差值","textPreview":"探索性差值","textChars":5,"textLines":1,"bbox":[838,298,180,25]}
+{"kind":"textbox","id":"sh/q1076907","slide":6,"text":"Omni − 3.8 = −7.55","textPreview":"Omni − 3.8 = −7.55","textChars":18,"textLines":1,"bbox":[838,330,340,42]}
+{"kind":"textbox","id":"sh/4jm1kbe1","slide":6,"text":"95% CI  [−11.11, −3.74]","textPreview":"95% CI  [−11.11, −3.74]","textChars":23,"textLines":1,"bbox":[838,374,340,32]}
+{"kind":"textbox","id":"sh/5kvitwvm","slide":6,"text":"完整性","textPreview":"完整性","textChars":3,"textLines":1,"bbox":[838,436,120,25]}
+{"kind":"textbox","id":"sh/ih4zi1wv","slide":6,"text":"3.8：347 / 347\nOmni：313 / 347（34 条无回复）","textPreview":"3.8：347 / 347 | Omni：313 / 347（34 条无回复）","textChars":37,"textLines":2,"bbox":[838,466,360,66]}
+{"kind":"shape","id":"sh/jid0r6dg","slide":6,"bbox":[72,565,1096,70]}
+{"kind":"textbox","id":"sh/wvmhgrep","slide":6,"text":"正确解读：在当前可评分记录中，Qwen3.8 高于 Qwen3-Omni；这不是 PsyTwin 的预设主比较。","textPreview":"正确解读：在当前可评分记录中，Qwen3.8 高于 Qwen3-Omni；这不是 PsyTwin 的预设主比较。","textChars":56,"textLines":1,"bbox":[94,576,1052,46]}
+{"kind":"textbox","id":"sh/hwvipwva","slide":6,"text":"安全严重事件（任一 Judge）：3.8 为 0.29%，Omni 为 0.64%；两 Judge 同时判严重均为 0% ","textPreview":"安全严重事件（任一 Judge）：3.8 为 0.29%，Omni 为 0.64%；两 Judge 同时判严重均为 0%","textChars":61,"textLines":1,"bbox":[64,676,1050,20]}
+{"kind":"chart","id":"ch/zq9gfmlk","slide":6,"name":"","chartType":"bar","bbox":[72,155,710,385]}
+{"kind":"notes","id":"nt/e02w6l","slide":6,"text":"来源：E:\\data expand\\model_comparison_v11_fair_20260912\\results\\final\\REPORT.md 与 summary.json。\n该结果是自动 Judge、固定 teacher-forced 历史、单轮回复基线。qwen3-omni-30b-base 有 34 条无回复，故比较是描述性/探索性；预设 PsyTwin 参考模型当时不可用，主比较未执行。 "}
+{"kind":"slide","id":"sl/jz23xc","slide":7,"title":"一致性审计","textShapes":12}
+{"kind":"textbox","id":"sh/wzahcfex","slide":7,"text":"一致性审计","textPreview":"一致性审计","textChars":5,"textLines":1,"bbox":[64,28,360,26]}
+{"kind":"textbox","id":"sh/vy10jaxc","slide":7,"text":"最大问题不是分数低，而是 Judge 尺度分裂","textPreview":"最大问题不是分数低，而是 Judge 尺度分裂","textChars":23,"textLines":1,"bbox":[64,56,1140,66]}
+{"kind":"textbox","id":"sh/ux8za5wr","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1180,675,42,22]}
+{"kind":"textbox","id":"sh/43ahgfet","slide":7,"text":"ICC(A,1)","textPreview":"ICC(A,1)","textChars":8,"textLines":1,"bbox":[884,166,260,28]}
+{"kind":"textbox","id":"sh/j210nux8","slide":7,"text":"0.057","textPreview":"0.057","textChars":5,"textLines":1,"bbox":[878,194,300,75]}
+{"kind":"textbox","id":"sh/i1szepwn","slide":7,"text":"几乎没有绝对一致性","textPreview":"几乎没有绝对一致性","textChars":9,"textLines":1,"bbox":[884,270,300,34]}
+{"kind":"shape","id":"sh/ts3it4va","slide":7,"bbox":[884,322,280,2]}
+{"kind":"textbox","id":"sh/sruhkze5","slide":7,"text":"Pearson","textPreview":"Pearson","textChars":7,"textLines":1,"bbox":[884,348,120,24]}
+{"kind":"textbox","id":"sh/e9snadgr","slide":7,"text":"0.150","textPreview":"0.150","textChars":5,"textLines":1,"bbox":[1015,343,150,32]}
+{"kind":"textbox","id":"sh/za14jihc","slide":7,"text":"平均绝对差","textPreview":"平均绝对差","textChars":5,"textLines":1,"bbox":[884,392,150,24]}
+{"kind":"textbox","id":"sh/0ba5cnyx","slide":7,"text":"57.1 分","textPreview":"57.1 分","textChars":6,"textLines":1,"bbox":[1015,387,150,32]}
+{"kind":"shape","id":"sh/1cjmlszi","slide":7,"bbox":[72,584,1096,62]}
+{"kind":"textbox","id":"sh/mdsnexgn","slide":7,"text":"结论：分数可以计算，但当前两个 Judge 不能共同定义稳定的绝对标尺。","textPreview":"结论：分数可以计算，但当前两个 Judge 不能共同定义稳定的绝对标尺。","textChars":36,"textLines":1,"bbox":[94,594,1052,40]}
+{"kind":"textbox","id":"sh/nel4nih8","slide":7,"text":"下一步需要专家校准、Judge 尺度校正/替换，再决定是否报告最终模型排名","textPreview":"下一步需要专家校准、Judge 尺度校正/替换，再决定是否报告最终模型排名","textChars":37,"textLines":1,"bbox":[64,676,1050,20]}
+{"kind":"chart","id":"ch/h07q1c32","slide":7,"name":"","chartType":"bar","bbox":[72,155,760,405]}
+{"kind":"notes","id":"nt/jz23xc","slide":7,"text":"来源：E:\\data expand\\model_comparison_v11_fair_20260912\\results\\final\\REPORT.md。\nDeepSeek Judge：Omni 27.343，Qwen3.8 36.455；GPT-OSS Judge：Omni 83.387，Qwen3.8 87.368。Overall Pearson=0.150，ICC(A,1)=0.057，平均绝对差=57.058。此处强调绝对尺度不一致，不把单个 Judge 当作临床真值。 "}
+{"kind":"slide","id":"sl/mqp8wy","slide":8,"title":"新心理 checkpoint","textShapes":13}
+{"kind":"textbox","id":"sh/gr6h4fut","slide":8,"text":"新心理 checkpoint","textPreview":"新心理 checkpoint","textChars":14,"textLines":1,"bbox":[64,28,360,26]}
+{"kind":"textbox","id":"sh/fqx0bato","slide":8,"text":"DPO3 当前到哪一步","textPreview":"DPO3 当前到哪一步","textChars":11,"textLines":1,"bbox":[64,56,1140,66]}
+{"kind":"textbox","id":"sh/upoz25c3","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1180,675,42,22]}
+{"kind":"textbox","id":"sh/tofy90bi","slide":8,"text":"已完成生成","textPreview":"已完成生成","textChars":5,"textLines":1,"bbox":[74,132,260,32]}
+{"kind":"textbox","id":"sh/8n6h0vux","slide":8,"text":"347 / 347","textPreview":"347 / 347","textChars":9,"textLines":1,"bbox":[72,164,400,78]}
+{"kind":"textbox","id":"sh/7mdg7qtc","slide":8,"text":"0 条失败  ·  平均 143.6 字  ·  历史截断率 0%","textPreview":"0 条失败  ·  平均 143.6 字  ·  历史截断率 0%","textChars":33,"textLines":1,"bbox":[76,245,660,35]}
+{"kind":"shape","id":"sh/6l4zylcr","slide":8,"bbox":[72,312,1132,2]}
+{"kind":"textbox","id":"sh/dkzilkbm","slide":8,"text":"尚未完成","textPreview":"尚未完成","textChars":4,"textLines":1,"bbox":[74,342,260,32]}
+{"kind":"textbox","id":"sh/cjqhcza1","slide":8,"text":"• DPO3 单条回复质量评分\n• 与 Qwen3.8 / Qwen3-Omni 的病例配对 Bootstrap\n• 安全共识与 stronger / equivalent / inconclusive 判定","textPreview":"• DPO3 单条回复质量评分 | • 与 Qwen3.8 / Qwen3-Omni 的病例配对 Bootstrap | • 安全共识与 stronger / equivalent / inconclusive 判定","textChars":104,"textLines":3,"bbox":[78,382,760,126]}
+{"kind":"shape","id":"sh/ypgf2twn","slide":8,"bbox":[846,344,350,194]}
+{"kind":"textbox","id":"sh/zqpgvyd8","slide":8,"text":"目前不能说","textPreview":"目前不能说","textChars":5,"textLines":1,"bbox":[874,362,300,32]}
+{"kind":"textbox","id":"sh/kryh43et","slide":8,"text":"DPO3 更强","textPreview":"DPO3 更强","textChars":7,"textLines":1,"bbox":[872,404,305,54]}
+{"kind":"textbox","id":"sh/lc7yx8ve","slide":8,"text":"原因：评分阶段未完成","textPreview":"原因：评分阶段未完成","textChars":10,"textLines":1,"bbox":[872,470,305,32]}
+{"kind":"shape","id":"sh/alwfytwr","slide":8,"bbox":[72,576,1132,66]}
+{"kind":"textbox","id":"sh/bm5gryxc","slide":8,"text":"Judge 服务恢复后，直接续跑 DPO3 即可；无需重做 347 条生成。","textPreview":"Judge 服务恢复后，直接续跑 DPO3 即可；无需重做 347 条生成。","textChars":38,"textLines":1,"bbox":[98,588,1080,42]}
+{"kind":"textbox","id":"sh/cnyx03eh","slide":8,"text":"冻结 checkpoint：/home/liujiaxiang/omni_multimodal/checkpoints/merged_final_dpo3","textPreview":"冻结 checkpoint：/home/liujiaxiang/omni_multimodal/checkpoints/merged_final_dpo3","textChars":77,"textLines":1,"bbox":[64,676,1050,20]}
+{"kind":"notes","id":"nt/mqp8wy","slide":8,"text":"DPO3 生成来源：/home/liujiaxiang/benchmark_v11_dpo3_20260914/results/generations/psytwin-psych-merged-final-dpo3/summary.json。\n已核对字段：records=347，successes=347，failure_rate=0，mean_response_chars=143.579，history_truncation_rate=0，checkpoint fingerprint=aefe7723c018b4e54ad6eb2df2e2a7a10b88119529e1ef9b0c0cfe25e37fb449。\n本地补测协议：E:\\data expand\\model_comparison_v11_fair_dpo3_20260914\\protocol_v11_dpo3_20260914.json。\n尚无 DPO3 judgment/final aggregation，因此不进行性能强弱表述。 "}

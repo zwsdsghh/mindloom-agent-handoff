@@ -1,0 +1,7 @@
+{
+  "hulu-med-32b": {
+    "base_url": "http://10.6.51.128:18017/v1",
+    "model": "hulu-med-32b",
+    "extra_body": {}
+  }
+}
